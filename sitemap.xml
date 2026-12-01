@@ -3375,6 +3375,9 @@
     <xhtml:link rel="alternate" hreflang="ta" href="https://ilovebookworm.com/ta/support/"/>
     <xhtml:link rel="alternate" hreflang="te" href="https://ilovebookworm.com/te/support/"/>
   </url>
+  <url><loc>https://ilovebookworm.com/privacy/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilovebookworm.com/privacy/"/>
+  </url>
   <url><loc>https://ilovebookworm.com/guides/</loc><lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ilovebookworm.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://ilovebookworm.com/pl/guides/"/>
@@ -6102,5 +6105,4 @@
   <url><loc>https://ilovebookworm.com/guides/best-reading-tracker-apps/</loc><lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ilovebookworm.com/guides/best-reading-tracker-apps/"/>
   </url>
-  <url><loc>https://ilovebookworm.com/privacy/</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

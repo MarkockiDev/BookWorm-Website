@@ -12,7 +12,8 @@ build.py                       builds <lang path><slug>/index.html for every pag
 assets/site.css, site.js       shared styles and behaviour (cached across pages)
 assets/shots/<theme>/          App Store 4.0 screenshots cropped for the web, per theme
 assets/badges/                 Apple's official App Store badges, one per language
-privacy/index.html             privacy policy (English only, not built)
+src/pages/privacy.html         privacy policy, built like any page but English only (its words live in the page itself;
+                               src/i18n/en/privacy.json holds only its title and description)
 404.html, CNAME, robots.txt
 ```
 

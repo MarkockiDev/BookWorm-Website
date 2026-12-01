@@ -34,6 +34,7 @@ PAGES = [
     ("audiobook-tracker", "audiobook-tracker/", None, "page"),
     ("reading-habit-tracker", "reading-habit-tracker/", None, "page"),
     ("support", "support/", None, "page"),
+    ("privacy", "privacy/", None, "page"),  # English only, like the app's own policy link
     ("guides", "guides/", None, "page"),
     ("how-many-pages-a-day", "guides/how-many-pages-a-day/", "guides", "article"),
     ("build-a-reading-habit", "guides/build-a-reading-habit/", "guides", "article"),
@@ -314,5 +315,5 @@ for pid, *_ in PAGES:
         for l in langs_here:
             lines.append(f'    <xhtml:link rel="alternate" hreflang="{common[l]["_html_lang"]}" href="{url(l, pid)}"/>')
         lines.append("  </url>")
-lines += [f"  <url><loc>{SITE}/privacy/</loc><lastmod>{TODAY}</lastmod></url>", "</urlset>", ""]
+lines += ["</urlset>", ""]
 (ROOT / "sitemap.xml").write_text("\n".join(lines), encoding="utf-8")

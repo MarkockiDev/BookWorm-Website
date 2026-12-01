@@ -33,7 +33,7 @@ SHOT = {
 CLOTH = {
     "how-many-pages-a-day": "#6E2A2A", "build-a-reading-habit": "#263A5A", "track-audiobooks": "#8A5A1C",
     "start-a-reading-journal": "#2F5D4A", "how-to-read-more-books": "#4E2F4A", "reading-challenge-ideas": "#3B4A4A",
-    "best-reading-tracker-apps": "#263A5A",
+    "best-reading-tracker-apps": "#263A5A", "privacy": "#2F5D4A",
 }
 
 PAGE = """<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>

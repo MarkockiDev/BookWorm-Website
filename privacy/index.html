@@ -1,1168 +1,540 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-page="privacy">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy · BookWorm</title>
-<meta name="description" content="Privacy Policy for BookWorm, the cozy reading tracker for iOS. No account, no ads, no cross-app tracking. Your reading data stays yours.">
-<meta name="theme-color" content="#FDFAF5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Privacy Policy · BookWorm">
-<meta property="og:description" content="No account, no ads, no cross-app tracking. Your reading data stays on your device and in your own iCloud.">
-<meta property="og:image" content="https://ilovebookworm.com/assets/og-share-v2.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="How BookWorm handles your data: no account, no ads, no cross-app tracking. Your library stays on your iPhone and in your own iCloud.">
 <link rel="canonical" href="https://ilovebookworm.com/privacy/">
+<link rel="alternate" hreflang="en" href="https://ilovebookworm.com/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://ilovebookworm.com/privacy/">
+<meta name="apple-itunes-app" content="app-id=6761390761">
+<meta name="theme-color" content="#FAF6EF">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://ilovebookworm.com/privacy/">
+<meta property="og:title" content="BookWorm Privacy Policy">
+<meta property="og:description" content="No account, no ads, no cross-app tracking. Your reading data stays on your device and in your own iCloud.">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="BookWorm">
+<meta property="og:image" content="https://ilovebookworm.com/assets/og/en/privacy.jpg">
+<meta property="og:image:secure_url" content="https://ilovebookworm.com/assets/og/en/privacy.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BookWorm Privacy Policy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BookWorm Privacy Policy">
+<meta name="twitter:description" content="No account, no ads, no cross-app tracking. Your reading data stays on your device and in your own iCloud.">
+<meta name="twitter:image" content="https://ilovebookworm.com/assets/og/en/privacy.jpg">
+<meta name="twitter:image:alt" content="BookWorm Privacy Policy">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="../assets/icon.png">
-<style>
-  /* ============================================================
-     BookWorm Design System — web adaptation
-     §2 Color · §3 Typography (AS-BUILT: SF system font) · §4 Spacing
-     §5 Radius · §6 Shadow · §17 As-shipped component vocabulary
-     ============================================================ */
-
-  :root {
-    /* ---- Light mode (primary) — §2 ---- */
-    --bg-primary:        #FDFAF5;
-    --bg-secondary:      #F5F0E8;
-    --bg-tertiary:       #EDE7D9;
-
-    --brand-green:       #4CAF72;
-    --green-ink:         #2F7A4C;   /* accessible green for text and links */
-    --green-press:       #3A8F5A;
-    --brand-brown:       #8B5E3C;
-
-    --accent-coral:      #E2593A;
-    --accent-lavender:   #7C5CBF;
-    --accent-sky:        #1F86B0;
-    --accent-gold:       #C98A1E;
-
-    --text-primary:      #2C1810;
-    --text-secondary:    #6B4E3D;
-    --text-tertiary:     #9C8274;
-
-    --on-green:          #FFFFFF;
-
-    --hairline:          #E6D6C2;
-    --hairline-soft:     #EFE3D3;
-    --card-bg:           #F7F2EA;
-    --card-bg-2:         #FBF7F0;
-    --chip-bg:           #FFFFFF;
-    --dot-leader:        #CDBAA3;
-    --glass:             rgba(253, 250, 245, 0.78);
-
-    /* §6 Shadows — warm-tinted, never cool grey */
-    --shadow-card:   0 4px 14px rgba(139, 94, 60, 0.07);
-    --shadow-float:  0 10px 28px rgba(139, 94, 60, 0.16);
-    --shadow-subtle: 0 2px 6px  rgba(139, 94, 60, 0.05);
-    --shadow-icon:   0 14px 36px rgba(139, 94, 60, 0.26);
-
-    /* §5 Radius */
-    --r-sm: 8px;  --r-md: 14px;  --r-lg: 20px;  --r-xl: 28px;  --r-pill: 999px;
-
-    /* §4 Spacing (8pt grid) */
-    --s-4: 4px;   --s-8: 8px;   --s-12: 12px;  --s-16: 16px;
-    --s-20: 20px; --s-24: 24px; --s-32: 32px;  --s-48: 48px;
-
-    --header-h: 60px;
-
-    /* §3 AS-BUILT — SF system font everywhere */
-    --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
-               "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-round: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", var(--font-ui);
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<script>
+/* Runs before the first paint: pick the theme (saved choice, else the system's light or dark)
+   so the page never flashes the wrong one. On an English page, send a first-time visitor
+   whose browser speaks one of our other languages to the same page in that language, once. */
+(function () {
+  var d = document.documentElement, t = null, l = null;
+  try { t = localStorage.getItem('bw-theme'); l = localStorage.getItem('bw-lang'); } catch (e) {}
+  if (!/^(light|dark|retro|marginalia)$/.test(t || '')) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  d.setAttribute('data-theme', t);
+  d.className = 'js';
+  if (true && !l) {
+    var n = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    var map = [['pl','pl'],['es','es'],['fr','fr'],['it','it'],['pt','pt-br'],['nl','nl'],['sv','sv'],['da','da'],['nb','nb'],['no','nb'],['nn','nb'],['fi','fi'],['cs','cs'],['hu','hu'],['id','id'],['ms','ms'],['vi','vi'],
+               ['zh-tw','zh-hant'],['zh-hk','zh-hant'],['zh-mo','zh-hant'],['zh-hant','zh-hant'],['zh','zh-hans'],['ja','ja'],['ko','ko'],['hi','hi'],['bn','bn'],['mr','mr'],['ta','ta'],['te','te']];
+    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/privacy/' + location.hash); break; }
   }
-
-  /* ---- Dark mode — AS-BUILT: neutral iOS grey, NOT warm brown.
-          Warmth comes from accent tints, gold glow and the mascot. ---- */
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg-primary:        #000000;
-      --bg-secondary:      #1C1C1E;
-      --bg-tertiary:       #2C2C2E;
-
-      --brand-green:       #5DC882;
-      --green-ink:         #6FD693;
-      --green-press:       #4AAF6E;
-      --brand-brown:       #C49A70;
-
-      --accent-coral:      #FF8A65;
-      --accent-lavender:   #B39DDB;
-      --accent-sky:        #64C7EB;
-      --accent-gold:       #F0B44C;
-
-      --text-primary:      #F2F2F7;
-      --text-secondary:    #A8A8AD;
-      --text-tertiary:     #8A8A8F;
-
-      --on-green:          #06140C;
-
-      --hairline:          #303032;
-      --hairline-soft:     #262628;
-      --card-bg:           #131315;
-      --card-bg-2:         #1C1C1E;
-      --chip-bg:           #1C1C1E;
-      --dot-leader:        #4A4A50;
-      --glass:             rgba(0, 0, 0, 0.72);
-
-      --shadow-card:   0 4px 16px rgba(0, 0, 0, 0.6);
-      --shadow-float:  0 12px 30px rgba(0, 0, 0, 0.7);
-      --shadow-subtle: 0 2px 8px  rgba(0, 0, 0, 0.5);
-      --shadow-icon:   0 16px 44px rgba(0, 0, 0, 0.75);
+})();
+</script>
+<script>
+/* PostHog, cookieless: nothing is stored on the visitor's device and no one is identified.
+   The key below is PostHog's public "project key": it can only send events, never read them.
+   Runs only on ilovebookworm.com (add ?ph=1 to a local preview to test, tagged env=preview). */
+(function () {
+  var live = location.hostname === 'ilovebookworm.com', test = /[?&]ph=1\b/.test(location.search);
+  if (!live && !test) return;
+  // Session replay only for visitors who said yes on the consent card (site.js); everyone else stays cookieless.
+  var replay = false;
+  try {
+    replay = localStorage.getItem('bw-replay') === 'yes';
+    // without consent nothing of PostHog's may stay in this browser (covers a withdrawal, whatever wrote last)
+    if (!replay) {
+      Object.keys(localStorage).forEach(function (k) { if (/^ph_|posthog/.test(k)) localStorage.removeItem(k); });
+      document.cookie.split(';').forEach(function (c) {
+        var n = c.split('=')[0].trim();
+        if (/^ph_|posthog/.test(n)) { document.cookie = n + '=; Max-Age=0; path=/; domain=' + location.hostname; document.cookie = n + '=; Max-Age=0; path=/'; }
+      });
     }
-  }
-
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html {
-    scroll-behavior: smooth;
-    scroll-padding-top: calc(var(--header-h) + 20px);
-    -webkit-text-size-adjust: 100%;
-  }
-
-  body {
-    font-family: var(--font-ui);
-    background: var(--bg-primary);
-    color: var(--text-primary);
-    font-size: 16px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    overflow-x: hidden;
-  }
-
-  a { color: var(--green-ink); text-decoration: none; font-weight: 500; }
-  a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  :focus-visible { outline: 2.5px solid var(--brand-green); outline-offset: 3px; border-radius: var(--r-sm); }
-  em { font-style: italic; }
-  strong { color: var(--text-primary); font-weight: 600; }
-
-  .sr-only {
-    position: absolute; width: 1px; height: 1px; overflow: hidden;
-    clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
-  }
-
-  /* ============================================================
-     Reading progress — the app's progress-bar language (§7.4)
-     ============================================================ */
-  .progress {
-    position: fixed; inset: 0 auto auto 0;
-    height: 3px; width: 100%;
-    transform: scaleX(0); transform-origin: 0 50%;
-    background: var(--brand-green);
-    z-index: 60;
-    will-change: transform;
-  }
-
-  /* ============================================================
-     Sticky glass header — §7.11 nav bar treatment
-     ============================================================ */
-  .topbar {
-    position: fixed; inset: 0 0 auto 0;
-    height: var(--header-h);
-    z-index: 50;
-    display: flex; align-items: center;
-    padding: 0 var(--s-20);
-    background: var(--glass);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid transparent;
-    transition: border-color 0.25s ease;
-  }
-  .topbar.stuck { border-bottom-color: var(--hairline); }
-  .topbar-inner {
-    width: 100%; max-width: 1040px; margin: 0 auto;
-    display: flex; align-items: center; gap: var(--s-12);
-  }
-  .topbar .mark { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .skip-link {
-    position: fixed;
-    left: 16px;
-    top: 12px;
-    z-index: 80;
-    transform: translateY(-140%);
-    padding: 10px 14px;
-    border-radius: var(--r-pill);
-    background: var(--brand-green);
-    color: var(--on-green);
-    box-shadow: var(--shadow-float);
-    transition: transform 0.2s ease;
-  }
-  .skip-link:focus { transform: translateY(0); text-decoration: none; }
-  .topbar .mark img, .topbar .mark .fallback {
-    width: 42px; height: 42px; flex: 0 0 42px;
-    border-radius: 10px;
-    box-shadow: var(--shadow-subtle);
-  }
-  .wordmark {
-    font-size: 18px; font-weight: 700; letter-spacing: -0.015em;
-    color: var(--text-primary);
-  }
-  .topbar .doc-label {
-    margin-left: auto;
-    font-size: 12px; font-weight: 600;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--text-tertiary);
-    white-space: nowrap;
-  }
-
-  /* ============================================================
-     App icon — pixel art kept crisp, iOS squircle, §17.5 glow
-     ============================================================ */
-  .app-icon, .fallback {
-    display: block;
-    object-fit: cover;
-    border-radius: 22.37%;             /* iOS squircle approximation */
-    background: var(--bg-tertiary);
-    /* Smooth scaling: the icon is a high-resolution render of the pixel art,
-       so it is always being scaled DOWN here — nearest-neighbour would alias
-       it badly. Switch to `pixelated` only if you swap in a true low-res PNG. */
-  }
-  /* Shown only if icon.png is missing, so the page never breaks */
-  .fallback {
-    display: grid; place-items: center;
-    font-size: 0.52em; line-height: 1;
-    image-rendering: auto;
-    background: linear-gradient(158deg,
-      color-mix(in srgb, var(--brand-green) 30%, var(--bg-secondary)),
-      color-mix(in srgb, var(--brand-brown) 26%, var(--bg-secondary)));
-  }
-
-  /* ============================================================
-     Hero — App Store product-header energy
-     ============================================================ */
-  .hero {
-    position: relative;
-    text-align: center;
-    padding: calc(var(--header-h) + 56px) var(--s-20) var(--s-48);
-    overflow: hidden;
-    isolation: isolate;
-  }
-  .hero::before {                       /* §17.5 gold-glow hero */
-    content: "";
-    position: absolute; left: 50%; top: 40px;
-    width: 640px; height: 460px; margin-left: -320px;
-    z-index: -1;
-    background: radial-gradient(closest-side,
-      color-mix(in srgb, var(--accent-gold) 24%, transparent),
-      transparent 72%);
-    filter: blur(10px);
-    pointer-events: none;
-  }
-  .hero::after {                        /* soft green counter-light */
-    content: "";
-    position: absolute; left: 50%; top: 150px;
-    width: 520px; height: 320px; margin-left: -260px;
-    z-index: -1;
-    background: radial-gradient(closest-side,
-      color-mix(in srgb, var(--brand-green) 13%, transparent), transparent 70%);
-    filter: blur(16px);
-    pointer-events: none;
-  }
-
-  .hero-icon {
-    width: clamp(136px, 18vw, 188px); height: clamp(136px, 18vw, 188px);
-    margin: 0 auto var(--s-24);
-    box-shadow: var(--shadow-icon);
-    animation: float 5s ease-in-out infinite;
-  }
-  @keyframes float {
-    0%, 100% { transform: translateY(0)    rotate(-0.6deg); }
-    50%      { transform: translateY(-8px) rotate(0.6deg);  }
-  }
-
-  .eyebrow {
-    font-size: 12px; font-weight: 600;
-    letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--text-tertiary);
-    margin-bottom: var(--s-12);
-  }
-  .hero h1 {
-    font-size: clamp(42px, 9vw, 68px);
-    font-weight: 700; letter-spacing: -0.025em; line-height: 1.05;
-    margin-bottom: var(--s-16);
-  }
-  .hero h1 .accent { color: var(--green-ink); }
-  .lede {
-    color: var(--text-secondary);
-    font-size: clamp(17px, 2.2vw, 21px); line-height: 1.55;
-    max-width: 48ch; margin: 0 auto;
-    text-wrap: balance;
-  }
-
-  .badges {
-    display: flex; flex-wrap: wrap; justify-content: center;
-    gap: var(--s-8); margin-top: var(--s-24);
-  }
-  .badge {
-    display: inline-flex; align-items: center; gap: 7px;
-    padding: 7px 14px;
-    font-size: 13px; font-weight: 500;
-    color: var(--text-secondary);
-    background: var(--chip-bg);
-    border: 1px solid var(--hairline);
-    border-radius: var(--r-pill);
-    box-shadow: var(--shadow-subtle);
-  }
-  .badge svg { width: 14px; height: 14px; color: var(--tint, var(--brand-green)); }
-  .badge time { font-family: var(--font-round); font-variant-numeric: tabular-nums; }
-
-  /* ============================================================
-     Layout — sticky rail on wide screens
-     ============================================================ */
-  .shell { max-width: 1040px; margin: 0 auto; padding: 0 var(--s-20) var(--s-48); }
-  .layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-32); }
-  .content { max-width: 720px; width: 100%; margin: 0 auto; min-width: 0; }
-  .rail { display: none; }
-
-  @media (min-width: 1060px) {
-    .layout { grid-template-columns: 232px minmax(0, 1fr); gap: var(--s-48); align-items: start; }
-    .rail { position: sticky; top: calc(var(--header-h) + var(--s-24)); display: block; }
-    .content { margin: 0; }
-    .contents-inline { display: none; }
-  }
-
-  /* ============================================================
-     §17.1 Warm card — the canonical container
-     ============================================================ */
-  .card {
-    background: var(--card-bg);
-    border: 1px solid var(--hairline-soft);
-    border-radius: var(--r-lg);
-    box-shadow: var(--shadow-card);
-  }
-  .row-divider {                        /* §17.1 inset rowDivider */
-    height: 1px; border: 0;
-    background: var(--hairline-soft);
-    margin-left: 68px;
-  }
-
-  /* ============================================================
-     §17.2 Icon medallion
-     ============================================================ */
-  .medallion {
-    flex: 0 0 40px; width: 40px; height: 40px;
-    border-radius: var(--r-pill);
-    display: grid; place-items: center;
-    background: var(--bg-tertiary);
-    background: color-mix(in srgb, var(--tint) 15%, transparent);
-    color: var(--tint);
-  }
-  .medallion svg { width: 19px; height: 19px; }
-
-  .t-green    { --tint: var(--brand-green); }
-  .t-brown    { --tint: var(--brand-brown); }
-  .t-gold     { --tint: var(--accent-gold); }
-  .t-lavender { --tint: var(--accent-lavender); }
-  .t-sky      { --tint: var(--accent-sky); }
-  .t-coral    { --tint: var(--accent-coral); }
-
-  /* ============================================================
-     §17.3 Café-menu section header
-     ============================================================ */
-  .menu-head {
-    display: flex; align-items: center; gap: var(--s-16);
-    margin: var(--s-48) 0 var(--s-20);
-  }
-  .menu-head::before, .menu-head::after {
-    content: ""; flex: 1 1 auto; height: 1px; background: var(--hairline);
-  }
-  .menu-head span {
-    flex: 0 0 auto;
-    font-size: 12px; font-weight: 600;
-    letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--text-tertiary);
-  }
-  .menu-head:first-child { margin-top: var(--s-8); }
-
-  /* ============================================================
-     At a glance
-     ============================================================ */
-  .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(196px, 1fr)); gap: var(--s-12); }
-  .glance .card { padding: var(--s-20) 18px; background: var(--card-bg-2); }
-  .glance .medallion { margin-bottom: var(--s-12); }
-  .glance h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 3px; }
-  .glance p { font-size: 14px; line-height: 1.5; color: var(--text-secondary); }
-
-  /* ============================================================
-     §17.4 Dotted leader — contents
-     ============================================================ */
-  .contents { padding: 18px var(--s-20) 12px; }
-  .contents-title {
-    font-size: 11px; font-weight: 600; letter-spacing: 0.16em;
-    text-transform: uppercase; color: var(--text-tertiary);
-    margin-bottom: var(--s-8);
-  }
-  .leader {
-    display: flex; align-items: baseline; gap: 8px;
-    padding: 6px 0;
-    font-size: 14.5px; font-weight: 500;
-    color: var(--text-secondary);
-    text-decoration: none;
-    transition: color 0.18s ease;
-  }
-  .leader:hover { text-decoration: none; color: var(--text-primary); }
-  .leader.active { color: var(--green-ink); font-weight: 600; }
-  .leader.active .leader-num { color: var(--green-ink); }
-  .leader-name { flex: 0 1 auto; }
-  .leader-dots {
-    flex: 1 1 auto; height: 2px; min-width: 12px;
-    transform: translateY(-3px);
-    background-image: radial-gradient(circle, var(--dot-leader) 1px, transparent 1.2px);
-    background-size: 6px 2px; background-repeat: repeat-x;
-  }
-  .leader-num {
-    flex: 0 0 auto;
-    font-family: var(--font-round); font-variant-numeric: tabular-nums;
-    font-size: 13px; font-weight: 600; color: var(--text-tertiary);
-  }
-  .rail .contents { padding: var(--s-16) 18px 10px; }
-
-  /* ============================================================
-     Policy sections
-     ============================================================ */
-  .section { padding: var(--s-24); scroll-margin-top: calc(var(--header-h) + 20px); }
-  .section + .section { margin-top: var(--s-16); }
-
-  .section-head { display: flex; align-items: center; gap: 14px; margin-bottom: var(--s-16); }
-  .section-head h2 { font-size: 20.5px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
-  .section-index {
-    display: block;
-    font-family: var(--font-round);
-    font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
-    color: var(--text-tertiary); margin-bottom: 2px;
-  }
-
-  .section p { color: var(--text-secondary); font-size: 15.5px; line-height: 1.62; }
-  .section p + p { margin-top: var(--s-12); }
-  /* A paragraph after a bullet list needs the same gap as one after a paragraph.
-     Only `p + p` was spaced, so the closing line of §5 and §10 sat hard against
-     the final bullet and read as part of it. */
-  .section ul + p { margin-top: var(--s-12); }
-  .section h3 {
-    font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--text-tertiary);
-    margin: var(--s-24) 0 var(--s-4);
-  }
-
-  .list { list-style: none; margin-top: var(--s-12); }
-  .list li {
-    position: relative; padding-left: 22px; margin-bottom: 10px;
-    color: var(--text-secondary); font-size: 15.5px; line-height: 1.6;
-  }
-  .list li:last-child { margin-bottom: 0; }
-  .list li::before {
-    content: ""; position: absolute; left: 3px; top: 9px;
-    width: 6px; height: 6px; border-radius: var(--r-pill);
-    background: var(--brand-green);
-  }
-
-  .callout {
-    display: flex; gap: 14px;
-    background: color-mix(in srgb, var(--brand-green) 11%, transparent);
-    border: 1px solid color-mix(in srgb, var(--brand-green) 24%, transparent);
-    border-radius: var(--r-md);
-    padding: var(--s-16);
-  }
-  .callout svg { flex: 0 0 20px; width: 20px; height: 20px; color: var(--brand-green); margin-top: 3px; }
-  .callout p { color: var(--text-primary); font-size: 15.5px; }
-  /* When a callout follows body copy inside a section, it needs the same
-     rhythm as a paragraph would. */
-  .section p + .callout, .section ul + .callout { margin-top: var(--s-16); }
-
-  /* Feature / service rows */
-  .rows { margin-top: var(--s-12); }
-  .row { display: flex; align-items: flex-start; gap: 14px; padding: 14px 0; }
-  .row-body { min-width: 0; }
-  .row-title { font-size: 15.5px; font-weight: 600; letter-spacing: -0.01em; color: var(--text-primary); }
-  .row-sub { font-size: 14.5px; line-height: 1.55; color: var(--text-secondary); margin-top: 2px; }
-  .row-meta { font-size: 13.5px; line-height: 1.5; color: var(--text-tertiary); margin-top: 7px; }
-  .row-meta b {
-    font-size: 10.5px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase;
-    color: var(--text-tertiary); margin-right: 7px;
-  }
-
-  /* "What we never do" */
-  .never { display: grid; gap: var(--s-8); margin-top: var(--s-12); list-style: none; }
-  .never li {
-    display: flex; align-items: center; gap: 14px;
-    padding: 11px 14px;
-    background: color-mix(in srgb, var(--accent-coral) 7%, transparent);
-    border: 1px solid color-mix(in srgb, var(--accent-coral) 16%, transparent);
-    border-radius: var(--r-md);
-  }
-  .never .medallion { flex-basis: 30px; width: 30px; height: 30px; }
-  .never .medallion svg { width: 15px; height: 15px; }
-  .never span { font-size: 15px; color: var(--text-secondary); }
-
-  /* ============================================================
-     Contact — §17.5 glow + §7.1 primary pill button
-     ============================================================ */
-  .contact {
-    position: relative; overflow: hidden;
-    text-align: center;
-    padding: var(--s-32) var(--s-24);
-    margin-top: var(--s-32);
-    border-radius: var(--r-xl);
-  }
-  .contact::before {
-    content: "";
-    position: absolute; left: 50%; top: -60px;
-    width: 320px; height: 320px; margin-left: -160px;
-    border-radius: var(--r-pill);
-    background: radial-gradient(closest-side,
-      color-mix(in srgb, var(--accent-gold) 24%, transparent), transparent 70%);
-    filter: blur(10px); pointer-events: none;
-  }
-  .contact > * { position: relative; }
-  .contact .contact-icon { width: 60px; height: 60px; margin: 0 auto var(--s-16); box-shadow: var(--shadow-float); }
-  .contact h2 { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: var(--s-8); }
-  .contact p { color: var(--text-secondary); font-size: 15.5px; max-width: 38ch; margin: 0 auto var(--s-20); }
-
-  .btn {
-    display: inline-flex; align-items: center; gap: var(--s-8);
-    height: 52px; padding: 0 var(--s-24);
-    background: var(--brand-green); color: var(--on-green);
-    font-size: 16px; font-weight: 600;
-    border-radius: var(--r-pill);
-    box-shadow: var(--shadow-float);
-    /* §17.6 BouncyButtonStyle */
-    transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.3), background-color 0.18s ease;
-  }
-  .btn:hover { background: var(--green-press); text-decoration: none; }
-  .btn:active { transform: scale(0.96); }
-  .btn svg { width: 19px; height: 19px; }
-  .contact .mail { display: block; margin-top: var(--s-16); font-size: 14px; color: var(--text-tertiary); }
-  .contact .mail a { color: var(--text-secondary); font-weight: 500; }
-
-  /* ============================================================
-     Footer
-     ============================================================ */
-  footer {
-    border-top: 1px solid var(--hairline-soft);
-    text-align: center;
-    padding: var(--s-32) var(--s-20) calc(var(--s-48) + env(safe-area-inset-bottom));
-    color: var(--text-tertiary); font-size: 13px; line-height: 1.7;
-  }
-  footer .foot-icon { width: 40px; height: 40px; margin: 0 auto var(--s-12); box-shadow: var(--shadow-subtle); }
-  footer a { color: var(--text-secondary); font-weight: 500; }
-
-  /* §17.8 Adaptive circular icon button */
-  .to-top {
-    position: fixed; right: var(--s-20);
-    bottom: calc(var(--s-20) + env(safe-area-inset-bottom));
-    width: 46px; height: 46px; z-index: 40;
-    display: grid; place-items: center;
-    border: 1px solid var(--hairline);
-    border-radius: var(--r-pill);
-    background: var(--chip-bg); color: var(--brand-green);
-    box-shadow: var(--shadow-float); cursor: pointer;
-    opacity: 0; visibility: hidden; transform: translateY(10px) scale(0.9);
-    transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3), visibility 0.25s;
-  }
-  .to-top.show { opacity: 1; visibility: visible; transform: none; }
-  .to-top:active { transform: scale(0.92); }
-  .to-top svg { width: 20px; height: 20px; }
-
-  /* §17.7 Staggered rise-in — never leaves content invisible without JS */
-  .js .rise { opacity: 0; transform: translateY(14px); }
-  .js .rise.in {
-    opacity: 1; transform: none;
-    transition: opacity 0.5s ease, transform 0.6s cubic-bezier(0.2, 0.8, 0.25, 1);
-    transition-delay: var(--d, 0s);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .hero-icon { animation: none; }
-    .js .rise { opacity: 1; transform: none; }
-    *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
-  }
-
-  @media (max-width: 560px) {
-    .hero { padding: calc(var(--header-h) + 40px) var(--s-20) var(--s-32); }
-    .hero-icon { width: 120px; height: 120px; }
-    .section { padding: var(--s-20) var(--s-16); }
-    .row-divider { margin-left: 54px; }
-    .menu-head { margin: var(--s-32) 0 var(--s-16); }
-    .topbar .doc-label { display: none; }
-  }
-  .replay-stop { appearance: none; cursor: pointer; font: inherit; font-weight: 600; padding: 10px 16px; min-height: 44px; border-radius: 12px; border: 1.5px solid currentColor; background: transparent; color: inherit; }
-  #replay-msg { display: block; margin-top: 8px; opacity: .8; }
-</style>
+  } catch (e) {}
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlag resetPersonPropertiesForFlag setGroupPropertiesForFlag resetGroupPropertiesForFlag reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_zCVZ7oSoCiGgK4fNJKATcZubkkuYVdNw6i5iUNwRQaaJ', {
+    api_host: 'https://eu.i.posthog.com',
+    ui_host: 'https://eu.posthog.com',
+    persistence: replay ? 'localStorage+cookie' : 'memory', // without consent: no cookies, no localStorage
+    person_profiles: 'identified_only', // nobody is identified, so no person profiles are made
+    autocapture: false,                 // only the events named in site.js, never page text or input
+    capture_pageview: true,
+    capture_pageleave: true,            // carries how far down the page the visitor scrolled
+    disable_session_recording: !replay,
+    session_recording: { maskAllInputs: true }, // typed values never leave the browser
+    disable_surveys: true,
+    advanced_disable_feature_flags: true
+  });
+  posthog.register({ platform: 'web', site: 'ilovebookworm.com', env: live ? 'production' : 'preview', page_id: 'privacy', page_lang: 'en', replay: replay ? 'on' : 'off' });
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ilovebookworm.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Privacy",
+          "item": "https://ilovebookworm.com/privacy/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/site.css?v=4f27db70">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<a class="skip-link" href="#policy">Skip to policy</a>
-
-<div class="progress" role="presentation"></div>
-
-<!-- SF-Symbol-style icon set (§10) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="4" y="10" width="16" height="11" rx="3.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="i-eyeslash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 3l18 18"/><path d="M10.6 6.3A9.6 9.6 0 0 1 12 6.2c5 0 9 5.8 9 5.8a17 17 0 0 1-3.2 3.8"/><path d="M6.3 8.2A17 17 0 0 0 3 12s4 5.8 9 5.8a9 9 0 0 0 3.4-.7"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
-  <symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="8" r="3.6"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4 4.5h5.5A2.5 2.5 0 0 1 12 7v13a2.2 2.2 0 0 0-2.2-2.2H4z"/><path d="M20 4.5h-5.5A2.5 2.5 0 0 0 12 7v13a2.2 2.2 0 0 1 2.2-2.2H20z"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
-  <symbol id="i-iphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="6" y="2.6" width="12" height="18.8" rx="3"/><path d="M10.5 5.4h3"/></symbol>
-  <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M7 18a4 4 0 0 1-.4-8A5.3 5.3 0 0 1 17 10.6 3.7 3.7 0 0 1 16.6 18z"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4 20h16"/><path d="M7 20v-6"/><path d="M12 20V6"/><path d="M17 20v-9"/></symbol>
-  <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 13.8a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7l-1.3 1.3"/><path d="M14 10.2a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 0 0 5.7 5.7l1.3-1.3"/></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="3.5" y="9.5" width="17" height="11" rx="2.2"/><path d="M3.5 13.5h17M12 9.5v11"/><path d="M12 9.5S10.6 4 8.2 4a2.2 2.2 0 0 0 0 5.5zM12 9.5S13.4 4 15.8 4a2.2 2.2 0 0 1 0 5.5z"/></symbol>
-  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M18 16.5V11a6 6 0 1 0-12 0v5.5L4.5 18.4h15z"/><path d="M10 21.2a2.3 2.3 0 0 0 4 0"/></symbol>
-  <symbol id="i-slash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="8.4"/><path d="M6.5 6.5l11 11"/></symbol>
-  <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4.5 6.8h15M9.5 6.8V4.6h5v2.2"/><path d="M6.6 6.8l.9 12.1a1.8 1.8 0 0 0 1.8 1.6h5.4a1.8 1.8 0 0 0 1.8-1.6l.9-12.1"/></symbol>
-  <symbol id="i-scales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 4.2v16M6 20.2h12M12 6.8l-6 1.6M12 6.8l6 1.6"/><path d="M3.2 14.2a2.8 2.8 0 0 0 5.6 0L6 8.4zM15.2 14.2a2.8 2.8 0 0 0 5.6 0L18 8.4z"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 3.4l7 2.6v5.4c0 4.3-2.9 7.7-7 9.2-4.1-1.5-7-4.9-7-9.2V6z"/><path d="M9.2 12.2l2 2 3.6-3.9"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="8.4"/><path d="M3.6 12h16.8"/><path d="M12 3.6a13 13 0 0 1 0 16.8 13 13 0 0 1 0-16.8z"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="8.4"/><path d="M12 7.2V12l3.2 2"/></symbol>
-  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
-  <symbol id="i-envelope" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="3" y="5.5" width="18" height="13" rx="2.6"/><path d="M3.8 7.2l7.1 5a2 2 0 0 0 2.2 0l7.1-5"/></symbol>
-  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 19V5.6"/><path d="M6.2 11.4L12 5.6l5.8 5.8"/></symbol>
-  <symbol id="i-apple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M15.6 12.4c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.15-2.8.85-3.5.85s-1.8-.83-3-.8c-1.5.02-2.9.9-3.7 2.25-1.6 2.75-.4 6.8 1.1 9 .75 1.1 1.6 2.3 2.8 2.25 1.1-.05 1.55-.72 2.9-.72s1.75.72 2.95.7c1.2-.02 2-1.1 2.75-2.2a9 9 0 0 0 1.2-2.5c-.03-.01-2.1-.8-2.1-3.5z"/><path d="M13.4 5.3c.6-.75 1-1.8.9-2.8-.87.04-1.9.58-2.55 1.3-.55.65-1.05 1.7-.9 2.7.97.08 1.95-.5 2.55-1.2z"/></symbol>
-</defs></svg>
-
-<!-- ---------- Sticky header ---------- -->
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="mark" href="#top" aria-label="BookWorm, back to top">
-      <img class="app-icon" src="../assets/icon.png" alt="" width="42" height="42" data-icon>
-      <span class="wordmark">BookWorm</span>
+<header class="nav" id="nav">
+  <div class="nav-pill">
+    <a class="brand" href="/#main" aria-label="BookWorm, back to top">
+      <img src="/assets/icon-180.png" alt="" width="34" height="34"><span>BookWorm</span>
     </a>
-    <span class="doc-label">Privacy Policy</span>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="/#how">How it works</a>
+      <a href="/#looks">Themes</a>
+      <a href="/guides/">Guides</a>
+      <a href="/reading-goal-calculator/">Calculator</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <div class="menu-wrap">
+      <button class="nav-tool" id="theme-btn" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="Theme">
+        <span class="swatch sw-light" id="theme-swatch"></span>
+      </button>
+      <div class="menu" id="theme-menu" role="menu" aria-label="Theme">
+        <p aria-hidden="true">Theme</p>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="light"><span class="swatch sw-light"></span>Light<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="dark"><span class="swatch sw-dark"></span>Dark<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="retro"><span class="swatch sw-retro"></span>Retro<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="marginalia"><span class="swatch sw-marginalia"></span>Marginalia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+      </div>
+    </div>
+    <div class="menu-wrap">
+      <button class="nav-tool" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language: English">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span class="code" aria-hidden="true">EN</span>
+      </button>
+      <nav class="menu" id="lang-menu" aria-label="Language">
+        <p aria-hidden="true">Language</p>
+        <a href="/privacy/" hreflang="en" lang="en" aria-current="page">English<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pl/" hreflang="pl" lang="pl">Polski<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/es/" hreflang="es" lang="es">Español<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fr/" hreflang="fr" lang="fr">Français<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/it/" hreflang="it" lang="it">Italiano<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pt-br/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nl/" hreflang="nl" lang="nl">Nederlands<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/sv/" hreflang="sv" lang="sv">Svenska<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/da/" hreflang="da" lang="da">Dansk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nb/" hreflang="nb" lang="nb">Norsk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fi/" hreflang="fi" lang="fi">Suomi<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/cs/" hreflang="cs" lang="cs">Čeština<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hu/" hreflang="hu" lang="hu">Magyar<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/id/" hreflang="id" lang="id">Bahasa Indonesia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hans/" hreflang="zh-hans" lang="zh-Hans">简体中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hant/" hreflang="zh-hant" lang="zh-Hant">繁體中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ja/" hreflang="ja" lang="ja">日本語<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ko/" hreflang="ko" lang="ko">한국어<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hi/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/bn/" hreflang="bn" lang="bn">বাংলা<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/mr/" hreflang="mr" lang="mr">मराठी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ta/" hreflang="ta" lang="ta">தமிழ்<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/te/" hreflang="te" lang="te">తెలుగు<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+      </nav>
+    </div>
+    <a class="get" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-privacy&mt=8" data-placement="nav">Get the app</a>
   </div>
 </header>
 
-<!-- ---------- Hero ---------- -->
-<div id="top"></div>
-<section class="hero">
-  <img class="app-icon hero-icon" src="../assets/icon.png"
-       alt="The BookWorm app icon: a bookworm reading in a lamp-lit burrow"
-       width="188" height="188" data-icon data-fallback-emoji="🐛">
-  <p class="eyebrow">BookWorm for iOS</p>
-  <h1>Privacy <span class="accent">Policy</span></h1>
-  <p class="lede">Your reading life is personal. Here is exactly what BookWorm does, and never does, with your data.</p>
-  <div class="badges">
-    <span class="badge" style="--tint:var(--accent-gold)">
-      <svg aria-hidden="true"><use href="#i-clock"/></svg>
-      Updated <time datetime="2026-12-01">1 December 2026</time>
-    </span>
-    <span class="badge">
-      <svg aria-hidden="true"><use href="#i-apple"/></svg>
-      iOS
-    </span>
-    <span class="badge" style="--tint:var(--accent-lavender)">
-      <svg aria-hidden="true"><use href="#i-shield"/></svg>
-      No account needed
-    </span>
-  </div>
-</section>
+<main id="main">
+  <article class="pp">
+    <header class="page-head pp-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="https://ilovebookworm.com/">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
+        <p class="eyebrow">Privacy policy</p>
+        <h1>Your reading life is yours.</h1>
+        <p class="lede">Here is exactly what BookWorm does, and never does, with your data. This policy covers the BookWorm app for iPhone and iPad, and this website.</p>
+        <p class="meta">Updated <time datetime="2026-12-01">1 December 2026</time><span aria-hidden="true"> · </span>No account needed<span aria-hidden="true"> · </span><a href="mailto:adam@ilovebookworm.com">adam@ilovebookworm.com</a></p>
+      </div>
+    </header>
 
-<div class="shell">
-  <div class="layout">
-
-    <!-- ---------- Sticky rail (wide screens) ---------- -->
-    <aside class="rail">
-      <nav class="card contents" aria-label="Sections">
-        <p class="contents-title">Contents</p>
-        <a class="leader" href="#s1"><span class="leader-name">Who we are</span><span class="leader-dots"></span><span class="leader-num">01</span></a>
-        <a class="leader" href="#s2"><span class="leader-name">Our principle</span><span class="leader-dots"></span><span class="leader-num">02</span></a>
-        <a class="leader" href="#s3"><span class="leader-name">On your device</span><span class="leader-dots"></span><span class="leader-num">03</span></a>
-        <a class="leader" href="#s4"><span class="leader-name">iCloud sync</span><span class="leader-dots"></span><span class="leader-num">04</span></a>
-        <a class="leader" href="#s5"><span class="leader-name">Analytics</span><span class="leader-dots"></span><span class="leader-num">05</span></a>
-        <a class="leader" href="#s6"><span class="leader-name">Third parties</span><span class="leader-dots"></span><span class="leader-num">06</span></a>
-        <a class="leader" href="#s7"><span class="leader-name">Tips</span><span class="leader-dots"></span><span class="leader-num">07</span></a>
-        <a class="leader" href="#s8"><span class="leader-name">Notifications</span><span class="leader-dots"></span><span class="leader-num">08</span></a>
-        <a class="leader" href="#s9"><span class="leader-name">What we never do</span><span class="leader-dots"></span><span class="leader-num">09</span></a>
-        <a class="leader" href="#s10"><span class="leader-name">Deletion</span><span class="leader-dots"></span><span class="leader-num">10</span></a>
-        <a class="leader" href="#s11"><span class="leader-name">Your rights</span><span class="leader-dots"></span><span class="leader-num">11</span></a>
-        <a class="leader" href="#s12"><span class="leader-name">Children</span><span class="leader-dots"></span><span class="leader-num">12</span></a>
-        <a class="leader" href="#s13"><span class="leader-name">Security</span><span class="leader-dots"></span><span class="leader-num">13</span></a>
-        <a class="leader" href="#s14"><span class="leader-name">Transfers</span><span class="leader-dots"></span><span class="leader-num">14</span></a>
-        <a class="leader" href="#s15"><span class="leader-name">Changes</span><span class="leader-dots"></span><span class="leader-num">15</span></a>
-      </nav>
-    </aside>
-
-    <main class="content" id="policy">
-
-      <!-- ---------- At a glance ---------- -->
-      <h2 class="menu-head rise"><span>Privacy at a glance</span></h2>
-      <div class="glance">
-        <div class="card rise" style="--d:.05s">
-          <div class="medallion t-green"><svg aria-hidden="true"><use href="#i-lock"/></svg></div>
-          <h3>Stays on your device</h3>
+    <div class="wrap">
+      <ul class="pp-glance" aria-label="Privacy at a glance">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <h2>Stays on your device</h2>
           <p>Your books and reading history live on your iPhone and in your own private iCloud.</p>
-        </div>
-        <div class="card rise" style="--d:.1s">
-          <div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-eyeslash"/></svg></div>
-          <h3>No tracking, no ads</h3>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.3A9.6 9.6 0 0 1 12 6.2c5 0 9 5.8 9 5.8a17 17 0 0 1-3.2 3.8"/><path d="M6.3 8.2A17 17 0 0 0 3 12s4 5.8 9 5.8a9 9 0 0 0 3.4-.7"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+          <h2>No tracking, no ads</h2>
           <p>We never track you across apps or websites, and there is no advertising anywhere.</p>
-        </div>
-        <div class="card rise" style="--d:.15s">
-          <div class="medallion t-lavender"><svg aria-hidden="true"><use href="#i-person"/></svg></div>
-          <h3>No account, no selling</h3>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg>
+          <h2>No account, no selling</h2>
           <p>No sign-up required. We never sell or share your personal data. Ever.</p>
-        </div>
-      </div>
+        </li>
+      </ul>
 
-      <!-- ---------- Inline contents (narrow screens) ---------- -->
-      <div class="contents-inline">
-        <h2 class="menu-head rise"><span>Contents</span></h2>
-        <nav class="card contents rise" aria-label="Table of contents">
-          <p class="contents-title">Jump to a section</p>
-          <a class="leader" href="#s1"><span class="leader-name">Who we are</span><span class="leader-dots"></span><span class="leader-num">01</span></a>
-          <a class="leader" href="#s2"><span class="leader-name">Our privacy principle</span><span class="leader-dots"></span><span class="leader-num">02</span></a>
-          <a class="leader" href="#s3"><span class="leader-name">Information stored on your device</span><span class="leader-dots"></span><span class="leader-num">03</span></a>
-          <a class="leader" href="#s4"><span class="leader-name">iCloud sync</span><span class="leader-dots"></span><span class="leader-num">04</span></a>
-          <a class="leader" href="#s5"><span class="leader-name">Analytics</span><span class="leader-dots"></span><span class="leader-num">05</span></a>
-          <a class="leader" href="#s6"><span class="leader-name">Third-party services</span><span class="leader-dots"></span><span class="leader-num">06</span></a>
-          <a class="leader" href="#s7"><span class="leader-name">Purchases &amp; tips</span><span class="leader-dots"></span><span class="leader-num">07</span></a>
-          <a class="leader" href="#s8"><span class="leader-name">Notifications</span><span class="leader-dots"></span><span class="leader-num">08</span></a>
-          <a class="leader" href="#s9"><span class="leader-name">What we do not do</span><span class="leader-dots"></span><span class="leader-num">09</span></a>
-          <a class="leader" href="#s10"><span class="leader-name">Data retention &amp; deletion</span><span class="leader-dots"></span><span class="leader-num">10</span></a>
-          <a class="leader" href="#s11"><span class="leader-name">Your privacy rights</span><span class="leader-dots"></span><span class="leader-num">11</span></a>
-          <a class="leader" href="#s12"><span class="leader-name">Children's privacy</span><span class="leader-dots"></span><span class="leader-num">12</span></a>
-          <a class="leader" href="#s13"><span class="leader-name">Data security</span><span class="leader-dots"></span><span class="leader-num">13</span></a>
-          <a class="leader" href="#s14"><span class="leader-name">International data transfers</span><span class="leader-dots"></span><span class="leader-num">14</span></a>
-          <a class="leader" href="#s15"><span class="leader-name">Changes to this policy</span><span class="leader-dots"></span><span class="leader-num">15</span></a>
+      <div class="pp-layout">
+        <details class="pp-toc-mobile">
+          <summary>Contents<i aria-hidden="true"></i></summary>
+          <ol>
+            <li><a href="#s1">Who we are</a></li>
+            <li><a href="#s2">Our privacy principle</a></li>
+            <li><a href="#s3">On your device</a></li>
+            <li><a href="#s4">iCloud sync</a></li>
+            <li><a href="#s5">Analytics</a></li>
+            <li><a href="#s6">Third-party services</a></li>
+            <li><a href="#s7">Purchases and tips</a></li>
+            <li><a href="#s8">Notifications</a></li>
+            <li><a href="#s9">What we do not do</a></li>
+            <li><a href="#s10">Retention and deletion</a></li>
+            <li><a href="#s11">Your privacy rights</a></li>
+            <li><a href="#s12">Children's privacy</a></li>
+            <li><a href="#s13">Data security</a></li>
+            <li><a href="#s14">International transfers</a></li>
+            <li><a href="#s15">Changes to this policy</a></li>
+          </ol>
+        </details>
+
+        <nav class="pp-toc" aria-label="Contents">
+          <p class="pp-toc-title">Contents</p>
+          <div class="pp-toc-list">
+            <span class="pp-toc-mark" aria-hidden="true"></span>
+            <p class="pp-toc-group">The basics</p>
+            <a href="#s1"><span>01</span>Who we are</a>
+            <a href="#s2"><span>02</span>Our principle</a>
+            <p class="pp-toc-group">Your data</p>
+            <a href="#s3"><span>03</span>On your device</a>
+            <a href="#s4"><span>04</span>iCloud sync</a>
+            <a href="#s5"><span>05</span>Analytics</a>
+            <p class="pp-toc-group">Who else is involved</p>
+            <a href="#s6"><span>06</span>Third parties</a>
+            <a href="#s7"><span>07</span>Purchases and tips</a>
+            <a href="#s8"><span>08</span>Notifications</a>
+            <p class="pp-toc-group">Your control</p>
+            <a href="#s9"><span>09</span>What we never do</a>
+            <a href="#s10"><span>10</span>Deletion</a>
+            <a href="#s11"><span>11</span>Your rights</a>
+            <p class="pp-toc-group">The fine print</p>
+            <a href="#s12"><span>12</span>Children</a>
+            <a href="#s13"><span>13</span>Security</a>
+            <a href="#s14"><span>14</span>Transfers</a>
+            <a href="#s15"><span>15</span>Changes</a>
+          </div>
         </nav>
+
+        <div class="pp-body">
+
+          <p class="pp-group">The basics</p>
+
+          <section class="pp-sec" id="s1" aria-labelledby="s1-t">
+            <h2 id="s1-t"><span class="pp-num">01</span>Who we are<a class="pp-anchor" href="#s1" aria-label="Link to Who we are">#</a></h2>
+            <p>BookWorm ("the app", "we", "us", or "our") is a reading tracker for iOS that helps you log books, follow your reading progress, build reading streaks, and organise your personal library. This Privacy Policy explains how we handle information when you use the app.</p>
+            <p>This policy applies to the BookWorm iOS application distributed through the Apple App Store, and to this website. By using BookWorm, you agree to the practices described here.</p>
+          </section>
+
+          <section class="pp-sec" id="s2" aria-labelledby="s2-t">
+            <h2 id="s2-t"><span class="pp-num">02</span>Our privacy principle<a class="pp-anchor" href="#s2" aria-label="Link to Our privacy principle">#</a></h2>
+            <blockquote class="pp-principle">
+              <p><strong>BookWorm is built to be private by design.</strong> The app works without an account, without a login, and without sending your library to our servers. Your reading data belongs to you. It stays on your device and, if you choose, syncs privately through <em>your own</em> iCloud account.</p>
+            </blockquote>
+          </section>
+
+          <p class="pp-group">Your data</p>
+
+          <section class="pp-sec" id="s3" aria-labelledby="s3-t">
+            <h2 id="s3-t"><span class="pp-num">03</span>Information stored on your device<a class="pp-anchor" href="#s3" aria-label="Link to Information stored on your device">#</a></h2>
+            <p>Everything you create in BookWorm is stored locally on your device. We do not receive or have access to this content. It includes:</p>
+            <ul>
+              <li><strong>Your library:</strong> book titles, authors, audiobook narrators, cover images, formats, genres, reading status, and the notes you write about a book.</li>
+              <li><strong>Reading activity:</strong> progress, page and time positions, start and finish dates, reading log, reading-session times, streaks, and the monthly and yearly recaps built from them.</li>
+              <li><strong>Personal touches:</strong> a display name and profile photo you optionally add, reading goals, favourites, and app settings such as theme, sound, and notification preferences.</li>
+            </ul>
+            <h3>Device features, used only when you choose</h3>
+            <dl class="pp-rows">
+              <div><dt>Choosing a photo</dt><dd>When you pick a profile photo or a book cover, iOS's own photo picker gives BookWorm only the image you choose. The app never browses your photo library and never uses your camera.</dd></div>
+              <div><dt>Saving to Photos</dt><dd>When you save a share card, BookWorm asks for add-only photo permission so it can save an image. The app never requests read access to your photo library.</dd></div>
+              <div><dt>Share cards</dt><dd>If you share a finished book or a reading recap, BookWorm creates the image on your device from that book's title, author, cover, and reading dates, or from your recap's figures. It goes only where you choose to share it.</dd></div>
+              <div><dt>Importing from Goodreads or StoryGraph</dt><dd>If you import an export file from Goodreads or StoryGraph, BookWorm reads it on your device and adds its books to your library. The file itself is never uploaded. Ratings and reviews in it are ignored. To find covers for the imported books, BookWorm then looks up each book's title and author with Apple's book search, one at a time.</dd></div>
+              <div><dt>Widgets and Live Activities</dt><dd>If you add a BookWorm widget or start a reading session, the app shares only what they need (the current book, progress, streak, or the session clock) through a private on-device App Group container. Lock Screen widgets and the reading-session Live Activity may be visible to anyone who can see your screen.</dd></div>
+            </dl>
+            <p>Your library and reading history never leave your device except through the private iCloud sync described below. The book lookups in <a href="#s6">section 06</a> send only what is listed there.</p>
+          </section>
+
+          <section class="pp-sec" id="s4" aria-labelledby="s4-t">
+            <h2 id="s4-t"><span class="pp-num">04</span>iCloud sync (CloudKit)<a class="pp-anchor" href="#s4" aria-label="Link to iCloud sync">#</a></h2>
+            <p>If iCloud is enabled on your device, BookWorm can sync your library across your Apple devices using Apple's <strong>CloudKit private database</strong>. This data is stored in <em>your</em> personal iCloud account, protected by your Apple ID.</p>
+            <ul>
+              <li>The developer of BookWorm <strong>cannot see, access, or read</strong> the contents of your private iCloud database.</li>
+              <li>This sync is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> and iCloud terms.</li>
+              <li>You can turn iCloud sync off at any time in your device's iCloud settings.</li>
+            </ul>
+          </section>
+
+          <section class="pp-sec" id="s5" aria-labelledby="s5-t">
+            <h2 id="s5-t"><span class="pp-num">05</span>Analytics<a class="pp-anchor" href="#s5" aria-label="Link to Analytics">#</a></h2>
+            <p>To understand how features are used and to improve the app, BookWorm collects a small amount of <strong>pseudonymous</strong> usage data using <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog</a>. Data is processed on PostHog's <strong>EU-based cloud</strong> for GDPR compliance.</p>
+            <p>This analytics data:</p>
+            <ul>
+              <li><strong>Is not used to track you</strong> across other apps or websites. No IDFA, no cross-app tracking.</li>
+              <li><strong>Contains no personal content.</strong> We never send book titles, author names, your display name, notes, your profile photo, or the text you type into search. For search, we record only query length and result count.</li>
+              <li><strong>Consists of product-interaction events</strong>, such as which screens are opened, which features are used, and onboarding choices, to help us fix problems and prioritise improvements.</li>
+              <li><strong>Includes crash reports.</strong> If the app crashes, a technical report (where in the code it stopped, the app and iOS version, and the device model) is sent the next time you open BookWorm, so we can find and fix the problem. It contains none of your library, notes or other personal content.</li>
+              <li><strong>May include screen recordings</strong> of how the app is used, showing the layout of each screen and where you tap. All text and images are hidden on your device before anything is sent, so recordings never show your books, notes, name, photos or searches. The one exception is first-time setup: its screens are recorded as shown, so we can see where it is confusing, but your name, your searches and the book you choose stay hidden there too.</li>
+              <li><strong>Is associated with a randomly generated app identifier</strong> and a small usage profile, for example reading goals, app language and theme, notification settings, library size, books finished, audiobook usage, and whether you have set a profile photo (never the photo itself).</li>
+            </ul>
+            <p>This data is <strong>not used for tracking</strong> and is never sold or shared for advertising.</p>
+            <p class="pp-note">Analytics, crash reporting and screen recordings are part of how BookWorm works and <strong>there is no setting in the app to turn them off</strong>. We rely on our legitimate interest in keeping the app stable and improving it, and we keep the data limited to what is described above. You can object at any time, or ask us to erase the analytics profile for your device, by <a href="#contact">contacting us</a>.</p>
+
+            <h3>On this website</h3>
+            <p><strong>This website (ilovebookworm.com)</strong> also uses PostHog. By default it runs in a cookieless mode: nothing is stored on your device for analytics, you are not identified, and no session is recorded. We count page views, the page you came from, your language and approximate country, how far you scroll, and anonymous clicks such as the App Store button, the theme you pick and whether you used the reading goal calculator. If a page breaks, a technical error report is sent so we can fix it. We never record what you type. The site remembers your chosen theme and language in your own browser so it looks the same next time; that stays on your device.</p>
+            <p><strong>Session recording on this website is optional and off unless you allow it.</strong> A small card asks whether you'd like to help improve the site. If you choose Allow, PostHog records how the pages are used during your visits (the page layout, scrolling, clicks and taps) so we can see where the site is confusing. Anything typed into a field is masked in your browser before it is sent, nothing personal is collected, and you are not identified. To link the pages of a visit, PostHog then stores a random identifier in your browser, in a cookie and in local storage (named <code>ph_…_posthog</code>); it contains no personal information. Recordings are stored by PostHog in the EU and deleted automatically after PostHog's retention period (30 days on our plan). The legal basis is your consent, and you can withdraw it at any time with <strong>Recording choices</strong> at the bottom of every page, or the button below: recording stops, the identifier is deleted from your browser, and the site goes back to cookieless mode. If you choose No thanks, nothing is recorded and you won't be asked again.</p>
+            <div class="pp-replay">
+              <p id="replay-msg" role="status">Recording is off for this browser.</p>
+              <button type="button" id="replay-stop" class="pp-btn pp-btn-quiet">Stop recording and forget this browser</button>
+            </div>
+          </section>
+
+          <p class="pp-group">Who else is involved</p>
+
+          <section class="pp-sec" id="s6" aria-labelledby="s6-t">
+            <h2 id="s6-t"><span class="pp-num">06</span>Third-party services<a class="pp-anchor" href="#s6" aria-label="Link to Third-party services">#</a></h2>
+            <p>BookWorm relies on a few external services strictly to make features work. We share only what is technically necessary, and we do not sell data to anyone.</p>
+            <dl class="pp-rows">
+              <div><dt>Apple iTunes Search API</dt><dd>Searching for books and looking up covers, titles and authors.<span class="pp-shares"><b>Shared</b>Your search terms, or the title and author of a book you imported so its cover can be found. No API key or account is used.</span></dd></div>
+              <div><dt>Open Library</dt><dd>Enriching a selected book with its page count.<span class="pp-shares"><b>Shared</b>The title and author of the book you picked.</span></dd></div>
+              <div><dt>Apple iCloud / CloudKit</dt><dd>Private cross-device sync.<span class="pp-shares"><b>Shared</b>Your library, stored in your own iCloud account.</span></dd></div>
+              <div><dt>Apple App Store &amp; StoreKit</dt><dd>Processing optional one-time tips.<span class="pp-shares"><b>Shared</b>Purchases are handled entirely by Apple. We never see your payment details.</span></dd></div>
+              <div><dt>RevenueCat</dt><dd>Processing and validating optional tips, and remembering that you tipped.<span class="pp-shares"><b>Shared</b>An app-generated anonymous user ID and Apple's purchase receipt. Never your payment details.</span></dd></div>
+              <div><dt>PostHog (EU)</dt><dd>Pseudonymous usage analytics.<span class="pp-shares"><b>Shared</b>Product-interaction events and app-level usage properties tied to a random app identifier.</span></dd></div>
+              <div><dt>Canny</dt><dd>The optional feature-suggestion board opened from Settings.<span class="pp-shares"><b>Shared</b>Only what you choose to type there, under Canny's own privacy policy.</span></dd></div>
+            </dl>
+            <p>These services process data under their own privacy policies. Book details are sent to Apple and Open Library only when you search for or pick a book, or after you import books, to find their covers.</p>
+          </section>
+
+          <section class="pp-sec" id="s7" aria-labelledby="s7-t">
+            <h2 id="s7-t"><span class="pp-num">07</span>Purchases and tips<a class="pp-anchor" href="#s7" aria-label="Link to Purchases and tips">#</a></h2>
+            <p>BookWorm offers optional one-time tips through Apple's in-app purchase system. These are single payments, not subscriptions. Nothing recurs and nothing is unlocked. All payments are processed by Apple. We never receive or store your credit-card number, billing address, or Apple ID password. Receipts are handled through your Apple account settings.</p>
+            <p>We use <strong>RevenueCat</strong> to validate purchases and remember whether you have tipped, so the app can thank you. RevenueCat receives an app-generated anonymous identifier and Apple's purchase receipt, but never your name, email, or payment details. RevenueCat does not handle payment processing; Apple does.</p>
+          </section>
+
+          <section class="pp-sec" id="s8" aria-labelledby="s8-t">
+            <h2 id="s8-t"><span class="pp-num">08</span>Notifications<a class="pp-anchor" href="#s8" aria-label="Link to Notifications">#</a></h2>
+            <p>If you turn on reading reminders, BookWorm schedules local notifications on your device: a reminder around lunchtime on days your goal isn't met yet, a last call in the evening when a reading streak is at risk, a note after a quiet week, and, in December and January, a note that your year in books is ready. These notifications are generated on-device and are not sent through any external server. You can disable them at any time in the app's settings or in your device's system settings.</p>
+            <p>Reminders also include an occasional weekly note, currently on Saturday mornings, mentioning that you can leave an optional tip if you would like to. It contains no advertising and links only to BookWorm's own tip screen. It is part of the same reminder setting, so turning reminders off turns it off too.</p>
+          </section>
+
+          <p class="pp-group">Your control</p>
+
+          <section class="pp-sec" id="s9" aria-labelledby="s9-t">
+            <h2 id="s9-t"><span class="pp-num">09</span>What we do <em>not</em> do<a class="pp-anchor" href="#s9" aria-label="Link to What we do not do">#</a></h2>
+            <ul class="pp-never">
+              <li>Require an account or email address to use the app.</li>
+              <li>Sell, rent, or trade your personal information.</li>
+              <li>Track you across other companies' apps or websites.</li>
+              <li>Show third-party advertising.</li>
+              <li>Collect your precise location, contacts, or health data.</li>
+            </ul>
+          </section>
+
+          <section class="pp-sec" id="s10" aria-labelledby="s10-t">
+            <h2 id="s10-t"><span class="pp-num">10</span>Data retention and deletion<a class="pp-anchor" href="#s10" aria-label="Link to Data retention and deletion">#</a></h2>
+            <p>Because your library is stored locally and in your own iCloud account, <strong>you are always in control</strong>:</p>
+            <ul>
+              <li>Deleting a book, or all your data, within the app removes it from your device and syncs that deletion to your iCloud.</li>
+              <li>Deleting the app removes all locally stored data from that device.</li>
+              <li>To remove synced data everywhere, delete it in the app while signed in to iCloud, or manage BookWorm's data in your device's iCloud settings.</li>
+              <li>Analytics events are tied to a randomly generated app identifier and retained by PostHog on our behalf. If you reset all app data, a new identifier is created and past analytics can no longer be associated with your device.</li>
+            </ul>
+          </section>
+
+          <section class="pp-sec" id="s11" aria-labelledby="s11-t">
+            <h2 id="s11-t"><span class="pp-num">11</span>Your privacy rights<a class="pp-anchor" href="#s11" aria-label="Link to Your privacy rights">#</a></h2>
+            <p>Depending on where you live, you may have rights under laws such as the EU/UK <strong>GDPR</strong> or the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong>, including the right to access, correct, delete, or port your data, and the right not to be discriminated against for exercising those rights.</p>
+            <p>Because BookWorm does not hold your personal library on our own servers, most of these rights are exercised directly within the app by editing or deleting your data. Resetting all data in the app also resets your analytics identifier. If you would like us to erase the analytics profile associated with your device, or you have any other privacy question, <a href="#contact">contact us</a> and we will respond in accordance with applicable law.</p>
+          </section>
+
+          <p class="pp-group">The fine print</p>
+
+          <section class="pp-sec" id="s12" aria-labelledby="s12-t">
+            <h2 id="s12-t"><span class="pp-num">12</span>Children's privacy<a class="pp-anchor" href="#s12" aria-label="Link to Children's privacy">#</a></h2>
+            <p>BookWorm is not directed to children under the age of 13 (or the minimum age required in your country), and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take appropriate steps to address it.</p>
+          </section>
+
+          <section class="pp-sec" id="s13" aria-labelledby="s13-t">
+            <h2 id="s13-t"><span class="pp-num">13</span>Data security<a class="pp-anchor" href="#s13" aria-label="Link to Data security">#</a></h2>
+            <p>We take reasonable measures to protect your information. Data in transit to the services listed above is protected using encryption (HTTPS/TLS). iCloud data is secured by Apple's infrastructure and your Apple ID. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
+          </section>
+
+          <section class="pp-sec" id="s14" aria-labelledby="s14-t">
+            <h2 id="s14-t"><span class="pp-num">14</span>International data transfers<a class="pp-anchor" href="#s14" aria-label="Link to International data transfers">#</a></h2>
+            <p>The third-party services we use may process data on servers located in various countries. We have chosen PostHog's EU cloud for analytics to support GDPR compliance. RevenueCat, which validates purchases, processes data in the United States. Where data is transferred internationally, it is done under the safeguards provided by the respective service providers.</p>
+          </section>
+
+          <section class="pp-sec" id="s15" aria-labelledby="s15-t">
+            <h2 id="s15-t"><span class="pp-num">15</span>Changes to this policy<a class="pp-anchor" href="#s15" aria-label="Link to Changes to this policy">#</a></h2>
+            <p>We may update this Privacy Policy from time to time to reflect changes in the app or in legal requirements. When we do, we will revise the "Updated" date at the top of this page. This version was last updated on <strong>1 December 2026</strong>. Significant changes may also be communicated within the app. We encourage you to review this policy periodically.</p>
+          </section>
+
+          <section class="pp-contact" id="contact" aria-labelledby="contact-t">
+            <h2 id="contact-t">Questions about your data?</h2>
+            <p>If anything here is unclear, write to the person who makes BookWorm. I read every message.</p>
+            <a class="pp-btn" href="mailto:adam@ilovebookworm.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.6"/><path d="M3.8 7.2l7.1 5a2 2 0 0 0 2.2 0l7.1-5"/></svg>
+              adam@ilovebookworm.com
+            </a>
+          </section>
+        </div>
       </div>
+    </div>
+  </article>
 
-      <!-- ================= THE BASICS ================= -->
-      <h2 class="menu-head rise"><span>The basics</span></h2>
+  <script>
+  /* Privacy page: withdraw session-replay consent from here too (the same storage the footer's
+     Recording choices clears), and keep the contents rail's marker on the section being read. */
+  (function () {
+    var b = document.getElementById('replay-stop'), m = document.getElementById('replay-msg');
+    var on = false; try { on = localStorage.getItem('bw-replay') === 'yes'; } catch (e) {}
+    m.textContent = on ? 'Recording is on for this browser.' : 'Recording is off for this browser.';
+    b.addEventListener('click', function () {
+      try {
+        localStorage.setItem('bw-replay', 'no');
+        Object.keys(localStorage).forEach(function (k) { if (/^ph_|posthog/.test(k)) localStorage.removeItem(k); });
+        document.cookie.split(';').forEach(function (c) {
+          var n = c.split('=')[0].trim();
+          if (/^ph_|posthog/.test(n)) { document.cookie = n + '=; Max-Age=0; path=/; domain=' + location.hostname; document.cookie = n + '=; Max-Age=0; path=/'; }
+        });
+        if (window.posthog && posthog.stopSessionRecording) { posthog.stopSessionRecording(); }
+      } catch (e) {}
+      m.textContent = 'Done. Recording is off and nothing about your visits is stored in this browser.';
+    });
 
-      <section class="card section rise" id="s1">
-        <div class="section-head">
-          <div class="medallion t-green"><svg aria-hidden="true"><use href="#i-book"/></svg></div>
-          <h2><span class="section-index">SECTION 01</span>Who we are</h2>
-        </div>
-        <p>BookWorm ("the app", "we", "us", or "our") is a reading tracker for iOS that helps you log books, follow your reading progress, build reading streaks, and organise your personal library. This Privacy Policy explains how we handle information when you use the app.</p>
-        <p>This policy applies to the BookWorm iOS application distributed through the Apple App Store. By using BookWorm, you agree to the practices described here.</p>
-      </section>
+    var list = document.querySelector('.pp-toc-list'), mark = list && list.querySelector('.pp-toc-mark');
+    if (!list || !('IntersectionObserver' in window)) return;
+    var links = {}, current = null;
+    list.querySelectorAll('a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    function show(id) {
+      var a = links[id];
+      if (!a || a === current) return;
+      if (current) current.removeAttribute('aria-current');
+      a.setAttribute('aria-current', 'location');
+      mark.style.height = a.offsetHeight + 'px';
+      mark.style.transform = 'translateY(' + a.offsetTop + 'px)';
+      if (!current) { mark.getBoundingClientRect(); list.classList.add('ready'); } // first placement doesn't slide in from the top
+      current = a;
+    }
+    var visible = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      var first = Object.keys(links).filter(function (id) { return visible[id]; })[0];
+      if (first) show(first);
+    }, { rootMargin: '-20% 0px -65% 0px' });
+    Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+    show('s1');
+  })();
+  </script>
 
-      <section class="card section rise" id="s2">
-        <div class="section-head">
-          <div class="medallion t-green"><svg aria-hidden="true"><use href="#i-heart"/></svg></div>
-          <h2><span class="section-index">SECTION 02</span>Our privacy principle</h2>
-        </div>
-        <div class="callout">
-          <svg aria-hidden="true"><use href="#i-shield"/></svg>
-          <p><strong>BookWorm is built to be private by design.</strong> The app works without an account, without a login, and without sending your library to our servers. Your reading data belongs to you. It stays on your device and, if you choose, syncs privately through <em>your own</em> iCloud account.</p>
-        </div>
-      </section>
-
-      <!-- ================= YOUR DATA ================= -->
-      <h2 class="menu-head rise"><span>Your data</span></h2>
-
-      <section class="card section rise" id="s3">
-        <div class="section-head">
-          <div class="medallion t-sky"><svg aria-hidden="true"><use href="#i-iphone"/></svg></div>
-          <h2><span class="section-index">SECTION 03</span>Information stored on your device</h2>
-        </div>
-        <p>Everything you create in BookWorm is stored locally on your device. We do not receive or have access to this content. It includes:</p>
-        <ul class="list">
-          <li><strong>Your library:</strong> book titles, authors, audiobook narrators, cover images, formats, genres, reading status, and the notes you write about a book.</li>
-          <li><strong>Reading activity:</strong> progress, page and time positions, start and finish dates, reading log, reading-session times, streaks, and the monthly and yearly recaps built from them.</li>
-          <li><strong>Personal touches:</strong> a display name and profile photo you optionally add, reading goals, favourites, and app settings such as theme, sound, and notification preferences.</li>
-        </ul>
-
-        <h3>Device features, used only when you choose</h3>
-        <div class="rows">
-          <div class="row">
-            <div class="medallion t-brown"><svg aria-hidden="true"><use href="#i-eyeslash"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Choosing a photo</p>
-              <p class="row-sub">When you pick a profile photo or a book cover, iOS's own photo picker gives BookWorm only the image you choose. The app never browses your photo library and never uses your camera.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-lavender"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Photos</p>
-              <p class="row-sub">When you save a share card, BookWorm asks for add-only photo permission so it can save an image. The app never requests read access to your photo library.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-gold"><svg aria-hidden="true"><use href="#i-heart"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Share cards</p>
-              <p class="row-sub">If you share a finished book or a reading recap, BookWorm creates the image on your device from that book's title, author, cover, and reading dates, or from your recap's figures. It goes only where you choose to share it.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-sky"><svg aria-hidden="true"><use href="#i-book"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Importing from Goodreads or StoryGraph</p>
-              <p class="row-sub">If you import an export file from Goodreads or StoryGraph, BookWorm reads it on your device and adds its books to your library. The file itself is never uploaded. Ratings and reviews in it are ignored. To find covers for the imported books, BookWorm then looks up each book's title and author with Apple's book search, one at a time.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Widgets and Live Activities</p>
-              <p class="row-sub">If you add a BookWorm widget or start a reading session, the app shares only what they need (the current book, progress, streak, or the session clock) through a private on-device App Group container. Lock Screen widgets and the reading-session Live Activity may be visible to anyone who can see your screen.</p>
-            </div>
-          </div>
-        </div>
-        <p style="margin-top:var(--s-16)">Your library and reading history never leave your device except through the private iCloud sync described below. The book lookups in section 06 send only what is listed there.</p>
-      </section>
-
-      <section class="card section rise" id="s4">
-        <div class="section-head">
-          <div class="medallion t-sky"><svg aria-hidden="true"><use href="#i-cloud"/></svg></div>
-          <h2><span class="section-index">SECTION 04</span>iCloud sync (CloudKit)</h2>
-        </div>
-        <p>If iCloud is enabled on your device, BookWorm can sync your library across your Apple devices using Apple's <strong>CloudKit private database</strong>. This data is stored in <em>your</em> personal iCloud account, protected by your Apple ID.</p>
-        <ul class="list">
-          <li>The developer of BookWorm <strong>cannot see, access, or read</strong> the contents of your private iCloud database.</li>
-          <li>This sync is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> and iCloud terms.</li>
-          <li>You can turn iCloud sync off at any time in your device's iCloud settings.</li>
-        </ul>
-      </section>
-
-      <section class="card section rise" id="s5">
-        <div class="section-head">
-          <div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
-          <h2><span class="section-index">SECTION 05</span>Analytics</h2>
-        </div>
-        <p>To understand how features are used and to improve the app, BookWorm collects a small amount of <strong>pseudonymous</strong> usage data using <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog</a>. Data is processed on PostHog's <strong>EU-based cloud</strong> for GDPR compliance.</p>
-        <p>This analytics data:</p>
-        <ul class="list">
-          <li><strong>Is not used to track you</strong> across other apps or websites. No IDFA, no cross-app tracking.</li>
-          <li><strong>Contains no personal content.</strong> We never send book titles, author names, your display name, notes, your profile photo, or the text you type into search. For search, we record only query length and result count.</li>
-          <li><strong>Consists of product-interaction events</strong>, such as which screens are opened, which features are used, and onboarding choices, to help us fix problems and prioritise improvements.</li>
-          <li><strong>Includes crash reports.</strong> If the app crashes, a technical report (where in the code it stopped, the app and iOS version, and the device model) is sent the next time you open BookWorm, so we can find and fix the problem. It contains none of your library, notes or other personal content.</li>
-          <li><strong>May include screen recordings</strong> of how the app is used, showing the layout of each screen and where you tap. All text and images are hidden on your device before anything is sent, so recordings never show your books, notes, name, photos or searches. The one exception is first-time setup: its screens are recorded as shown, so we can see where it is confusing, but your name, your searches and the book you choose stay hidden there too.</li>
-          <li><strong>Is associated with a randomly generated app identifier</strong> and a small usage profile, for example reading goals, app language and theme, notification settings, library size, books finished, audiobook usage, and whether you have set a profile photo (never the photo itself).</li>
-        </ul>
-        <p>This data is <strong>not used for tracking</strong> and is never sold or shared for advertising.</p>
-        <p>Analytics, crash reporting and screen recordings are part of how BookWorm works and <strong>there is no setting in the app to turn them off</strong>. We rely on our legitimate interest in keeping the app stable and improving it, and we keep the data limited to what is described above. You can object at any time, or ask us to erase the analytics profile for your device, by contacting us using the details below.</p>
-        <p><strong>This website (ilovebookworm.com)</strong> also uses PostHog. By default it runs in a cookieless mode: nothing is stored on your device for analytics, you are not identified, and no session is recorded. We count page views, the page you came from, your language and approximate country, how far you scroll, and anonymous clicks such as the App Store button, the theme you pick and whether you used the reading goal calculator. If a page breaks, a technical error report is sent so we can fix it. We never record what you type. The site remembers your chosen theme and language in your own browser so it looks the same next time; that stays on your device.</p>
-        <p><strong>Session recording on this website is optional and off unless you allow it.</strong> A small card asks whether you'd like to help improve the site. If you choose Allow, PostHog records how the pages are used during your visits (the page layout, scrolling, clicks and taps) so we can see where the site is confusing. Anything typed into a field is masked in your browser before it is sent, nothing personal is collected, and you are not identified. To link the pages of a visit, PostHog then stores a random identifier in your browser, in a cookie and in local storage (named <code>ph_…_posthog</code>); it contains no personal information. Recordings are stored by PostHog in the EU and deleted automatically after PostHog's retention period (30 days on our plan). The legal basis is your consent, and you can withdraw it at any time with <strong>Recording choices</strong> at the bottom of every page, or the button below: recording stops, the identifier is deleted from your browser, and the site goes back to cookieless mode. If you choose No thanks, nothing is recorded and you won't be asked again.</p>
-        <p id="replay-state"><button type="button" id="replay-stop" class="replay-stop">Stop recording and forget this browser</button> <span id="replay-msg" role="status"></span></p>
-        <script>
-        /* Withdraws session-replay consent from this page too: the same storage the site's footer button clears. */
-        (function () {
-          var b = document.getElementById('replay-stop'), m = document.getElementById('replay-msg');
-          var on = false; try { on = localStorage.getItem('bw-replay') === 'yes'; } catch (e) {}
-          m.textContent = on ? 'Recording is on for this browser.' : 'Recording is off for this browser.';
-          b.addEventListener('click', function () {
-            try {
-              localStorage.setItem('bw-replay', 'no');
-              Object.keys(localStorage).forEach(function (k) { if (/^ph_|posthog/.test(k)) localStorage.removeItem(k); });
-              document.cookie.split(';').forEach(function (c) {
-                var n = c.split('=')[0].trim();
-                if (/^ph_|posthog/.test(n)) { document.cookie = n + '=; Max-Age=0; path=/; domain=' + location.hostname; document.cookie = n + '=; Max-Age=0; path=/'; }
-              });
-            } catch (e) {}
-            m.textContent = 'Done. Recording is off and nothing about your visits is stored in this browser.';
-          });
-        })();
-        </script>
-      </section>
-
-      <!-- ================= WHO ELSE IS INVOLVED ================= -->
-      <h2 class="menu-head rise"><span>Who else is involved</span></h2>
-
-      <section class="card section rise" id="s6">
-        <div class="section-head">
-          <div class="medallion t-brown"><svg aria-hidden="true"><use href="#i-link"/></svg></div>
-          <h2><span class="section-index">SECTION 06</span>Third-party services</h2>
-        </div>
-        <p>BookWorm relies on a few external services strictly to make features work. We share only what is technically necessary, and we do not sell data to anyone.</p>
-
-        <div class="rows">
-          <div class="row">
-            <div class="medallion t-sky"><svg aria-hidden="true"><use href="#i-book"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Apple iTunes Search API</p>
-              <p class="row-sub">Searching for books and looking up covers, titles and authors.</p>
-              <p class="row-meta"><b>Shared</b>Your search terms, or the title and author of a book you imported so its cover can be found. No API key or account is used.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-brown"><svg aria-hidden="true"><use href="#i-book"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Open Library</p>
-              <p class="row-sub">Enriching a selected book with its page count.</p>
-              <p class="row-meta"><b>Shared</b>The title and author of the book you picked.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-sky"><svg aria-hidden="true"><use href="#i-cloud"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Apple iCloud / CloudKit</p>
-              <p class="row-sub">Private cross-device sync.</p>
-              <p class="row-meta"><b>Shared</b>Your library, stored in your own iCloud account.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-gold"><svg aria-hidden="true"><use href="#i-gift"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Apple App Store &amp; StoreKit</p>
-              <p class="row-sub">Processing optional one-time tips.</p>
-              <p class="row-meta"><b>Shared</b>Purchases are handled entirely by Apple. We never see your payment details.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-gold"><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">RevenueCat</p>
-              <p class="row-sub">Processing and validating optional tips, and remembering that you tipped.</p>
-              <p class="row-meta"><b>Shared</b>An app-generated anonymous user ID and Apple's purchase receipt. Never your payment details.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">PostHog (EU)</p>
-              <p class="row-sub">Pseudonymous usage analytics.</p>
-              <p class="row-meta"><b>Shared</b>Product-interaction events and app-level usage properties tied to a random app identifier.</p>
-            </div>
-          </div>
-          <hr class="row-divider">
-          <div class="row">
-            <div class="medallion t-lavender"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></div>
-            <div class="row-body">
-              <p class="row-title">Canny</p>
-              <p class="row-sub">The optional feature-suggestion board opened from Settings.</p>
-              <p class="row-meta"><b>Shared</b>Only what you choose to type there, under Canny's own privacy policy.</p>
-            </div>
-          </div>
-        </div>
-
-        <p style="margin-top:var(--s-16)">These services process data under their own privacy policies. Book details are sent to Apple and Open Library only when you search for or pick a book, or after you import books, to find their covers.</p>
-      </section>
-
-      <section class="card section rise" id="s7">
-        <div class="section-head">
-          <div class="medallion t-gold"><svg aria-hidden="true"><use href="#i-gift"/></svg></div>
-          <h2><span class="section-index">SECTION 07</span>Purchases &amp; tips</h2>
-        </div>
-        <p>BookWorm offers optional one-time tips through Apple's in-app purchase system. These are single payments, not subscriptions. Nothing recurs and nothing is unlocked. All payments are processed by Apple. We never receive or store your credit-card number, billing address, or Apple ID password. Receipts are handled through your Apple account settings.</p>
-        <p>We use <strong>RevenueCat</strong> to validate purchases and remember whether you have tipped, so the app can thank you. RevenueCat receives an app-generated anonymous identifier and Apple's purchase receipt, but never your name, email, or payment details. RevenueCat does not handle payment processing; Apple does.</p>
-      </section>
-
-      <section class="card section rise" id="s8">
-        <div class="section-head">
-          <div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-bell"/></svg></div>
-          <h2><span class="section-index">SECTION 08</span>Notifications</h2>
-        </div>
-        <p>If you turn on reading reminders, BookWorm schedules local notifications on your device: a reminder around lunchtime on days your goal isn't met yet, a last call in the evening when a reading streak is at risk, a note after a quiet week, and, in December and January, a note that your year in books is ready. These notifications are generated on-device and are not sent through any external server. You can disable them at any time in the app's settings or in your device's system settings.</p>
-        <p>Reminders also include an occasional weekly note, currently on Saturday mornings, mentioning that you can leave an optional tip if you would like to. It contains no advertising and links only to BookWorm's own tip screen. It is part of the same reminder setting, so turning reminders off turns it off too.</p>
-      </section>
-
-      <!-- ================= YOUR CONTROL ================= -->
-      <h2 class="menu-head rise"><span>Your control</span></h2>
-
-      <section class="card section rise" id="s9">
-        <div class="section-head">
-          <div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-slash"/></svg></div>
-          <h2><span class="section-index">SECTION 09</span>What we do <em>not</em> do</h2>
-        </div>
-        <ul class="never">
-          <li><div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-slash"/></svg></div><span>Require an account or email address to use the app.</span></li>
-          <li><div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-slash"/></svg></div><span>Sell, rent, or trade your personal information.</span></li>
-          <li><div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-slash"/></svg></div><span>Track you across other companies' apps or websites.</span></li>
-          <li><div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-slash"/></svg></div><span>Show third-party advertising.</span></li>
-          <li><div class="medallion t-coral"><svg aria-hidden="true"><use href="#i-slash"/></svg></div><span>Collect your precise location, contacts, or health data.</span></li>
-        </ul>
-      </section>
-
-      <section class="card section rise" id="s10">
-        <div class="section-head">
-          <div class="medallion t-green"><svg aria-hidden="true"><use href="#i-trash"/></svg></div>
-          <h2><span class="section-index">SECTION 10</span>Data retention &amp; deletion</h2>
-        </div>
-        <p>Because your library is stored locally and in your own iCloud account, <strong>you are always in control</strong>:</p>
-        <ul class="list">
-          <li>Deleting a book, or all your data, within the app removes it from your device and syncs that deletion to your iCloud.</li>
-          <li>Deleting the app removes all locally stored data from that device.</li>
-          <li>To remove synced data everywhere, delete it in the app while signed in to iCloud, or manage BookWorm's data in your device's iCloud settings.</li>
-          <li>Analytics events are tied to a randomly generated app identifier and retained by PostHog on our behalf. If you reset all app data, a new identifier is created and past analytics can no longer be associated with your device.</li>
-        </ul>
-      </section>
-
-      <section class="card section rise" id="s11">
-        <div class="section-head">
-          <div class="medallion t-lavender"><svg aria-hidden="true"><use href="#i-scales"/></svg></div>
-          <h2><span class="section-index">SECTION 11</span>Your privacy rights</h2>
-        </div>
-        <p>Depending on where you live, you may have rights under laws such as the EU/UK <strong>GDPR</strong> or the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong>, including the right to access, correct, delete, or port your data, and the right not to be discriminated against for exercising those rights.</p>
-        <p>Because BookWorm does not hold your personal library on our own servers, most of these rights are exercised directly within the app by editing or deleting your data. Resetting all data in the app also resets your analytics identifier. If you would like us to erase the analytics profile associated with your device, or you have any other privacy question, contact us using the details below and we will respond in accordance with applicable law.</p>
-      </section>
-
-      <!-- ================= THE FINE PRINT ================= -->
-      <h2 class="menu-head rise"><span>The fine print</span></h2>
-
-      <section class="card section rise" id="s12">
-        <div class="section-head">
-          <div class="medallion t-brown"><svg aria-hidden="true"><use href="#i-person"/></svg></div>
-          <h2><span class="section-index">SECTION 12</span>Children's privacy</h2>
-        </div>
-        <p>BookWorm is not directed to children under the age of 13 (or the minimum age required in your country), and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take appropriate steps to address it.</p>
-      </section>
-
-      <section class="card section rise" id="s13">
-        <div class="section-head">
-          <div class="medallion t-green"><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
-          <h2><span class="section-index">SECTION 13</span>Data security</h2>
-        </div>
-        <p>We take reasonable measures to protect your information. Data in transit to the services listed above is protected using encryption (HTTPS/TLS). iCloud data is secured by Apple's infrastructure and your Apple ID. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
-      </section>
-
-      <section class="card section rise" id="s14">
-        <div class="section-head">
-          <div class="medallion t-sky"><svg aria-hidden="true"><use href="#i-globe"/></svg></div>
-          <h2><span class="section-index">SECTION 14</span>International data transfers</h2>
-        </div>
-        <p>The third-party services we use may process data on servers located in various countries. We have chosen PostHog's EU cloud for analytics to support GDPR compliance. RevenueCat, which validates purchases, processes data in the United States. Where data is transferred internationally, it is done under the safeguards provided by the respective service providers.</p>
-      </section>
-
-      <section class="card section rise" id="s15">
-        <div class="section-head">
-          <div class="medallion t-gold"><svg aria-hidden="true"><use href="#i-clock"/></svg></div>
-          <h2><span class="section-index">SECTION 15</span>Changes to this policy</h2>
-        </div>
-        <p>We may update this Privacy Policy from time to time to reflect changes in the app or in legal requirements. When we do, we will revise the "Last updated" date at the top of this page. This version was last updated on <strong>1 December 2026</strong>. Significant changes may also be communicated within the app. We encourage you to review this policy periodically.</p>
-      </section>
-
-      <!-- ---------- Contact ---------- -->
-      <section class="card contact rise" aria-labelledby="contact-title">
-        <img class="app-icon contact-icon" src="../assets/icon.png" alt="" width="60" height="60" data-icon data-fallback-emoji="🐛">
-        <h2 id="contact-title">Questions? We'd love to hear from you</h2>
-        <p>If anything here is unclear, or you have a question about your data, reach out any time.</p>
-        <a class="btn" href="mailto:adam@ilovebookworm.com">
-          <svg aria-hidden="true"><use href="#i-envelope"/></svg>
-          Contact the developer
-        </a>
-        <span class="mail"><a href="mailto:adam@ilovebookworm.com">adam@ilovebookworm.com</a></span>
-      </section>
-
-    </main>
-  </div>
-</div>
+</main>
 
 <footer>
-  <img class="app-icon foot-icon" src="../assets/icon.png" alt="" width="40" height="40" data-icon data-fallback-emoji="🐛">
-  BookWorm, a cozy reading companion.<br>
-  © 2026 BookWorm. All rights reserved. · <a href="mailto:adam@ilovebookworm.com">adam@ilovebookworm.com</a>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
+      <p>A calm reading tracker for paper books, ebooks and audiobooks.</p>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-privacy&mt=8" data-placement="footer"><img src="/assets/badges/en-black.svg" alt="Download BookWorm on the App Store" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm on Product Hunt" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm on Product Hunt" width="185" height="40" loading="lazy"></a>
+    </div>
+    <nav aria-label="The app">
+      <h2>The app</h2>
+      <a href="/audiobook-tracker/">Audiobook tracker</a>
+      <a href="/reading-habit-tracker/">Reading habit tracker</a>
+      <a href="/reading-goal-calculator/">Reading goal calculator</a>
+      <a href="/reading-journal-app/">Reading journal app</a>
+      <a href="/reading-log/">Reading log</a>
+      <a href="/reading-challenge/">Reading challenge</a>
+      <a href="/goodreads-alternative/">Goodreads alternative</a>
+      <a href="/storygraph-alternative/">StoryGraph alternative</a>
+    </nav>
+    <nav aria-label="Learn">
+      <h2>Learn</h2>
+      <a href="/guides/">All guides</a>
+      <a href="/guides/how-many-pages-a-day/">How many pages a day?</a>
+      <a href="/guides/build-a-reading-habit/">Build a reading habit</a>
+      <a href="/guides/track-audiobooks/">Track audiobooks</a>
+      <a href="/guides/start-a-reading-journal/">Start a reading journal</a>
+      <a href="/guides/how-to-read-more-books/">How to read more books</a>
+      <a href="/guides/reading-challenge-ideas/">Reading challenge ideas</a>
+      <a href="/guides/best-reading-tracker-apps/">Best reading tracker apps</a>
+    </nav>
+    <nav aria-label="Help">
+      <h2>Help</h2>
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://markockidev.canny.io/bookworm">Suggest a feature</a>
+      <a href="mailto:adam@ilovebookworm.com">Contact</a>
+      <button type="button" class="foot-btn" id="replay-choices">Recording choices</button>
+    </nav>
+  </div>
+  <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
-<button class="to-top" type="button" aria-label="Back to top">
-  <svg aria-hidden="true"><use href="#i-arrow-up"/></svg>
-</button>
+<template id="holiday">
+  <div class="wrap independence-row">
+    <aside class="independence" aria-labelledby="ind-title">
+      <svg class="rosette" viewBox="0 0 120 150" aria-hidden="true"><defs><radialGradient id="pl-btn" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#F0475E"/><stop offset=".55" stop-color="#C8102E"/><stop offset="1" stop-color="#8E0B21"/></radialGradient></defs><g class="tails"><g transform="rotate(16 60 52)"><path d="M50 52h20v92l-10-11-10 11z" fill="#FFFFFF" stroke="#2C1810" stroke-opacity=".14"/></g><g transform="rotate(-16 60 52)"><path d="M50 52h20v92l-10-11-10 11z" fill="#C8102E"/><path d="M53 52v84" stroke="#FFFFFF" stroke-opacity=".18"/></g></g><g class="badge"><circle cx="60" cy="52" r="47" fill="#2C1810" opacity=".10" transform="translate(0 3)"/><path d="M60.0 52.0 L106.0 52.0 L105.9 55.6 L105.4 59.2Z" fill="#FFFFFF"/><path d="M60.0 52.0 L102.5 58.7 L104.7 62.7 L100.9 65.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L103.7 66.2 L102.5 69.6 L101.0 72.9Z" fill="#FFFFFF"/><path d="M60.0 52.0 L98.3 71.5 L99.2 76.0 L94.8 77.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L97.2 79.0 L95.0 81.9 L92.5 84.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L90.4 82.4 L89.9 87.0 L85.3 86.8Z" fill="#ECE6DE"/><path d="M60.0 52.0 L87.0 89.2 L84.0 91.2 L80.9 93.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L79.5 90.3 L77.6 94.5 L73.3 92.9Z" fill="#ECE6DE"/><path d="M60.0 52.0 L74.2 95.7 L70.7 96.7 L67.2 97.4Z" fill="#FFFFFF"/><path d="M60.0 52.0 L66.7 94.5 L63.6 97.9 L60.0 95.0Z" fill="#ECE6DE"/><path d="M60.0 52.0 L60.0 98.0 L56.4 97.9 L52.8 97.4Z" fill="#FFFFFF"/><path d="M60.0 52.0 L53.3 94.5 L49.3 96.7 L46.7 92.9Z" fill="#ECE6DE"/><path d="M60.0 52.0 L45.8 95.7 L42.4 94.5 L39.1 93.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L40.5 90.3 L36.0 91.2 L34.7 86.8Z" fill="#ECE6DE"/><path d="M60.0 52.0 L33.0 89.2 L30.1 87.0 L27.5 84.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L29.6 82.4 L25.0 81.9 L25.2 77.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L22.8 79.0 L20.8 76.0 L19.0 72.9Z" fill="#FFFFFF"/><path d="M60.0 52.0 L21.7 71.5 L17.5 69.6 L19.1 65.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L16.3 66.2 L15.3 62.7 L14.6 59.2Z" fill="#FFFFFF"/><path d="M60.0 52.0 L17.5 58.7 L14.1 55.6 L17.0 52.0Z" fill="#ECE6DE"/><path d="M60.0 52.0 L14.0 52.0 L14.1 48.4 L14.6 44.8Z" fill="#FFFFFF"/><path d="M60.0 52.0 L17.5 45.3 L15.3 41.3 L19.1 38.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L16.3 37.8 L17.5 34.4 L19.0 31.1Z" fill="#FFFFFF"/><path d="M60.0 52.0 L21.7 32.5 L20.8 28.0 L25.2 26.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L22.8 25.0 L25.0 22.1 L27.5 19.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L29.6 21.6 L30.1 17.0 L34.7 17.2Z" fill="#ECE6DE"/><path d="M60.0 52.0 L33.0 14.8 L36.0 12.8 L39.1 11.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L40.5 13.7 L42.4 9.5 L46.7 11.1Z" fill="#ECE6DE"/><path d="M60.0 52.0 L45.8 8.3 L49.3 7.3 L52.8 6.6Z" fill="#FFFFFF"/><path d="M60.0 52.0 L53.3 9.5 L56.4 6.1 L60.0 9.0Z" fill="#ECE6DE"/><path d="M60.0 52.0 L60.0 6.0 L63.6 6.1 L67.2 6.6Z" fill="#FFFFFF"/><path d="M60.0 52.0 L66.7 9.5 L70.7 7.3 L73.3 11.1Z" fill="#ECE6DE"/><path d="M60.0 52.0 L74.2 8.3 L77.6 9.5 L80.9 11.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L79.5 13.7 L84.0 12.8 L85.3 17.2Z" fill="#ECE6DE"/><path d="M60.0 52.0 L87.0 14.8 L89.9 17.0 L92.5 19.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L90.4 21.6 L95.0 22.1 L94.8 26.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L97.2 25.0 L99.2 28.0 L101.0 31.1Z" fill="#FFFFFF"/><path d="M60.0 52.0 L98.3 32.5 L102.5 34.4 L100.9 38.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L103.7 37.8 L104.7 41.3 L105.4 44.8Z" fill="#FFFFFF"/><path d="M60.0 52.0 L102.5 45.3 L105.9 48.4 L103.0 52.0Z" fill="#ECE6DE"/><circle cx="60" cy="52" r="46" fill="none" stroke="#2C1810" stroke-opacity=".12"/><path d="M60.0 52.0 L90.0 52.0 L89.9 54.9 L89.4 57.9Z" fill="#D11532"/><path d="M60.0 52.0 L87.0 57.4 L88.7 60.7 L85.4 62.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L87.7 63.5 L86.5 66.1 L84.9 68.7Z" fill="#D11532"/><path d="M60.0 52.0 L82.9 67.3 L83.2 71.0 L79.4 71.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L81.2 73.2 L79.0 75.2 L76.7 76.9Z" fill="#D11532"/><path d="M60.0 52.0 L75.3 74.9 L74.1 78.5 L70.5 77.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L71.5 79.7 L68.7 80.7 L65.9 81.4Z" fill="#D11532"/><path d="M60.0 52.0 L65.4 79.0 L62.9 81.9 L60.0 79.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L60.0 82.0 L57.1 81.9 L54.1 81.4Z" fill="#D11532"/><path d="M60.0 52.0 L54.6 79.0 L51.3 80.7 L49.5 77.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L48.5 79.7 L45.9 78.5 L43.3 76.9Z" fill="#D11532"/><path d="M60.0 52.0 L44.7 74.9 L41.0 75.2 L40.6 71.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L38.8 73.2 L36.8 71.0 L35.1 68.7Z" fill="#D11532"/><path d="M60.0 52.0 L37.1 67.3 L33.5 66.1 L34.6 62.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L32.3 63.5 L31.3 60.7 L30.6 57.9Z" fill="#D11532"/><path d="M60.0 52.0 L33.0 57.4 L30.1 54.9 L32.5 52.0Z" fill="#AE0E28"/><path d="M60.0 52.0 L30.0 52.0 L30.1 49.1 L30.6 46.1Z" fill="#D11532"/><path d="M60.0 52.0 L33.0 46.6 L31.3 43.3 L34.6 41.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L32.3 40.5 L33.5 37.9 L35.1 35.3Z" fill="#D11532"/><path d="M60.0 52.0 L37.1 36.7 L36.8 33.0 L40.6 32.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L38.8 30.8 L41.0 28.8 L43.3 27.1Z" fill="#D11532"/><path d="M60.0 52.0 L44.7 29.1 L45.9 25.5 L49.5 26.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L48.5 24.3 L51.3 23.3 L54.1 22.6Z" fill="#D11532"/><path d="M60.0 52.0 L54.6 25.0 L57.1 22.1 L60.0 24.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L60.0 22.0 L62.9 22.1 L65.9 22.6Z" fill="#D11532"/><path d="M60.0 52.0 L65.4 25.0 L68.7 23.3 L70.5 26.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L71.5 24.3 L74.1 25.5 L76.7 27.1Z" fill="#D11532"/><path d="M60.0 52.0 L75.3 29.1 L79.0 28.8 L79.4 32.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L81.2 30.8 L83.2 33.0 L84.9 35.3Z" fill="#D11532"/><path d="M60.0 52.0 L82.9 36.7 L86.5 37.9 L85.4 41.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L87.7 40.5 L88.7 43.3 L89.4 46.1Z" fill="#D11532"/><path d="M60.0 52.0 L87.0 46.6 L89.9 49.1 L87.5 52.0Z" fill="#AE0E28"/><circle cx="60" cy="52" r="13" fill="url(#pl-btn)"/><circle cx="60" cy="52" r="13" fill="none" stroke="#7A0A1C" stroke-opacity=".5"/><ellipse cx="56" cy="47" rx="4.5" ry="2.6" fill="#FFFFFF" opacity=".35"/></g></svg>
+      <p class="ind-eyebrow"><time class="holiday-date" datetime="2026-11-11"></time><span aria-hidden="true">·</span><span>Independence Day</span></p>
+      <h2 id="ind-title">Today, Poland celebrates its independence.</h2>
+      <p class="ind-text">BookWorm is made here, page by page. <a href="https://en.wikipedia.org/wiki/National_Independence_Day_(Poland)" rel="noopener" target="_blank">The story of 11 November<span aria-hidden="true"> ›</span></a></p>
+    </aside>
+  </div>
+</template>
 
-<script>
-(function () {
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+<aside class="consent" id="consent" role="dialog" aria-labelledby="rp-title" aria-describedby="rp-body" hidden>
+  <img src="/assets/worm-reading-96.png" width="48" height="48" alt="">
+  <div>
+    <h2 id="rp-title">Help improve this site?</h2>
+    <p id="rp-body">With your OK, visits are recorded and a cookie is stored. <a href="/privacy/#s5">Privacy policy</a></p>
+    <div class="consent-actions">
+      <button type="button" class="consent-allow" data-replay="yes">Allow</button>
+      <button type="button" class="consent-no" data-replay="no">No thanks</button>
+    </div>
+  </div>
+</aside>
 
-  /* If icon.png is missing, swap in a styled mascot tile rather than a
-     broken image, so the page still looks finished. */
-  document.querySelectorAll('[data-icon]').forEach(function (img) {
-    img.addEventListener('error', function () {
-      var el = document.createElement('span');
-      el.className = img.className.replace('app-icon', 'fallback');
-      el.setAttribute('role', 'img');
-      el.setAttribute('aria-label', img.alt || 'BookWorm');
-      el.style.width = img.getAttribute('width') + 'px';
-      el.style.height = img.getAttribute('height') + 'px';
-      el.style.fontSize = (img.getAttribute('width') * 0.52) + 'px';
-      el.textContent = img.dataset.fallbackEmoji || '🐛';
-      img.replaceWith(el);
-    });
-  });
-
-  /* Reading progress + sticky-header hairline + back-to-top */
-  var bar = document.querySelector('.progress');
-  var topbar = document.querySelector('.topbar');
-  var toTop = document.querySelector('.to-top');
-  var ticking = false;
-
-  function paint() {
-    var max = document.documentElement.scrollHeight - window.innerHeight;
-    var y = window.scrollY;
-    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
-    topbar.classList.toggle('stuck', y > 8);
-    toTop.classList.toggle('show', y > 700);
-    ticking = false;
-  }
-  window.addEventListener('scroll', function () {
-    if (!ticking) { ticking = true; requestAnimationFrame(paint); }
-  }, { passive: true });
-  window.addEventListener('resize', paint, { passive: true });
-  paint();
-
-  toTop.addEventListener('click', function () {
-    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-  });
-
-  if (!('IntersectionObserver' in window)) return;
-
-  /* Scroll-spy: highlight the section you are reading in every contents list */
-  var sections = Array.prototype.slice.call(document.querySelectorAll('.section[id]'));
-  var links = Array.prototype.slice.call(document.querySelectorAll('.leader'));
-  var visible = {};
-  var spy = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
-    var current = null;
-    for (var i = 0; i < sections.length; i++) {
-      if (visible[sections[i].id]) { current = sections[i].id; break; }
-    }
-    if (!current) return;
-    links.forEach(function (a) {
-      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
-    });
-  }, { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
-  sections.forEach(function (s) { spy.observe(s); });
-
-  /* §17.7 Staggered rise-in — only hide content when we can guarantee reveal */
-  if (reduce) return;
-  document.documentElement.classList.add('js');
-  var items = document.querySelectorAll('.rise');
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
-  items.forEach(function (el) { io.observe(el); });
-  setTimeout(function () {
-    items.forEach(function (el) { el.classList.add('in'); });
-  }, 2500);
-})();
-</script>
-
+<script src="/assets/site.js?v=4f27db70"></script>
 </body>
 </html>
