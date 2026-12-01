@@ -7,18 +7,22 @@ Output: assets/og/<lang>/<page>.jpg, which build.py uses when it exists.
 
 Needs Google Chrome and ImageMagick. Run after changing a headline, then run build.py:
     python3 og.py && python3 build.py
+Name languages to render only those (e.g. a newly added one):  python3 og.py nl it
 """
 import html
 import json
 import pathlib
 import re
 import subprocess
+import sys
 import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "src"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-LANGS = ["en", "pl", "es", "fr", "zh-hans", "hi", "ja", "ko", "pt-br"]
+LANGS = ["en", "pl", "es", "fr", "it", "pt-br", "nl", "sv", "da", "nb", "fi", "cs", "hu", "id", "ms", "vi",
+         "zh-hans", "zh-hant", "ja", "ko", "hi", "bn", "mr", "ta", "te"]
+LANGS = [l for l in LANGS if (SRC / "i18n" / l / "common.json").exists()]
 
 # the screenshot beside each page's headline; guides get a cover in that cloth instead
 SHOT = {
@@ -83,7 +87,7 @@ for path in sorted((SRC / "pages").glob("*.html")):
     if pid == "home":
         continue
     en = json.loads((SRC / "i18n/en" / f"{pid}.json").read_text(encoding="utf-8"))
-    for lang in LANGS:
+    for lang in [l for l in LANGS if not sys.argv[1:] or l in sys.argv[1:]]:
         f = SRC / "i18n" / lang / f"{pid}.json"
         if not f.exists():
             continue

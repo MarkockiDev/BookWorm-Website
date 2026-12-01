@@ -10,11 +10,27 @@
 <link rel="alternate" hreflang="pl" href="https://ilovebookworm.com/pl/support/">
 <link rel="alternate" hreflang="es" href="https://ilovebookworm.com/es/support/">
 <link rel="alternate" hreflang="fr" href="https://ilovebookworm.com/fr/support/">
+<link rel="alternate" hreflang="it" href="https://ilovebookworm.com/it/support/">
+<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/support/">
+<link rel="alternate" hreflang="nl" href="https://ilovebookworm.com/nl/support/">
+<link rel="alternate" hreflang="sv" href="https://ilovebookworm.com/sv/support/">
+<link rel="alternate" hreflang="da" href="https://ilovebookworm.com/da/support/">
+<link rel="alternate" hreflang="nb" href="https://ilovebookworm.com/nb/support/">
+<link rel="alternate" hreflang="fi" href="https://ilovebookworm.com/fi/support/">
+<link rel="alternate" hreflang="cs" href="https://ilovebookworm.com/cs/support/">
+<link rel="alternate" hreflang="hu" href="https://ilovebookworm.com/hu/support/">
+<link rel="alternate" hreflang="id" href="https://ilovebookworm.com/id/support/">
+<link rel="alternate" hreflang="ms" href="https://ilovebookworm.com/ms/support/">
+<link rel="alternate" hreflang="vi" href="https://ilovebookworm.com/vi/support/">
 <link rel="alternate" hreflang="zh-Hans" href="https://ilovebookworm.com/zh-hans/support/">
-<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/support/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ilovebookworm.com/zh-hant/support/">
 <link rel="alternate" hreflang="ja" href="https://ilovebookworm.com/ja/support/">
 <link rel="alternate" hreflang="ko" href="https://ilovebookworm.com/ko/support/">
-<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/support/">
+<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/support/">
+<link rel="alternate" hreflang="bn" href="https://ilovebookworm.com/bn/support/">
+<link rel="alternate" hreflang="mr" href="https://ilovebookworm.com/mr/support/">
+<link rel="alternate" hreflang="ta" href="https://ilovebookworm.com/ta/support/">
+<link rel="alternate" hreflang="te" href="https://ilovebookworm.com/te/support/">
 <link rel="alternate" hreflang="x-default" href="https://ilovebookworm.com/support/">
 <meta name="apple-itunes-app" content="app-id=6761390761">
 <meta name="theme-color" content="#FAF6EF">
@@ -52,8 +68,9 @@
   d.className = 'js';
   if (false && !l) {
     var n = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    var map = [['pl','pl'],['es','es'],['fr','fr'],['zh-tw',''],['zh-hk',''],['zh-hant',''],['zh','zh-hans'],['hi','hi'],['ja','ja'],['ko','ko'],['pt','pt-br']];
-    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "zh-hans", "hi", "ja", "ko", "pt-br"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/support/' + location.hash); break; }
+    var map = [['pl','pl'],['es','es'],['fr','fr'],['it','it'],['pt','pt-br'],['nl','nl'],['sv','sv'],['da','da'],['nb','nb'],['no','nb'],['nn','nb'],['fi','fi'],['cs','cs'],['hu','hu'],['id','id'],['ms','ms'],['vi','vi'],
+               ['zh-tw','zh-hant'],['zh-hk','zh-hant'],['zh-mo','zh-hant'],['zh-hant','zh-hant'],['zh','zh-hans'],['ja','ja'],['ko','ko'],['hi','hi'],['bn','bn'],['mr','mr'],['ta','ta'],['te','te']];
+    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "it", "pt-br", "nl", "sv", "da", "nb", "fi", "cs", "hu", "id", "ms", "vi", "zh-hans", "zh-hant", "ja", "ko", "hi", "bn", "mr", "ta", "te"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/support/' + location.hash); break; }
   }
 })();
 </script>
@@ -156,7 +173,7 @@
           "name": "¿Puedo exportar mis datos de lectura?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. En Ajustes, Exportar mis datos guarda un archivo con tus libros, días de lectura, metas e historial de rachas. Importar datos vuelve a leer ese archivo y lo combina con lo que ya tienes, sin borrar nada."
+            "text": "Tu biblioteca tiene copia de seguridad en tu propio iCloud, así que un iPhone nuevo la recupera solo. Si iCloud está desactivado, BookWorm te avisa al abrirse y te ofrece Exportar una copia, que guarda un archivo con tus libros, días de lectura, metas e historial de rachas. ¿Vienes de Goodreads o StoryGraph? En Ajustes, Importar de Goodreads o StoryGraph añade los libros de su archivo de exportación."
           }
         },
         {
@@ -164,7 +181,7 @@
           "name": "¿Cómo cambio el idioma o el tema?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Abre Ajustes en BookWorm. Idioma cambia toda la app al instante, y el tema alterna entre Claro, Oscuro, Retro y Marginalia."
+            "text": "El idioma sigue al de tu iPhone. Para usar otro solo en BookWorm, abre Ajustes en tu iPhone y luego Apps, BookWorm, Idioma; la fila Idioma de los Ajustes de BookWorm te lleva ahí. El tema se cambia en los Ajustes de BookWorm, entre Claro, Oscuro, Retro y Marginalia."
           }
         },
         {
@@ -188,7 +205,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=ecb05f6a">
+<link rel="stylesheet" href="/assets/site.css?v=a4341fba">
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -227,11 +244,27 @@
         <a href="/pl/support/" hreflang="pl" lang="pl">Polski<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/es/support/" hreflang="es" lang="es" aria-current="page">Español<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/fr/support/" hreflang="fr" lang="fr">Français<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/it/support/" hreflang="it" lang="it">Italiano<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pt-br/support/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nl/support/" hreflang="nl" lang="nl">Nederlands<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/sv/support/" hreflang="sv" lang="sv">Svenska<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/da/support/" hreflang="da" lang="da">Dansk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nb/support/" hreflang="nb" lang="nb">Norsk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fi/support/" hreflang="fi" lang="fi">Suomi<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/cs/support/" hreflang="cs" lang="cs">Čeština<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hu/support/" hreflang="hu" lang="hu">Magyar<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/id/support/" hreflang="id" lang="id">Bahasa Indonesia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ms/support/" hreflang="ms" lang="ms">Bahasa Melayu<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/vi/support/" hreflang="vi" lang="vi">Tiếng Việt<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/zh-hans/support/" hreflang="zh-hans" lang="zh-Hans">简体中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
-        <a href="/hi/support/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hant/support/" hreflang="zh-hant" lang="zh-Hant">繁體中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/ja/support/" hreflang="ja" lang="ja">日本語<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/ko/support/" hreflang="ko" lang="ko">한국어<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
-        <a href="/pt-br/support/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hi/support/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/bn/support/" hreflang="bn" lang="bn">বাংলা<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/mr/support/" hreflang="mr" lang="mr">मराठी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ta/support/" hreflang="ta" lang="ta">தமிழ்<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/te/support/" hreflang="te" lang="te">తెలుగు<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
       </nav>
     </div>
     <a class="get" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-support&mt=8" data-placement="nav">Descargar la app</a>
@@ -263,8 +296,8 @@
       <details class="reveal"><summary>Tengo un iPhone nuevo. ¿Cómo recupero mi biblioteca?<i aria-hidden="true"></i></summary><div class="answer"><p>Inicia sesión con la misma Cuenta de Apple, instala BookWorm y ábrelo. Encontrará tu biblioteca en iCloud y te ofrecerá restaurarla antes de que configures nada.</p></div></details>
       <details class="reveal"><summary>¿Por qué no me llegan los recordatorios?<i aria-hidden="true"></i></summary><div class="answer"><p>Revisa dos interruptores: Notificaciones en los Ajustes de BookWorm y Ajustes, Notificaciones, BookWorm en tu iPhone. El permiso es por dispositivo, así que un teléfono nuevo lo necesita otra vez. Además, BookWorm no dice nada los días que ya has cumplido tu meta.</p></div></details>
       <details class="reveal"><summary>¿Cómo añado un widget de BookWorm?<i aria-hidden="true"></i></summary><div class="answer"><p>Mantén pulsado un espacio vacío de la pantalla de inicio o de la pantalla bloqueada, toca Editar o el botón de añadir, busca BookWorm y elige el widget del libro o el de la meta diaria.</p></div></details>
-      <details class="reveal"><summary>¿Puedo exportar mis datos de lectura?<i aria-hidden="true"></i></summary><div class="answer"><p>Sí. En Ajustes, Exportar mis datos guarda un archivo con tus libros, días de lectura, metas e historial de rachas. Importar datos vuelve a leer ese archivo y lo combina con lo que ya tienes, sin borrar nada.</p></div></details>
-      <details class="reveal"><summary>¿Cómo cambio el idioma o el tema?<i aria-hidden="true"></i></summary><div class="answer"><p>Abre Ajustes en BookWorm. Idioma cambia toda la app al instante, y el tema alterna entre Claro, Oscuro, Retro y Marginalia.</p></div></details>
+      <details class="reveal"><summary>¿Puedo exportar mis datos de lectura?<i aria-hidden="true"></i></summary><div class="answer"><p>Tu biblioteca tiene copia de seguridad en tu propio iCloud, así que un iPhone nuevo la recupera solo. Si iCloud está desactivado, BookWorm te avisa al abrirse y te ofrece Exportar una copia, que guarda un archivo con tus libros, días de lectura, metas e historial de rachas. ¿Vienes de Goodreads o StoryGraph? En Ajustes, Importar de Goodreads o StoryGraph añade los libros de su archivo de exportación.</p></div></details>
+      <details class="reveal"><summary>¿Cómo cambio el idioma o el tema?<i aria-hidden="true"></i></summary><div class="answer"><p>El idioma sigue al de tu iPhone. Para usar otro solo en BookWorm, abre Ajustes en tu iPhone y luego Apps, BookWorm, Idioma; la fila Idioma de los Ajustes de BookWorm te lleva ahí. El tema se cambia en los Ajustes de BookWorm, entre Claro, Oscuro, Retro y Marginalia.</p></div></details>
       <details class="reveal"><summary>¿Puedo desactivar los sonidos o la vibración?<i aria-hidden="true"></i></summary><div class="answer"><p>Sí, Efectos de sonido y Vibración tienen cada uno su propio interruptor en Ajustes. Los sonidos de BookWorm también respetan el modo silencio del iPhone y nunca interrumpen tu música ni tu audiolibro.</p></div></details>
       <details class="reveal"><summary>¿Necesito una cuenta?<i aria-hidden="true"></i></summary><div class="answer"><p>No. BookWorm usa la Cuenta de Apple que ya tienes en tu dispositivo. Sin registros y sin contraseñas.</p></div></details>
     </div>
@@ -345,6 +378,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=ecb05f6a"></script>
+<script src="/assets/site.js?v=a4341fba"></script>
 </body>
 </html>

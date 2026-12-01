@@ -10,11 +10,27 @@
 <link rel="alternate" hreflang="pl" href="https://ilovebookworm.com/pl/support/">
 <link rel="alternate" hreflang="es" href="https://ilovebookworm.com/es/support/">
 <link rel="alternate" hreflang="fr" href="https://ilovebookworm.com/fr/support/">
+<link rel="alternate" hreflang="it" href="https://ilovebookworm.com/it/support/">
+<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/support/">
+<link rel="alternate" hreflang="nl" href="https://ilovebookworm.com/nl/support/">
+<link rel="alternate" hreflang="sv" href="https://ilovebookworm.com/sv/support/">
+<link rel="alternate" hreflang="da" href="https://ilovebookworm.com/da/support/">
+<link rel="alternate" hreflang="nb" href="https://ilovebookworm.com/nb/support/">
+<link rel="alternate" hreflang="fi" href="https://ilovebookworm.com/fi/support/">
+<link rel="alternate" hreflang="cs" href="https://ilovebookworm.com/cs/support/">
+<link rel="alternate" hreflang="hu" href="https://ilovebookworm.com/hu/support/">
+<link rel="alternate" hreflang="id" href="https://ilovebookworm.com/id/support/">
+<link rel="alternate" hreflang="ms" href="https://ilovebookworm.com/ms/support/">
+<link rel="alternate" hreflang="vi" href="https://ilovebookworm.com/vi/support/">
 <link rel="alternate" hreflang="zh-Hans" href="https://ilovebookworm.com/zh-hans/support/">
-<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/support/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ilovebookworm.com/zh-hant/support/">
 <link rel="alternate" hreflang="ja" href="https://ilovebookworm.com/ja/support/">
 <link rel="alternate" hreflang="ko" href="https://ilovebookworm.com/ko/support/">
-<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/support/">
+<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/support/">
+<link rel="alternate" hreflang="bn" href="https://ilovebookworm.com/bn/support/">
+<link rel="alternate" hreflang="mr" href="https://ilovebookworm.com/mr/support/">
+<link rel="alternate" hreflang="ta" href="https://ilovebookworm.com/ta/support/">
+<link rel="alternate" hreflang="te" href="https://ilovebookworm.com/te/support/">
 <link rel="alternate" hreflang="x-default" href="https://ilovebookworm.com/support/">
 <meta name="apple-itunes-app" content="app-id=6761390761">
 <meta name="theme-color" content="#FAF6EF">
@@ -52,8 +68,9 @@
   d.className = 'js';
   if (false && !l) {
     var n = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    var map = [['pl','pl'],['es','es'],['fr','fr'],['zh-tw',''],['zh-hk',''],['zh-hant',''],['zh','zh-hans'],['hi','hi'],['ja','ja'],['ko','ko'],['pt','pt-br']];
-    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "zh-hans", "hi", "ja", "ko", "pt-br"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/support/' + location.hash); break; }
+    var map = [['pl','pl'],['es','es'],['fr','fr'],['it','it'],['pt','pt-br'],['nl','nl'],['sv','sv'],['da','da'],['nb','nb'],['no','nb'],['nn','nb'],['fi','fi'],['cs','cs'],['hu','hu'],['id','id'],['ms','ms'],['vi','vi'],
+               ['zh-tw','zh-hant'],['zh-hk','zh-hant'],['zh-mo','zh-hant'],['zh-hant','zh-hant'],['zh','zh-hans'],['ja','ja'],['ko','ko'],['hi','hi'],['bn','bn'],['mr','mr'],['ta','ta'],['te','te']];
+    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "it", "pt-br", "nl", "sv", "da", "nb", "fi", "cs", "hu", "id", "ms", "vi", "zh-hans", "zh-hant", "ja", "ko", "hi", "bn", "mr", "ta", "te"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/support/' + location.hash); break; }
   }
 })();
 </script>
@@ -156,7 +173,7 @@
           "name": "読書データをエクスポートできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。「設定」の「データをエクスポート」で、本、読書日、目標、連続記録の履歴をファイルに保存できます。「データを読み込む」でそのファイルを読み込むと、今あるデータと統合されます。何も削除されません。"
+            "text": "ライブラリはあなた自身の iCloud にバックアップされるので、新しい iPhone でも自動的に戻ってきます。iCloud がオフの場合は、BookWorm を開いたときにお知らせし、「コピーを書き出す」を提案します。本、読書日、目標、連続記録の履歴をファイルに保存できます。Goodreads や StoryGraph から移ってきた方は、「設定」の「GoodreadsやStoryGraphから読み込む」で、書き出したファイルから本を追加できます。"
           }
         },
         {
@@ -164,7 +181,7 @@
           "name": "言語やテーマを変えるには？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "BookWorm の「設定」を開いてください。「言語」でアプリ全体が一度に切り替わり、テーマはライト、ダーク、レトロ、余白メモから選べます。"
+            "text": "言語は iPhone に合わせます。BookWorm だけ別の言語にしたいときは、iPhone の「設定」を開き、「アプリ」、「BookWorm」、「言語」と進んでください。BookWorm の「設定」にある「言語」の行からも移動できます。テーマは BookWorm の「設定」で、ライト、ダーク、レトロ、余白メモから選べます。"
           }
         },
         {
@@ -188,7 +205,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=ecb05f6a">
+<link rel="stylesheet" href="/assets/site.css?v=a4341fba">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -227,11 +244,27 @@
         <a href="/pl/support/" hreflang="pl" lang="pl">Polski<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/es/support/" hreflang="es" lang="es">Español<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/fr/support/" hreflang="fr" lang="fr">Français<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/it/support/" hreflang="it" lang="it">Italiano<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pt-br/support/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nl/support/" hreflang="nl" lang="nl">Nederlands<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/sv/support/" hreflang="sv" lang="sv">Svenska<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/da/support/" hreflang="da" lang="da">Dansk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nb/support/" hreflang="nb" lang="nb">Norsk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fi/support/" hreflang="fi" lang="fi">Suomi<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/cs/support/" hreflang="cs" lang="cs">Čeština<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hu/support/" hreflang="hu" lang="hu">Magyar<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/id/support/" hreflang="id" lang="id">Bahasa Indonesia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ms/support/" hreflang="ms" lang="ms">Bahasa Melayu<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/vi/support/" hreflang="vi" lang="vi">Tiếng Việt<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/zh-hans/support/" hreflang="zh-hans" lang="zh-Hans">简体中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
-        <a href="/hi/support/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hant/support/" hreflang="zh-hant" lang="zh-Hant">繁體中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/ja/support/" hreflang="ja" lang="ja" aria-current="page">日本語<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/ko/support/" hreflang="ko" lang="ko">한국어<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
-        <a href="/pt-br/support/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hi/support/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/bn/support/" hreflang="bn" lang="bn">বাংলা<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/mr/support/" hreflang="mr" lang="mr">मराठी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ta/support/" hreflang="ta" lang="ta">தமிழ்<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/te/support/" hreflang="te" lang="te">తెలుగు<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
       </nav>
     </div>
     <a class="get" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-support&mt=8" data-placement="nav">アプリを入手</a>
@@ -263,8 +296,8 @@
       <details class="reveal"><summary>新しい iPhone にしました。蔵書を戻すには？<i aria-hidden="true"></i></summary><div class="answer"><p>同じ Apple アカウントでサインインし、BookWorm をインストールして開いてください。iCloud にある蔵書を見つけて、設定を始める前に復元を提案します。</p></div></details>
       <details class="reveal"><summary>リマインダーが届きません。<i aria-hidden="true"></i></summary><div class="answer"><p>ふたつのスイッチを確認してください。BookWorm の「設定」にある「通知」と、iPhone の「設定」>「通知」>「BookWorm」です。許可はデバイスごとなので、新しい iPhone ではもう一度許可が必要です。また、すでに目標を達成した日は、BookWorm は何も送りません。</p></div></details>
       <details class="reveal"><summary>BookWorm のウィジェットを追加するには？<i aria-hidden="true"></i></summary><div class="answer"><p>ホーム画面かロック画面の空いている場所を長押しし、「編集」またはプラスボタンをタップします。BookWorm を検索して、本または毎日の目標のウィジェットを選んでください。</p></div></details>
-      <details class="reveal"><summary>読書データをエクスポートできますか？<i aria-hidden="true"></i></summary><div class="answer"><p>はい。「設定」の「データをエクスポート」で、本、読書日、目標、連続記録の履歴をファイルに保存できます。「データを読み込む」でそのファイルを読み込むと、今あるデータと統合されます。何も削除されません。</p></div></details>
-      <details class="reveal"><summary>言語やテーマを変えるには？<i aria-hidden="true"></i></summary><div class="answer"><p>BookWorm の「設定」を開いてください。「言語」でアプリ全体が一度に切り替わり、テーマはライト、ダーク、レトロ、余白メモから選べます。</p></div></details>
+      <details class="reveal"><summary>読書データをエクスポートできますか？<i aria-hidden="true"></i></summary><div class="answer"><p>ライブラリはあなた自身の iCloud にバックアップされるので、新しい iPhone でも自動的に戻ってきます。iCloud がオフの場合は、BookWorm を開いたときにお知らせし、「コピーを書き出す」を提案します。本、読書日、目標、連続記録の履歴をファイルに保存できます。Goodreads や StoryGraph から移ってきた方は、「設定」の「GoodreadsやStoryGraphから読み込む」で、書き出したファイルから本を追加できます。</p></div></details>
+      <details class="reveal"><summary>言語やテーマを変えるには？<i aria-hidden="true"></i></summary><div class="answer"><p>言語は iPhone に合わせます。BookWorm だけ別の言語にしたいときは、iPhone の「設定」を開き、「アプリ」、「BookWorm」、「言語」と進んでください。BookWorm の「設定」にある「言語」の行からも移動できます。テーマは BookWorm の「設定」で、ライト、ダーク、レトロ、余白メモから選べます。</p></div></details>
       <details class="reveal"><summary>効果音や触覚フィードバックをオフにできますか？<i aria-hidden="true"></i></summary><div class="answer"><p>はい。「効果音」と「触覚フィードバック」は、それぞれ「設定」に専用のスイッチがあります。BookWorm の効果音は iPhone のサイレントモードにも従い、音楽やオーディオブックを止めることはありません。</p></div></details>
       <details class="reveal"><summary>アカウントは必要ですか？<i aria-hidden="true"></i></summary><div class="answer"><p>いいえ。BookWorm はデバイスにすでにある Apple アカウントを使います。登録もパスワードも不要です。</p></div></details>
     </div>
@@ -345,6 +378,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=ecb05f6a"></script>
+<script src="/assets/site.js?v=a4341fba"></script>
 </body>
 </html>

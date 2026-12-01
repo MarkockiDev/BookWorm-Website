@@ -23,7 +23,9 @@ SRC = ROOT / "src"
 SITE = "https://ilovebookworm.com"
 APP_ID = "6761390761"
 APP_URL = f"https://apps.apple.com/app/id{APP_ID}"
-LANGS = ["en", "pl", "es", "fr", "zh-hans", "hi", "ja", "ko", "pt-br"]
+LANGS = ["en", "pl", "es", "fr", "it", "pt-br", "nl", "sv", "da", "nb", "fi", "cs", "hu", "id", "ms", "vi",
+         "zh-hans", "zh-hant", "ja", "ko", "hi", "bn", "mr", "ta", "te"]
+LANGS = [l for l in LANGS if (SRC / "i18n" / l / "common.json").exists()]  # a language joins once its words exist
 
 # id, slug, parent id (for breadcrumbs), kind
 PAGES = [

@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-page="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BookWorm: Theo dõi việc đọc & sách nói trên iPhone</title>
+<meta name="description" content="Theo dõi sách giấy, sách điện tử và sách nói trên iPhone và iPad. Đặt mục tiêu đọc hằng ngày, giữ chuỗi ngày đọc, bấm giờ mỗi lần đọc và ngắm cả năm của bạn lấp đầy một kệ sách.">
+<link rel="canonical" href="https://ilovebookworm.com/vi/">
+<link rel="alternate" hreflang="en" href="https://ilovebookworm.com/">
+<link rel="alternate" hreflang="pl" href="https://ilovebookworm.com/pl/">
+<link rel="alternate" hreflang="es" href="https://ilovebookworm.com/es/">
+<link rel="alternate" hreflang="fr" href="https://ilovebookworm.com/fr/">
+<link rel="alternate" hreflang="it" href="https://ilovebookworm.com/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/">
+<link rel="alternate" hreflang="nl" href="https://ilovebookworm.com/nl/">
+<link rel="alternate" hreflang="sv" href="https://ilovebookworm.com/sv/">
+<link rel="alternate" hreflang="da" href="https://ilovebookworm.com/da/">
+<link rel="alternate" hreflang="nb" href="https://ilovebookworm.com/nb/">
+<link rel="alternate" hreflang="fi" href="https://ilovebookworm.com/fi/">
+<link rel="alternate" hreflang="cs" href="https://ilovebookworm.com/cs/">
+<link rel="alternate" hreflang="hu" href="https://ilovebookworm.com/hu/">
+<link rel="alternate" hreflang="id" href="https://ilovebookworm.com/id/">
+<link rel="alternate" hreflang="ms" href="https://ilovebookworm.com/ms/">
+<link rel="alternate" hreflang="vi" href="https://ilovebookworm.com/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://ilovebookworm.com/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ilovebookworm.com/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://ilovebookworm.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://ilovebookworm.com/ko/">
+<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/">
+<link rel="alternate" hreflang="bn" href="https://ilovebookworm.com/bn/">
+<link rel="alternate" hreflang="mr" href="https://ilovebookworm.com/mr/">
+<link rel="alternate" hreflang="ta" href="https://ilovebookworm.com/ta/">
+<link rel="alternate" hreflang="te" href="https://ilovebookworm.com/te/">
+<link rel="alternate" hreflang="x-default" href="https://ilovebookworm.com/">
+<meta name="apple-itunes-app" content="app-id=6761390761">
+<meta name="theme-color" content="#FAF6EF">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ilovebookworm.com/vi/">
+<meta property="og:title" content="BookWorm: Đọc nhiều hơn. Mỗi ngày.">
+<meta property="og:description" content="Ứng dụng theo dõi việc đọc nhẹ nhàng cho sách giấy, sách điện tử và sách nói. Mục tiêu, chuỗi ngày đọc, đồng hồ đọc và cả năm của bạn trên một kệ sách.">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="BookWorm">
+<meta property="og:image" content="https://ilovebookworm.com/assets/og-share-v2.jpg">
+<meta property="og:image:secure_url" content="https://ilovebookworm.com/assets/og-share-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BookWorm: Đọc nhiều hơn. Mỗi ngày.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BookWorm: Đọc nhiều hơn. Mỗi ngày.">
+<meta name="twitter:description" content="Ứng dụng theo dõi việc đọc nhẹ nhàng cho sách giấy, sách điện tử và sách nói. Mục tiêu, chuỗi ngày đọc, đồng hồ đọc và cả năm của bạn trên một kệ sách.">
+<meta name="twitter:image" content="https://ilovebookworm.com/assets/og-share-v2.jpg">
+<meta name="twitter:image:alt" content="BookWorm: Đọc nhiều hơn. Mỗi ngày.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<script>
+/* Runs before the first paint: pick the theme (saved choice, else the system's light or dark)
+   so the page never flashes the wrong one. On an English page, send a first-time visitor
+   whose browser speaks one of our other languages to the same page in that language, once. */
+(function () {
+  var d = document.documentElement, t = null, l = null;
+  try { t = localStorage.getItem('bw-theme'); l = localStorage.getItem('bw-lang'); } catch (e) {}
+  if (!/^(light|dark|retro|marginalia)$/.test(t || '')) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  d.setAttribute('data-theme', t);
+  d.className = 'js';
+  if (false && !l) {
+    var n = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    var map = [['pl','pl'],['es','es'],['fr','fr'],['it','it'],['pt','pt-br'],['nl','nl'],['sv','sv'],['da','da'],['nb','nb'],['no','nb'],['nn','nb'],['fi','fi'],['cs','cs'],['hu','hu'],['id','id'],['ms','ms'],['vi','vi'],
+               ['zh-tw','zh-hant'],['zh-hk','zh-hant'],['zh-mo','zh-hant'],['zh-hant','zh-hant'],['zh','zh-hans'],['ja','ja'],['ko','ko'],['hi','hi'],['bn','bn'],['mr','mr'],['ta','ta'],['te','te']];
+    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "it", "pt-br", "nl", "sv", "da", "nb", "fi", "cs", "hu", "id", "ms", "vi", "zh-hans", "zh-hant", "ja", "ko", "hi", "bn", "mr", "ta", "te"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/' + location.hash); break; }
+  }
+})();
+</script>
+<script>
+/* PostHog, cookieless: nothing is stored on the visitor's device and no one is identified.
+   The key below is PostHog's public "project key": it can only send events, never read them.
+   Runs only on ilovebookworm.com (add ?ph=1 to a local preview to test, tagged env=preview). */
+(function () {
+  var live = location.hostname === 'ilovebookworm.com', test = /[?&]ph=1\b/.test(location.search);
+  if (!live && !test) return;
+  // Session replay only for visitors who said yes on the consent card (site.js); everyone else stays cookieless.
+  var replay = false;
+  try {
+    replay = localStorage.getItem('bw-replay') === 'yes';
+    // without consent nothing of PostHog's may stay in this browser (covers a withdrawal, whatever wrote last)
+    if (!replay) {
+      Object.keys(localStorage).forEach(function (k) { if (/^ph_|posthog/.test(k)) localStorage.removeItem(k); });
+      document.cookie.split(';').forEach(function (c) {
+        var n = c.split('=')[0].trim();
+        if (/^ph_|posthog/.test(n)) { document.cookie = n + '=; Max-Age=0; path=/; domain=' + location.hostname; document.cookie = n + '=; Max-Age=0; path=/'; }
+      });
+    }
+  } catch (e) {}
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlag resetPersonPropertiesForFlag setGroupPropertiesForFlag resetGroupPropertiesForFlag reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_zCVZ7oSoCiGgK4fNJKATcZubkkuYVdNw6i5iUNwRQaaJ', {
+    api_host: 'https://eu.i.posthog.com',
+    ui_host: 'https://eu.posthog.com',
+    persistence: replay ? 'localStorage+cookie' : 'memory', // without consent: no cookies, no localStorage
+    person_profiles: 'identified_only', // nobody is identified, so no person profiles are made
+    autocapture: false,                 // only the events named in site.js, never page text or input
+    capture_pageview: true,
+    capture_pageleave: true,            // carries how far down the page the visitor scrolled
+    disable_session_recording: !replay,
+    session_recording: { maskAllInputs: true }, // typed values never leave the browser
+    disable_surveys: true,
+    advanced_disable_feature_flags: true
+  });
+  posthog.register({ platform: 'web', site: 'ilovebookworm.com', env: live ? 'production' : 'preview', page_id: 'home', page_lang: 'vi', replay: replay ? 'on' : 'off' });
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "BookWorm: Reading Tracker",
+      "operatingSystem": "iOS 17.2 or later",
+      "applicationCategory": "BookApplication",
+      "url": "https://ilovebookworm.com/vi/",
+      "installUrl": "https://apps.apple.com/app/id6761390761",
+      "image": "https://ilovebookworm.com/assets/icon.png",
+      "description": "Ứng dụng theo dõi việc đọc cho sách giấy, sách điện tử và sách nói, với mục tiêu hằng ngày, chuỗi ngày đọc, đồng hồ đọc, widget và đồng bộ iCloud.",
+      "inLanguage": [
+        "en",
+        "pl",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "nl",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "cs",
+        "hu",
+        "id",
+        "ms",
+        "vi",
+        "zh-Hans",
+        "zh-Hant",
+        "ja",
+        "ko",
+        "hi",
+        "bn",
+        "mr",
+        "ta",
+        "te"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Adam Markocki",
+        "url": "https://markockiadam.com"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.8,
+        "ratingCount": 6,
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "BookWorm",
+      "alternateName": "ilovebookworm.com",
+      "url": "https://ilovebookworm.com/",
+      "inLanguage": "vi"
+    },
+    {
+      "@type": "Organization",
+      "name": "BookWorm",
+      "url": "https://ilovebookworm.com/",
+      "logo": "https://ilovebookworm.com/assets/icon.png",
+      "sameAs": [
+        "https://apps.apple.com/app/id6761390761"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ứng dụng có dùng được với sách nói và sách điện tử không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Sách giấy và sách điện tử được theo dõi theo trang, sách nói theo giờ và phút, và mục tiêu hằng ngày tính chung tất cả."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Có cần tạo tài khoản không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. BookWorm dùng Tài khoản Apple đã có sẵn trên iPhone của bạn, nên không cần đăng ký gì cả."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sách có được đồng bộ giữa iPhone và iPad không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Thư viện, các ngày đọc và mục tiêu của bạn được đồng bộ qua iCloud của chính bạn đến mọi thiết bị đăng nhập cùng Tài khoản Apple."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nếu lỡ một ngày thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chuỗi ngày đọc bắt đầu lại, và ngày hôm sau là một khởi đầu mới. Lời nhắc rất nhẹ nhàng: một lần vào giờ trưa, và một lời nhắc cuối vào buổi tối chỉ khi chuỗi ngày sắp đứt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Có thể theo dõi nhiều cuốn cùng lúc không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Mọi cuốn bạn đang đọc nằm trên Trang chủ dưới dạng một bìa sách bạn có thể lật và cập nhật, và đồng hồ đọc dùng được với bất kỳ cuốn nào đang trong tay bạn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ứng dụng có những ngôn ngữ nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "25 ngôn ngữ: tiếng Anh, tiếng Bengal, tiếng Trung (Giản thể và Phồn thể), tiếng Séc, tiếng Đan Mạch, tiếng Hà Lan, tiếng Phần Lan, tiếng Pháp, tiếng Hindi, tiếng Hungary, tiếng Indonesia, tiếng Ý, tiếng Nhật, tiếng Hàn, tiếng Mã Lai, tiếng Marathi, tiếng Na Uy, tiếng Ba Lan, tiếng Bồ Đào Nha (Brazil), tiếng Tây Ban Nha, tiếng Thụy Điển, tiếng Tamil, tiếng Telugu và tiếng Việt. BookWorm dùng ngôn ngữ của iPhone. Để chọn ngôn ngữ khác chỉ cho BookWorm, hãy mở Cài đặt trên iPhone, rồi Ứng dụng, BookWorm, Ngôn ngữ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu đọc của tôi được xử lý thế nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sách của bạn nằm trên thiết bị và trong iCloud của chính bạn. BookWorm thu thập một lượng nhỏ dữ liệu sử dụng dưới mã ẩn danh để cải thiện ứng dụng, và không bao giờ thu thập tên sách hay ghi chú của bạn. Chính sách quyền riêng tư có đầy đủ mọi chi tiết."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ứng dụng chạy trên những thiết bị nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mọi iPhone hoặc iPad chạy iOS 17.2 trở lên, có widget trên Màn hình chính và Màn hình khóa."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/site.css?v=a4341fba">
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="nav" id="nav">
+  <div class="nav-pill">
+    <a class="brand" href="/vi/#main" aria-label="BookWorm, về đầu trang">
+      <img src="/assets/icon-180.png" alt="" width="34" height="34"><span>BookWorm</span>
+    </a>
+    <nav class="nav-links" aria-label="Các mục">
+      <a href="/vi/#how">Cách hoạt động</a>
+      <a href="/vi/#looks">Giao diện</a>
+      <a href="/vi/guides/">Hướng dẫn</a>
+      <a href="/vi/reading-goal-calculator/">Công cụ tính</a>
+      <a href="/vi/support/">Hỗ trợ</a>
+    </nav>
+    <div class="menu-wrap">
+      <button class="nav-tool" id="theme-btn" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="Giao diện">
+        <span class="swatch sw-light" id="theme-swatch"></span>
+      </button>
+      <div class="menu" id="theme-menu" role="menu" aria-label="Giao diện">
+        <p aria-hidden="true">Giao diện</p>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="light"><span class="swatch sw-light"></span>Sáng<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="dark"><span class="swatch sw-dark"></span>Tối<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="retro"><span class="swatch sw-retro"></span>Retro<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+        <button role="menuitemradio" aria-checked="false" data-set-theme="marginalia"><span class="swatch sw-marginalia"></span>Marginalia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+      </div>
+    </div>
+    <div class="menu-wrap">
+      <button class="nav-tool" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Ngôn ngữ: Tiếng Việt">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span class="code" aria-hidden="true">VI</span>
+      </button>
+      <nav class="menu" id="lang-menu" aria-label="Ngôn ngữ">
+        <p aria-hidden="true">Ngôn ngữ</p>
+        <a href="/" hreflang="en" lang="en">English<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pl/" hreflang="pl" lang="pl">Polski<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/es/" hreflang="es" lang="es">Español<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fr/" hreflang="fr" lang="fr">Français<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/it/" hreflang="it" lang="it">Italiano<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pt-br/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nl/" hreflang="nl" lang="nl">Nederlands<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/sv/" hreflang="sv" lang="sv">Svenska<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/da/" hreflang="da" lang="da">Dansk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nb/" hreflang="nb" lang="nb">Norsk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fi/" hreflang="fi" lang="fi">Suomi<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/cs/" hreflang="cs" lang="cs">Čeština<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hu/" hreflang="hu" lang="hu">Magyar<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/id/" hreflang="id" lang="id">Bahasa Indonesia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hans/" hreflang="zh-hans" lang="zh-Hans">简体中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hant/" hreflang="zh-hant" lang="zh-Hant">繁體中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ja/" hreflang="ja" lang="ja">日本語<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ko/" hreflang="ko" lang="ko">한국어<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hi/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/bn/" hreflang="bn" lang="bn">বাংলা<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/mr/" hreflang="mr" lang="mr">मराठी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ta/" hreflang="ta" lang="ta">தமிழ்<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/te/" hreflang="te" lang="te">తెలుగు<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+      </nav>
+    </div>
+    <a class="get" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="nav">Tải ứng dụng</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Theo dõi việc đọc · iPhone &amp; iPad</p>
+        <h1 id="hero-title">Đọc nhiều hơn.<br><em>Mỗi ngày.</em></h1>
+      </div>
+      <div class="hero-side">
+        <p class="lede">Người bạn đồng hành nhẹ nhàng cho sách giấy, sách điện tử và sách nói. Ghi trang sách trong một giây, giữ chuỗi ngày đọc, và ngắm cả năm của bạn lấp đầy một kệ sách.</p>
+        <div class="cta-row">
+          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/vi-black.svg" alt="Tải BookWorm trên App Store" width="160" height="54"></a>
+          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm trên Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm trên Product Hunt" width="250" height="54"></a>
+          <p class="cta-note">iPhone và iPad · 25 ngôn ngữ</p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="hero-art">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
+          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="BookWorm trên ba chiếc iPhone: kệ sách của bạn, những cuốn bạn đang đọc, và lịch với chuỗi 16 ngày đọc liên tiếp." fetchpriority="high">
+        </picture>
+        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Cách hoạt động</p>
+        <h2 id="how-title">Một thói quen, từng trang một.</h2>
+        <p>BookWorm giữ những điều quan trọng ngay trước mắt bạn: cuốn sách trong tay, mục tiêu hôm nay, và những ngày bạn đã cầm sách lên.</p>
+      </div>
+      <div class="habit">
+        <div class="beats">
+          <article class="beat" data-step="0">
+            <p class="beat-num">01 · Trang chủ</p>
+            <h3>Đọc tiếp ngay chỗ bạn dừng.</h3>
+            <p>Những cuốn bạn đang đọc chờ sẵn thành một hàng bìa sách. Chạm vào một cuốn, nó lật lại, và bạn ghi trang đang đọc. Vậy thôi.</p>
+            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Trang chủ BookWorm: một dải bìa sách với The Infinity Machine ở giữa, trang 191 / 416."></div>
+          </article>
+          <article class="beat" data-step="1">
+            <p class="beat-num">02 · Mục tiêu và chuỗi ngày</p>
+            <h3>Đạt mục tiêu. Giữ sợi chỉ không đứt.</h3>
+            <p>Đặt mục tiêu hằng ngày theo trang hoặc phút. Mỗi ngày bạn đạt được, chú sâu chuỗi ngày lại dài thêm. Lỡ một ngày thì ngày mai là một khởi đầu mới.</p>
+            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
+            <p class="worm-label">7 ngày liên tiếp</p>
+            <a class="more" href="/vi/reading-habit-tracker/">Chuỗi ngày đọc hoạt động thế nào</a>
+            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Hành trình đọc: hôm nay đã đọc 36 / 30 trang, đạt mục tiêu, và chuỗi 16 ngày."></div>
+          </article>
+          <article class="beat" data-step="2">
+            <p class="beat-num">03 · Lịch và kệ sách</p>
+            <h3>Ngắm cả năm đầy dần.</h3>
+            <p>Mỗi ngày đọc sáng lên trên lịch. Mỗi cuốn bạn đọc xong nhận một vòng vàng và một gáy sách trên kệ của năm.</p>
+            <a class="more" href="/vi/reading-goal-calculator/">Tính mục tiêu hằng ngày của bạn</a>
+            <div class="shelf" aria-hidden="true">
+              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+            </div>
+            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Lịch đọc tháng 10 năm 2026 với 18 ngày đọc và chuỗi 16 ngày."></div>
+          </article>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rule-mark" aria-hidden="true">❦</div>
+
+  <section class="section" id="inside" aria-labelledby="inside-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Nhìn vào bên trong</p>
+        <h2 id="inside-title">Mọi thứ người đọc muốn lưu giữ, ở một nơi ấm cúng.</h2>
+      </div>
+      <div class="strip" role="list">
+        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Trang của một cuốn sách trong BookWorm với tiến độ, Đọc tiếp và Cập nhật tiến độ."></div><figcaption>Từng trang, từng phút<span>Theo dõi sách giấy và sách điện tử theo trang, sách nói theo giờ.</span></figcaption></figure>
+        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Đồng hồ đọc hiển thị 24:17 cho Shoe Dog của Phil Knight."></div><figcaption>Ở lại với cuốn sách<span>Đồng hồ đọc cho mỗi lần đọc, ngay trên Màn hình khóa.</span></figcaption></figure>
+        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Chia sẻ một cuốn sách đã đọc xong dưới dạng thẻ mượn sách thư viện cổ điển."></div><figcaption>Ăn mừng mỗi lần đọc xong<span>Mỗi cuốn sách đọc xong trở thành một thẻ mượn sách thư viện để chia sẻ.</span></figcaption></figure>
+        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Kệ sách của tôi với các thẻ Đang đọc, Sẽ đọc và Đã đọc."></div><figcaption>Cả thư viện của bạn<span>Đang đọc, sẽ đọc và đã đọc, xếp gọn trên một kệ.</span></figcaption></figure>
+        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Hồ sơ với chuỗi hiện tại 16 ngày, chuỗi dài nhất 18 ngày và thống kê đọc."></div><figcaption>Một năm qua những con số<span>Số sách đã đọc xong, số trang đã đọc, số giờ đã nghe, chuỗi ngày dài nhất.</span></figcaption></figure>
+      </div>
+      <div class="spread">
+        <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>Sách giấy, điện tử hay sách nói</h3><p>Tìm sách theo tên hoặc tác giả và bìa sách tự hiện ra. Trang cho việc đọc, giờ và phút cho việc nghe. <a class="more inline" href="/vi/audiobook-tracker/">Thêm về sách nói</a></p></article>
+        <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/></svg><h3>Một chiếc đồng hồ cho mỗi lần đọc</h3><p>Bắt đầu một phiên đọc, tạm dừng từ Màn hình khóa hoặc Dynamic Island, và ghi số trang khi bạn dừng.</p></article>
+        <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h4"/></svg><h3>Ghi chú bên lề</h3><p>Viết lại một suy nghĩ ở trang bạn đang đọc. Nó ở lại cùng cuốn sách, kèm cả số trang.</p></article>
+        <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>An toàn trong iCloud của bạn</h3><p>Thư viện theo bạn đến mọi iPhone và iPad đăng nhập cùng Tài khoản Apple. Không cần tạo tài khoản mới.</p></article>
+        <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Trên iPhone và iPad</h3><p>Cùng một thư viện trên cả hai, bố trí vừa vặn cho từng màn hình.</p></article>
+        <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>Nói ngôn ngữ của bạn</h3><p>25 ngôn ngữ, từ Español và 日本語 đến Nederlands, Tiếng Việt và தமிழ். Ứng dụng theo ngôn ngữ của iPhone.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="glance" aria-labelledby="glance-title">
+    <div class="wrap glance">
+      <div class="reveal">
+        <p class="eyebrow">Nhìn qua là thấy</p>
+        <h2 id="glance-title">Cuốn sách của bạn, chỉ cách một cái liếc mắt.</h2>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>Widget trên Màn hình chính cho cuốn sách bạn đang đọc và trang hôm nay.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>Mục tiêu hôm nay là một vòng tròn chuyển sang màu vàng khi bạn đạt được.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>Đồng hồ đọc trực tiếp trên Màn hình khóa và trong Dynamic Island, có thể tạm dừng và tiếp tục.</span></li>
+        </ul>
+      </div>
+      <div class="screens" aria-hidden="true">
+        <div class="screen home reveal">
+          <div class="widgets">
+            <div class="w small">
+              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="w-title">The Infinity Machine</div>
+              <div class="w-sub">Trang 191 / 416</div>
+              <div class="w-rule"></div>
+            </div>
+            <div class="w small streak-w">
+              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <b>16</b>
+              <div class="w-sub">ngày liên tiếp</div>
+              <div class="w-sub">Dài nhất: 18 ngày</div>
+            </div>
+            <div class="w medium">
+              <div class="ring" style="--p:100"><b>36<small>/ 30</small></b></div>
+              <div>
+                <div class="w-cap">Trang hôm nay</div>
+                <div class="w-line">Đã đạt mục tiêu, Alex.</div>
+                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>Chuỗi 16 ngày</div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-label">Màn hình chính</div>
+        </div>
+        <div class="screen lock reveal" style="--d:.1s">
+          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
+          <div class="clock"><small>Thứ Năm, 22 tháng 10</small><b>9:41</b></div>
+          <div class="live">
+            <div class="book"></div>
+            <div>
+              <div class="live-state">Đang đọc</div>
+              <div class="live-time tick-time">24:17</div>
+              <div class="live-title">The Infinity Machine</div>
+            </div>
+            <div class="live-btn"><i></i></div>
+          </div>
+          <div class="screen-label">Màn hình khóa</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="looks" aria-labelledby="looks-title">
+    <div class="wrap looks">
+      <div>
+        <p class="eyebrow">Theo cách của bạn</p>
+        <h2 id="looks-title">Bốn cách để đọc.</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">Giấy ấm và mực. Vẻ ngoài thường ngày. Chọn một giao diện và cả trang này đổi theo.</p>
+        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
+          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Giấy ấm và mực. Vẻ ngoài thường ngày. Chọn một giao diện và cả trang này đổi theo."><span class="swatch sw-light"></span><b>Sáng</b><small>Giấy và mực</small></button>
+          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Sắc xám dịu để đọc trên giường, dễ chịu cho mắt khi đèn đã tắt."><span class="swatch sw-dark"></span><b>Tối</b><small>Khi đèn đã tắt</small></button>
+          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Hoàng hôn thập niên bảy mươi với xanh mòng két, vàng mù tạt và nâu espresso, trong kiểu chữ máy đánh chữ."><span class="swatch sw-retro"></span><b>Retro</b><small>Hoàng hôn thập niên 70</small></button>
+          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Cuốn sổ tay đặt cạnh cuốn sách của bạn, viết tay bằng mực xanh lá."><span class="swatch sw-marginalia"></span><b>Marginalia</b><small>Viết tay</small></button>
+        </div>
+      </div>
+      <div class="look-phones">
+        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Trang chủ BookWorm trong giao diện hiện tại"></div>
+        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Hành trình đọc trong giao diện hiện tại"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="maker-title">
+    <div class="wrap">
+      <h2 id="maker-title" class="sr-only">Đôi lời từ người làm ứng dụng</h2>
+      <div class="maker reveal">
+        <img src="/assets/portrait.jpg" width="480" height="362" loading="lazy" alt="Chân dung minh họa Adam, người làm ra BookWorm.">
+        <div>
+          <blockquote><p>Mình làm BookWorm cho bất kỳ ai muốn đọc hết những cuốn sách đã bắt đầu: một thứ nhẹ nhàng, ghi nhận những ngày bạn đọc và không bao giờ trách bạn vì những ngày bạn không đọc.</p><p>Không quảng cáo, không tài khoản, không gì chen giữa bạn và cuốn sách.</p></blockquote>
+          <div class="signed"><p class="signature">Adam</p><a class="site-link" href="https://markockiadam.com" rel="me author"><span class="label">markockiadam.com</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></a></div>
+          <p class="tipline">BookWorm do một người làm ra. Nếu nó giúp bạn đọc nhiều hơn, <b>hũ ủng hộ</b> trong ứng dụng giúp nó tiếp tục lớn lên.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="learn" aria-labelledby="learn-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Hướng dẫn & công cụ</p>
+        <h2 id="learn-title">Đọc nhiều hơn, không áp lực.</h2>
+      </div>
+      <div class="bookshelf"><div class="books" style="--n:4">
+        <a class="tome reveal" href="/vi/reading-goal-calculator/"><div class="stand"><div class="cover cloth-green"><small>Công cụ</small><h3>Tính mục tiêu đọc</h3><span class="rule" aria-hidden="true"></span><span class="go">Tính ngay →</span></div></div><p>Đổi mục tiêu năm hoặc ngày muốn đọc xong thành số trang mỗi ngày.</p></a>
+        <a class="tome reveal" style="--d:.06s" href="/vi/guides/how-many-pages-a-day/"><div class="stand"><div class="cover cloth-oxblood"><small>Hướng dẫn</small><h3>Mỗi ngày nên đọc bao nhiêu trang?</h3><span class="rule" aria-hidden="true"></span><span class="go">Đọc hướng dẫn →</span></div></div><p>Số trang mỗi ngày cho 12, 24 và 52 cuốn một năm, và cách chọn.</p></a>
+        <a class="tome reveal" style="--d:.12s" href="/vi/guides/build-a-reading-habit/"><div class="stand"><div class="cover cloth-navy"><small>Hướng dẫn</small><h3>Cách xây dựng thói quen đọc bền lâu</h3><span class="rule" aria-hidden="true"></span><span class="go">Đọc hướng dẫn →</span></div></div><p>Mục tiêu nhỏ, một khoảnh khắc cố định, và chuỗi ngày không kèm cảm giác tội lỗi.</p></a>
+        <a class="tome reveal" style="--d:.18s" href="/vi/guides/track-audiobooks/"><div class="stand"><div class="cover cloth-ochre"><small>Hướng dẫn</small><h3>Cách theo dõi sách nói</h3><span class="rule" aria-hidden="true"></span><span class="go">Đọc hướng dẫn →</span></div></div><p>Tính việc nghe là đọc, và kết hợp với sách giấy.</p></a>
+        
+        
+        
+        
+      </div></div>
+      <a class="more" href="/vi/guides/">Tất cả hướng dẫn</a>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div class="section-head reveal">
+        <p class="eyebrow">Câu hỏi</p>
+        <h2 id="faq-title">Câu hỏi hay, trả lời ngắn.</h2>
+      </div>
+      <details class="reveal"><summary>Ứng dụng có dùng được với sách nói và sách điện tử không?<i aria-hidden="true"></i></summary><div class="answer"><p>Có. Sách giấy và sách điện tử được theo dõi theo trang, sách nói theo giờ và phút, và mục tiêu hằng ngày tính chung tất cả.</p></div></details>
+      <details class="reveal"><summary>Có cần tạo tài khoản không?<i aria-hidden="true"></i></summary><div class="answer"><p>Không. BookWorm dùng Tài khoản Apple đã có sẵn trên iPhone của bạn, nên không cần đăng ký gì cả.</p></div></details>
+      <details class="reveal"><summary>Sách có được đồng bộ giữa iPhone và iPad không?<i aria-hidden="true"></i></summary><div class="answer"><p>Có. Thư viện, các ngày đọc và mục tiêu của bạn được đồng bộ qua iCloud của chính bạn đến mọi thiết bị đăng nhập cùng Tài khoản Apple.</p></div></details>
+      <details class="reveal"><summary>Nếu lỡ một ngày thì sao?<i aria-hidden="true"></i></summary><div class="answer"><p>Chuỗi ngày đọc bắt đầu lại, và ngày hôm sau là một khởi đầu mới. Lời nhắc rất nhẹ nhàng: một lần vào giờ trưa, và một lời nhắc cuối vào buổi tối chỉ khi chuỗi ngày sắp đứt.</p></div></details>
+      <details class="reveal"><summary>Có thể theo dõi nhiều cuốn cùng lúc không?<i aria-hidden="true"></i></summary><div class="answer"><p>Có. Mọi cuốn bạn đang đọc nằm trên Trang chủ dưới dạng một bìa sách bạn có thể lật và cập nhật, và đồng hồ đọc dùng được với bất kỳ cuốn nào đang trong tay bạn.</p></div></details>
+      <details class="reveal"><summary>Ứng dụng có những ngôn ngữ nào?<i aria-hidden="true"></i></summary><div class="answer"><p>25 ngôn ngữ: tiếng Anh, tiếng Bengal, tiếng Trung (Giản thể và Phồn thể), tiếng Séc, tiếng Đan Mạch, tiếng Hà Lan, tiếng Phần Lan, tiếng Pháp, tiếng Hindi, tiếng Hungary, tiếng Indonesia, tiếng Ý, tiếng Nhật, tiếng Hàn, tiếng Mã Lai, tiếng Marathi, tiếng Na Uy, tiếng Ba Lan, tiếng Bồ Đào Nha (Brazil), tiếng Tây Ban Nha, tiếng Thụy Điển, tiếng Tamil, tiếng Telugu và tiếng Việt. BookWorm dùng ngôn ngữ của iPhone. Để chọn ngôn ngữ khác chỉ cho BookWorm, hãy mở Cài đặt trên iPhone, rồi Ứng dụng, BookWorm, Ngôn ngữ.</p></div></details>
+      <details class="reveal"><summary>Dữ liệu đọc của tôi được xử lý thế nào?<i aria-hidden="true"></i></summary><div class="answer"><p>Sách của bạn nằm trên thiết bị và trong iCloud của chính bạn. BookWorm thu thập một lượng nhỏ dữ liệu sử dụng dưới mã ẩn danh để cải thiện ứng dụng, và không bao giờ thu thập tên sách hay ghi chú của bạn. <a href="/privacy/">Chính sách quyền riêng tư</a> có đầy đủ mọi chi tiết.</p></div></details>
+      <details class="reveal"><summary>Ứng dụng chạy trên những thiết bị nào?<i aria-hidden="true"></i></summary><div class="answer"><p>Mọi iPhone hoặc iPad chạy iOS 17.2 trở lên, có widget trên Màn hình chính và Màn hình khóa.</p></div></details>
+      <a class="more" href="/vi/support/">Thêm câu trả lời ở trang hỗ trợ</a>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
+      <h2 id="closing-title" class="reveal">Chương tiếp theo của bạn bắt đầu tối nay.</h2>
+      <p class="reveal">Cầm cuốn sách trên tủ đầu giường lên. BookWorm sẽ giữ trang cho bạn.</p>
+      <div class="cta-row reveal">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/vi-black.svg" alt="Tải BookWorm trên App Store" width="160" height="54" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="/vi/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
+      <p>Ứng dụng theo dõi việc đọc nhẹ nhàng cho sách giấy, sách điện tử và sách nói.</p>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/vi-black.svg" alt="Tải BookWorm trên App Store" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm trên Product Hunt" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm trên Product Hunt" width="185" height="40" loading="lazy"></a>
+    </div>
+    <nav aria-label="Ứng dụng">
+      <h2>Ứng dụng</h2>
+      <a href="/vi/audiobook-tracker/">Theo dõi sách nói</a>
+      <a href="/vi/reading-habit-tracker/">Theo dõi thói quen đọc</a>
+      <a href="/vi/reading-goal-calculator/">Tính mục tiêu đọc</a>
+      
+      
+      
+      
+      
+    </nav>
+    <nav aria-label="Tìm hiểu">
+      <h2>Tìm hiểu</h2>
+      <a href="/vi/guides/">Tất cả hướng dẫn</a>
+      <a href="/vi/guides/how-many-pages-a-day/">Mỗi ngày đọc bao nhiêu trang?</a>
+      <a href="/vi/guides/build-a-reading-habit/">Xây dựng thói quen đọc</a>
+      <a href="/vi/guides/track-audiobooks/">Theo dõi sách nói</a>
+      
+      
+      
+      
+    </nav>
+    <nav aria-label="Trợ giúp">
+      <h2>Trợ giúp</h2>
+      <a href="/vi/support/">Hỗ trợ</a>
+      <a href="/privacy/">Quyền riêng tư</a>
+      <a href="https://markockidev.canny.io/bookworm">Đề xuất tính năng</a>
+      <a href="mailto:adam@ilovebookworm.com">Liên hệ</a>
+      <button type="button" class="foot-btn" id="replay-choices">Tùy chọn ghi lại</button>
+    </nav>
+  </div>
+  <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
+</footer>
+
+<template id="holiday">
+  <div class="wrap independence-row">
+    <aside class="independence" aria-labelledby="ind-title">
+      <svg class="rosette" viewBox="0 0 120 150" aria-hidden="true"><defs><radialGradient id="pl-btn" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#F0475E"/><stop offset=".55" stop-color="#C8102E"/><stop offset="1" stop-color="#8E0B21"/></radialGradient></defs><g class="tails"><g transform="rotate(16 60 52)"><path d="M50 52h20v92l-10-11-10 11z" fill="#FFFFFF" stroke="#2C1810" stroke-opacity=".14"/></g><g transform="rotate(-16 60 52)"><path d="M50 52h20v92l-10-11-10 11z" fill="#C8102E"/><path d="M53 52v84" stroke="#FFFFFF" stroke-opacity=".18"/></g></g><g class="badge"><circle cx="60" cy="52" r="47" fill="#2C1810" opacity=".10" transform="translate(0 3)"/><path d="M60.0 52.0 L106.0 52.0 L105.9 55.6 L105.4 59.2Z" fill="#FFFFFF"/><path d="M60.0 52.0 L102.5 58.7 L104.7 62.7 L100.9 65.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L103.7 66.2 L102.5 69.6 L101.0 72.9Z" fill="#FFFFFF"/><path d="M60.0 52.0 L98.3 71.5 L99.2 76.0 L94.8 77.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L97.2 79.0 L95.0 81.9 L92.5 84.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L90.4 82.4 L89.9 87.0 L85.3 86.8Z" fill="#ECE6DE"/><path d="M60.0 52.0 L87.0 89.2 L84.0 91.2 L80.9 93.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L79.5 90.3 L77.6 94.5 L73.3 92.9Z" fill="#ECE6DE"/><path d="M60.0 52.0 L74.2 95.7 L70.7 96.7 L67.2 97.4Z" fill="#FFFFFF"/><path d="M60.0 52.0 L66.7 94.5 L63.6 97.9 L60.0 95.0Z" fill="#ECE6DE"/><path d="M60.0 52.0 L60.0 98.0 L56.4 97.9 L52.8 97.4Z" fill="#FFFFFF"/><path d="M60.0 52.0 L53.3 94.5 L49.3 96.7 L46.7 92.9Z" fill="#ECE6DE"/><path d="M60.0 52.0 L45.8 95.7 L42.4 94.5 L39.1 93.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L40.5 90.3 L36.0 91.2 L34.7 86.8Z" fill="#ECE6DE"/><path d="M60.0 52.0 L33.0 89.2 L30.1 87.0 L27.5 84.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L29.6 82.4 L25.0 81.9 L25.2 77.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L22.8 79.0 L20.8 76.0 L19.0 72.9Z" fill="#FFFFFF"/><path d="M60.0 52.0 L21.7 71.5 L17.5 69.6 L19.1 65.3Z" fill="#ECE6DE"/><path d="M60.0 52.0 L16.3 66.2 L15.3 62.7 L14.6 59.2Z" fill="#FFFFFF"/><path d="M60.0 52.0 L17.5 58.7 L14.1 55.6 L17.0 52.0Z" fill="#ECE6DE"/><path d="M60.0 52.0 L14.0 52.0 L14.1 48.4 L14.6 44.8Z" fill="#FFFFFF"/><path d="M60.0 52.0 L17.5 45.3 L15.3 41.3 L19.1 38.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L16.3 37.8 L17.5 34.4 L19.0 31.1Z" fill="#FFFFFF"/><path d="M60.0 52.0 L21.7 32.5 L20.8 28.0 L25.2 26.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L22.8 25.0 L25.0 22.1 L27.5 19.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L29.6 21.6 L30.1 17.0 L34.7 17.2Z" fill="#ECE6DE"/><path d="M60.0 52.0 L33.0 14.8 L36.0 12.8 L39.1 11.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L40.5 13.7 L42.4 9.5 L46.7 11.1Z" fill="#ECE6DE"/><path d="M60.0 52.0 L45.8 8.3 L49.3 7.3 L52.8 6.6Z" fill="#FFFFFF"/><path d="M60.0 52.0 L53.3 9.5 L56.4 6.1 L60.0 9.0Z" fill="#ECE6DE"/><path d="M60.0 52.0 L60.0 6.0 L63.6 6.1 L67.2 6.6Z" fill="#FFFFFF"/><path d="M60.0 52.0 L66.7 9.5 L70.7 7.3 L73.3 11.1Z" fill="#ECE6DE"/><path d="M60.0 52.0 L74.2 8.3 L77.6 9.5 L80.9 11.0Z" fill="#FFFFFF"/><path d="M60.0 52.0 L79.5 13.7 L84.0 12.8 L85.3 17.2Z" fill="#ECE6DE"/><path d="M60.0 52.0 L87.0 14.8 L89.9 17.0 L92.5 19.5Z" fill="#FFFFFF"/><path d="M60.0 52.0 L90.4 21.6 L95.0 22.1 L94.8 26.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L97.2 25.0 L99.2 28.0 L101.0 31.1Z" fill="#FFFFFF"/><path d="M60.0 52.0 L98.3 32.5 L102.5 34.4 L100.9 38.7Z" fill="#ECE6DE"/><path d="M60.0 52.0 L103.7 37.8 L104.7 41.3 L105.4 44.8Z" fill="#FFFFFF"/><path d="M60.0 52.0 L102.5 45.3 L105.9 48.4 L103.0 52.0Z" fill="#ECE6DE"/><circle cx="60" cy="52" r="46" fill="none" stroke="#2C1810" stroke-opacity=".12"/><path d="M60.0 52.0 L90.0 52.0 L89.9 54.9 L89.4 57.9Z" fill="#D11532"/><path d="M60.0 52.0 L87.0 57.4 L88.7 60.7 L85.4 62.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L87.7 63.5 L86.5 66.1 L84.9 68.7Z" fill="#D11532"/><path d="M60.0 52.0 L82.9 67.3 L83.2 71.0 L79.4 71.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L81.2 73.2 L79.0 75.2 L76.7 76.9Z" fill="#D11532"/><path d="M60.0 52.0 L75.3 74.9 L74.1 78.5 L70.5 77.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L71.5 79.7 L68.7 80.7 L65.9 81.4Z" fill="#D11532"/><path d="M60.0 52.0 L65.4 79.0 L62.9 81.9 L60.0 79.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L60.0 82.0 L57.1 81.9 L54.1 81.4Z" fill="#D11532"/><path d="M60.0 52.0 L54.6 79.0 L51.3 80.7 L49.5 77.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L48.5 79.7 L45.9 78.5 L43.3 76.9Z" fill="#D11532"/><path d="M60.0 52.0 L44.7 74.9 L41.0 75.2 L40.6 71.4Z" fill="#AE0E28"/><path d="M60.0 52.0 L38.8 73.2 L36.8 71.0 L35.1 68.7Z" fill="#D11532"/><path d="M60.0 52.0 L37.1 67.3 L33.5 66.1 L34.6 62.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L32.3 63.5 L31.3 60.7 L30.6 57.9Z" fill="#D11532"/><path d="M60.0 52.0 L33.0 57.4 L30.1 54.9 L32.5 52.0Z" fill="#AE0E28"/><path d="M60.0 52.0 L30.0 52.0 L30.1 49.1 L30.6 46.1Z" fill="#D11532"/><path d="M60.0 52.0 L33.0 46.6 L31.3 43.3 L34.6 41.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L32.3 40.5 L33.5 37.9 L35.1 35.3Z" fill="#D11532"/><path d="M60.0 52.0 L37.1 36.7 L36.8 33.0 L40.6 32.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L38.8 30.8 L41.0 28.8 L43.3 27.1Z" fill="#D11532"/><path d="M60.0 52.0 L44.7 29.1 L45.9 25.5 L49.5 26.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L48.5 24.3 L51.3 23.3 L54.1 22.6Z" fill="#D11532"/><path d="M60.0 52.0 L54.6 25.0 L57.1 22.1 L60.0 24.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L60.0 22.0 L62.9 22.1 L65.9 22.6Z" fill="#D11532"/><path d="M60.0 52.0 L65.4 25.0 L68.7 23.3 L70.5 26.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L71.5 24.3 L74.1 25.5 L76.7 27.1Z" fill="#D11532"/><path d="M60.0 52.0 L75.3 29.1 L79.0 28.8 L79.4 32.6Z" fill="#AE0E28"/><path d="M60.0 52.0 L81.2 30.8 L83.2 33.0 L84.9 35.3Z" fill="#D11532"/><path d="M60.0 52.0 L82.9 36.7 L86.5 37.9 L85.4 41.5Z" fill="#AE0E28"/><path d="M60.0 52.0 L87.7 40.5 L88.7 43.3 L89.4 46.1Z" fill="#D11532"/><path d="M60.0 52.0 L87.0 46.6 L89.9 49.1 L87.5 52.0Z" fill="#AE0E28"/><circle cx="60" cy="52" r="13" fill="url(#pl-btn)"/><circle cx="60" cy="52" r="13" fill="none" stroke="#7A0A1C" stroke-opacity=".5"/><ellipse cx="56" cy="47" rx="4.5" ry="2.6" fill="#FFFFFF" opacity=".35"/></g></svg>
+      <p class="ind-eyebrow"><time class="holiday-date" datetime="2026-11-11"></time><span aria-hidden="true">·</span><span>Ngày Độc lập</span></p>
+      <h2 id="ind-title">Hôm nay, Ba Lan kỷ niệm ngày độc lập.</h2>
+      <p class="ind-text">BookWorm được làm ra ở đây, từng trang một. <a href="https://en.wikipedia.org/wiki/National_Independence_Day_(Poland)" rel="noopener" target="_blank">Câu chuyện ngày 11 tháng 11<span aria-hidden="true"> ›</span></a></p>
+    </aside>
+  </div>
+</template>
+
+<aside class="consent" id="consent" role="dialog" aria-labelledby="rp-title" aria-describedby="rp-body" hidden>
+  <img src="/assets/worm-reading-96.png" width="48" height="48" alt="">
+  <div>
+    <h2 id="rp-title">Giúp trang web này tốt hơn?</h2>
+    <p id="rp-body">Nếu bạn đồng ý, lượt truy cập sẽ được ghi lại và một cookie sẽ được lưu. <a href="/privacy/#s5">Chính sách quyền riêng tư</a></p>
+    <div class="consent-actions">
+      <button type="button" class="consent-allow" data-replay="yes">Cho phép</button>
+      <button type="button" class="consent-no" data-replay="no">Không, cảm ơn</button>
+    </div>
+  </div>
+</aside>
+
+<script src="/assets/site.js?v=a4341fba"></script>
+</body>
+</html>

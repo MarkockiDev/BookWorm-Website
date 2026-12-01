@@ -1,7 +1,7 @@
 # ilovebookworm.com
 
 The BookWorm website, live at https://ilovebookworm.com (GitHub Pages from `main`, root).
-Plain HTML, CSS and a little JavaScript. One small Python script builds every page in nine languages.
+Plain HTML, CSS and a little JavaScript. One small Python script builds every page in the app's 25 languages.
 
 ```
 src/layout.html                the shell every page shares: head, nav, footer
@@ -23,8 +23,13 @@ shows working). Links to a page that may not exist in every language are wrapped
 which `build.py` keeps only where that page exists, so no language links to a missing page. The printable reading
 log is `src/printables/reading-log.html`, rendered to `assets/bookworm-reading-log-{a4,letter}.pdf` (see below).
 
-Languages live under `/pl/`, `/es/`, `/fr/`, `/zh-hans/`, `/hi/`, `/ja/`,
-`/ko/`, `/pt-br/` with the same slugs.
+Languages live under `/<code>/` with the same slugs: `pl es fr it pt-br nl sv da nb fi cs hu id ms vi
+zh-hans zh-hant ja ko hi bn mr ta te` (English at the root), the same 25 as the app. `LANGS` in `build.py` and
+`og.py` sets their order in the language menu; a language is built once `src/i18n/<code>/common.json` exists.
+Each needs an App Store badge at `assets/badges/<code>-black.svg` (Apple's, from
+`toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/<locale>`, e.g. `nl-nl`, `no-no`,
+`zh-tw`, `bn-in`) and an entry in the browser-language redirect at the top of `src/layout.html`. Never German or Russian.
+The app's own string catalog (`../NewApp/Localizable.xcstrings`) is the source for feature names in each language.
 
 ## Changing the site
 

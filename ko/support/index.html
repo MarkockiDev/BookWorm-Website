@@ -10,11 +10,27 @@
 <link rel="alternate" hreflang="pl" href="https://ilovebookworm.com/pl/support/">
 <link rel="alternate" hreflang="es" href="https://ilovebookworm.com/es/support/">
 <link rel="alternate" hreflang="fr" href="https://ilovebookworm.com/fr/support/">
+<link rel="alternate" hreflang="it" href="https://ilovebookworm.com/it/support/">
+<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/support/">
+<link rel="alternate" hreflang="nl" href="https://ilovebookworm.com/nl/support/">
+<link rel="alternate" hreflang="sv" href="https://ilovebookworm.com/sv/support/">
+<link rel="alternate" hreflang="da" href="https://ilovebookworm.com/da/support/">
+<link rel="alternate" hreflang="nb" href="https://ilovebookworm.com/nb/support/">
+<link rel="alternate" hreflang="fi" href="https://ilovebookworm.com/fi/support/">
+<link rel="alternate" hreflang="cs" href="https://ilovebookworm.com/cs/support/">
+<link rel="alternate" hreflang="hu" href="https://ilovebookworm.com/hu/support/">
+<link rel="alternate" hreflang="id" href="https://ilovebookworm.com/id/support/">
+<link rel="alternate" hreflang="ms" href="https://ilovebookworm.com/ms/support/">
+<link rel="alternate" hreflang="vi" href="https://ilovebookworm.com/vi/support/">
 <link rel="alternate" hreflang="zh-Hans" href="https://ilovebookworm.com/zh-hans/support/">
-<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/support/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ilovebookworm.com/zh-hant/support/">
 <link rel="alternate" hreflang="ja" href="https://ilovebookworm.com/ja/support/">
 <link rel="alternate" hreflang="ko" href="https://ilovebookworm.com/ko/support/">
-<link rel="alternate" hreflang="pt-BR" href="https://ilovebookworm.com/pt-br/support/">
+<link rel="alternate" hreflang="hi" href="https://ilovebookworm.com/hi/support/">
+<link rel="alternate" hreflang="bn" href="https://ilovebookworm.com/bn/support/">
+<link rel="alternate" hreflang="mr" href="https://ilovebookworm.com/mr/support/">
+<link rel="alternate" hreflang="ta" href="https://ilovebookworm.com/ta/support/">
+<link rel="alternate" hreflang="te" href="https://ilovebookworm.com/te/support/">
 <link rel="alternate" hreflang="x-default" href="https://ilovebookworm.com/support/">
 <meta name="apple-itunes-app" content="app-id=6761390761">
 <meta name="theme-color" content="#FAF6EF">
@@ -52,8 +68,9 @@
   d.className = 'js';
   if (false && !l) {
     var n = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    var map = [['pl','pl'],['es','es'],['fr','fr'],['zh-tw',''],['zh-hk',''],['zh-hant',''],['zh','zh-hans'],['hi','hi'],['ja','ja'],['ko','ko'],['pt','pt-br']];
-    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "zh-hans", "hi", "ja", "ko", "pt-br"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/support/' + location.hash); break; }
+    var map = [['pl','pl'],['es','es'],['fr','fr'],['it','it'],['pt','pt-br'],['nl','nl'],['sv','sv'],['da','da'],['nb','nb'],['no','nb'],['nn','nb'],['fi','fi'],['cs','cs'],['hu','hu'],['id','id'],['ms','ms'],['vi','vi'],
+               ['zh-tw','zh-hant'],['zh-hk','zh-hant'],['zh-mo','zh-hant'],['zh-hant','zh-hant'],['zh','zh-hans'],['ja','ja'],['ko','ko'],['hi','hi'],['bn','bn'],['mr','mr'],['ta','ta'],['te','te']];
+    for (var i = 0; i < map.length; i++) if (n.indexOf(map[i][0]) === 0) { if (map[i][1] && ["en", "pl", "es", "fr", "it", "pt-br", "nl", "sv", "da", "nb", "fi", "cs", "hu", "id", "ms", "vi", "zh-hans", "zh-hant", "ja", "ko", "hi", "bn", "mr", "ta", "te"].indexOf(map[i][1]) >= 0) location.replace('/' + map[i][1] + '/support/' + location.hash); break; }
   }
 })();
 </script>
@@ -156,7 +173,7 @@
           "name": "독서 데이터를 내보낼 수 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. 설정의 내 데이터 내보내기로 책, 독서한 날, 목표, 연속 기록 내역이 담긴 파일을 저장할 수 있어요. 데이터 가져오기는 그 파일을 다시 읽어 지금 있는 기록과 합쳐요. 아무것도 지우지 않아요."
+            "text": "서재는 내 iCloud에 백업되니 새 iPhone에서도 저절로 돌아와요. iCloud가 꺼져 있으면 BookWorm을 열 때 알려 주고 사본 내보내기를 제안해요. 책, 독서한 날, 목표, 연속 기록 내역이 담긴 파일을 저장할 수 있어요. Goodreads나 StoryGraph를 쓰다 오셨나요? 설정의 Goodreads 또는 StoryGraph에서 가져오기로 내보낸 파일의 책을 추가할 수 있어요."
           }
         },
         {
@@ -164,7 +181,7 @@
           "name": "언어나 테마는 어떻게 바꾸나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "BookWorm의 설정을 여세요. 언어를 바꾸면 앱 전체가 한 번에 바뀌고, 테마는 라이트, 다크, 레트로, 여백 메모 중에서 고를 수 있어요."
+            "text": "언어는 iPhone을 따라가요. BookWorm에서만 다른 언어를 쓰려면 iPhone의 설정을 열고 앱, BookWorm, 언어로 가세요. BookWorm 설정의 언어 항목을 누르면 바로 그곳으로 가요. 테마는 BookWorm의 설정에서 라이트, 다크, 레트로, 여백 메모 중에서 고를 수 있어요."
           }
         },
         {
@@ -188,7 +205,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=ecb05f6a">
+<link rel="stylesheet" href="/assets/site.css?v=a4341fba">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -227,11 +244,27 @@
         <a href="/pl/support/" hreflang="pl" lang="pl">Polski<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/es/support/" hreflang="es" lang="es">Español<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/fr/support/" hreflang="fr" lang="fr">Français<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/it/support/" hreflang="it" lang="it">Italiano<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/pt-br/support/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nl/support/" hreflang="nl" lang="nl">Nederlands<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/sv/support/" hreflang="sv" lang="sv">Svenska<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/da/support/" hreflang="da" lang="da">Dansk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/nb/support/" hreflang="nb" lang="nb">Norsk<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/fi/support/" hreflang="fi" lang="fi">Suomi<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/cs/support/" hreflang="cs" lang="cs">Čeština<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hu/support/" hreflang="hu" lang="hu">Magyar<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/id/support/" hreflang="id" lang="id">Bahasa Indonesia<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ms/support/" hreflang="ms" lang="ms">Bahasa Melayu<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/vi/support/" hreflang="vi" lang="vi">Tiếng Việt<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/zh-hans/support/" hreflang="zh-hans" lang="zh-Hans">简体中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
-        <a href="/hi/support/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/zh-hant/support/" hreflang="zh-hant" lang="zh-Hant">繁體中文<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/ja/support/" hreflang="ja" lang="ja">日本語<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
         <a href="/ko/support/" hreflang="ko" lang="ko" aria-current="page">한국어<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
-        <a href="/pt-br/support/" hreflang="pt-br" lang="pt-BR">Português<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/hi/support/" hreflang="hi" lang="hi">हिन्दी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/bn/support/" hreflang="bn" lang="bn">বাংলা<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/mr/support/" hreflang="mr" lang="mr">मराठी<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/ta/support/" hreflang="ta" lang="ta">தமிழ்<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+        <a href="/te/support/" hreflang="te" lang="te">తెలుగు<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
       </nav>
     </div>
     <a class="get" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-support&mt=8" data-placement="nav">앱 받기</a>
@@ -263,8 +296,8 @@
       <details class="reveal"><summary>새 iPhone을 샀어요. 서재를 어떻게 되찾나요?<i aria-hidden="true"></i></summary><div class="answer"><p>같은 Apple 계정으로 로그인한 뒤 BookWorm을 설치하고 여세요. iCloud에서 서재를 찾아, 아무것도 설정하기 전에 복원할지 물어봐요.</p></div></details>
       <details class="reveal"><summary>알림이 오지 않는 이유는 뭔가요?<i aria-hidden="true"></i></summary><div class="answer"><p>스위치 두 개를 확인하세요. BookWorm 설정의 알림, 그리고 iPhone의 설정, 알림, BookWorm이에요. 권한은 기기마다 따로라서 새 휴대폰에서는 다시 허용해야 해요. 또 이미 목표를 채운 날에는 BookWorm이 조용히 있어요.</p></div></details>
       <details class="reveal"><summary>BookWorm 위젯은 어떻게 추가하나요?<i aria-hidden="true"></i></summary><div class="answer"><p>홈 화면이나 잠금 화면의 빈 곳을 길게 누르고, 편집이나 더하기 버튼을 탭한 뒤, BookWorm을 검색해 책 위젯이나 하루 목표 위젯을 고르세요.</p></div></details>
-      <details class="reveal"><summary>독서 데이터를 내보낼 수 있나요?<i aria-hidden="true"></i></summary><div class="answer"><p>네. 설정의 내 데이터 내보내기로 책, 독서한 날, 목표, 연속 기록 내역이 담긴 파일을 저장할 수 있어요. 데이터 가져오기는 그 파일을 다시 읽어 지금 있는 기록과 합쳐요. 아무것도 지우지 않아요.</p></div></details>
-      <details class="reveal"><summary>언어나 테마는 어떻게 바꾸나요?<i aria-hidden="true"></i></summary><div class="answer"><p>BookWorm의 설정을 여세요. 언어를 바꾸면 앱 전체가 한 번에 바뀌고, 테마는 라이트, 다크, 레트로, 여백 메모 중에서 고를 수 있어요.</p></div></details>
+      <details class="reveal"><summary>독서 데이터를 내보낼 수 있나요?<i aria-hidden="true"></i></summary><div class="answer"><p>서재는 내 iCloud에 백업되니 새 iPhone에서도 저절로 돌아와요. iCloud가 꺼져 있으면 BookWorm을 열 때 알려 주고 사본 내보내기를 제안해요. 책, 독서한 날, 목표, 연속 기록 내역이 담긴 파일을 저장할 수 있어요. Goodreads나 StoryGraph를 쓰다 오셨나요? 설정의 Goodreads 또는 StoryGraph에서 가져오기로 내보낸 파일의 책을 추가할 수 있어요.</p></div></details>
+      <details class="reveal"><summary>언어나 테마는 어떻게 바꾸나요?<i aria-hidden="true"></i></summary><div class="answer"><p>언어는 iPhone을 따라가요. BookWorm에서만 다른 언어를 쓰려면 iPhone의 설정을 열고 앱, BookWorm, 언어로 가세요. BookWorm 설정의 언어 항목을 누르면 바로 그곳으로 가요. 테마는 BookWorm의 설정에서 라이트, 다크, 레트로, 여백 메모 중에서 고를 수 있어요.</p></div></details>
       <details class="reveal"><summary>소리나 햅틱을 끌 수 있나요?<i aria-hidden="true"></i></summary><div class="answer"><p>네. 설정에서 효과음과 햅틱을 각각 따로 끌 수 있어요. BookWorm의 소리는 iPhone의 무음 스위치도 따르고, 음악이나 오디오북을 끊지 않아요.</p></div></details>
       <details class="reveal"><summary>계정이 필요한가요?<i aria-hidden="true"></i></summary><div class="answer"><p>아니요. BookWorm은 기기에 이미 있는 Apple 계정을 사용해요. 가입도 비밀번호도 없어요.</p></div></details>
     </div>
@@ -345,6 +378,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=ecb05f6a"></script>
+<script src="/assets/site.js?v=a4341fba"></script>
 </body>
 </html>
