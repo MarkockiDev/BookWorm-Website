@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">Siirry sisältöön</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">Lukuseuranta · iPhone &amp; iPad</p>
-        <h1 id="hero-title">Lue enemmän.<br><em>Joka päivä.</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Lukuseuranta · iPhone &amp; iPad</p>
+      <h1 id="hero-title">Lue enemmän.<br><em>Joka päivä.</em></h1>
+      <p class="lede">Rauhallinen kumppani paperikirjoille, e-kirjoille ja äänikirjoille. Kirjaa sivu sekunnissa, pidä putki käynnissä ja katso, miten vuotesi täyttää hyllyn.</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/fi-black.svg" alt="Lataa BookWorm App Storesta" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm Product Huntissa" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm Product Huntissa" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">Rauhallinen kumppani paperikirjoille, e-kirjoille ja äänikirjoille. Kirjaa sivu sekunnissa, pidä putki käynnissä ja katso, miten vuotesi täyttää hyllyn.</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/fi-black.svg" alt="Lataa BookWorm App Storesta" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm Product Huntissa" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm Product Huntissa" width="250" height="54"></a>
-          <p class="cta-note">iPhone ja iPad · 25 kieltä</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone ja iPad · 25 kieltä</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="BookWorm kolmella iPhonella: kirjahyllysi, kesken olevat kirjat ja kalenteri, jossa näkyy 16 päivän lukuputki." fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>16 päivän putki</b><span>Kaksi viikkoa putkeen. Jatka samaan malliin.</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>Sivu 191/476</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>Tavoite: 30 sivua</b><span>14 jäljellä ennen nukkumaanmenoa</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Jatka Shoe Dogia</b><span>Sivulta 172</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Lauantain vinkki</b><span>Kymmenenkin minuuttia lasketaan.</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>Seuraavana vuorossa</b><span>Dune, Luettavat-hyllylläsi</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Luen 24:19</b><span>Livenä lukitusnäytölläsi</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>3 h 12 min kuunneltu</b><span>Äänikirjat lasketaan minuutin tarkkuudella</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Muistiinpano tallennettu</b><span>Sivu 214, tallessa kirjan mukana</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Tavoite saavutettu, Alex.</b><span>Tänään 36/30 sivua</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Tauolla</b><span>Jatka Dynamic Islandista</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>Sivu 212</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog luettu</b><span>Tämän vuoden 23. kirjasi</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>Kultainen päivä</b><span>Lopetuspäivät hehkuvat kalenterissa</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>7 jäljellä</b><span>30 kirjan tavoitteeseesi</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Kirjastokortti valmis</b><span>Jaa se tarinoihin</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>Aloitan seuraavaksi</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Lokakuun kooste</b><span>1 204 sivua 18 päivässä</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="BookWormin Koti: Hyvää iltapäivää, Alex, ja kesken olevien kirjojen päällimmäisenä The Infinity Machine, sivulla 191/416." data-alts="BookWormin Koti: Hyvää iltapäivää, Alex, ja kesken olevien kirjojen päällimmäisenä The Infinity Machine, sivulla 191/416.|Lukuajastin lukemassa 24:17 käsissäsi olevalle kirjalle, ja pysäytyspainike.|Luettu kirja jaettuna kirjastokorttina, leimalla Luettu, koossa 1:1, 4:5 tai 9:16." fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="Lukupäivä BookWormissa">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">Tartu kirjaan</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">Lukiessa</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">Kun kirja on luettu</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="Kirjoja, joita lukijat säilyttävät BookWormissa">
+    <p>Paperi, e-kirja tai ääni. Jokainen kirja lasketaan.</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Näin se toimii</p>
-        <h2 id="how-title">Tapa syntyy sivu kerrallaan.</h2>
-        <p>BookWorm pitää tärkeimmän edessäsi: kirjan kädessäsi, tämän päivän tavoitteen ja päivät, joina tartuit kirjaan.</p>
+        <p class="eyebrow">Yhdellä silmäyksellä</p>
+        <h2 id="how-title">Lukuelämäsi yhdellä silmäyksellä.</h2>
+        <p>Widgetit, reaaliaikainen toiminto ja kalenteri, joka muistaa jokaisen päivän, jona luit.</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · Koti</p>
-            <h3>Jatka siitä, mihin jäit.</h3>
-            <p>Kesken olevat kirjat odottavat kansirivinä. Napauta yhtä, se kääntyy, ja kirjaat sivusi. Siinä kaikki.</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="BookWormin Koti: kirjankansien karuselli, keskellä The Infinity Machine, sivu 191 / 416."></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · Tavoitteet ja putket</p>
-            <h3>Saavuta tavoite. Pidä langasta kiinni.</h3>
-            <p>Aseta päivätavoite sivuina tai minuutteina. Joka päivä, kun saavutat sen, putkimato kasvaa. Jos päivä jää väliin, huomenna on uusi alku.</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">7 päivää putkeen</p>
-            <a class="more" href="/fi/reading-habit-tracker/">Näin putki toimii</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Lukuhaasteet: tänään luettu 36 / 30 sivua, tavoite täynnä ja 16 päivän putki."></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · Kalenteri ja hylly</p>
-            <h3>Katso vuotesi täyttyvän.</h3>
-            <p>Jokainen lukupäivä syttyy kalenteriin. Jokainen loppuun luettu kirja saa kultaisen renkaan ja selkämyksen vuoden hyllyyn.</p>
-            <a class="more" href="/fi/reading-goal-calculator/">Laske päivätavoitteesi</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">16 päivän putki</p>
+              <p class="big-num">18<small>lukupäivää tässä kuussa</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Lukukalenteri lokakuulta 2026: 18 lukupäivää ja 16 päivän putki."></div>
-          </article>
+          </div>
+          <h3>Jokainen lukupäivä syttyy.</h3><p>Vihreä päivälle, jona luit. Kulta päivälle, jona luit kirjan loppuun.</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">Sivua tänään</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>/ 30</small></b></div>
+          <h3>Rengas, joka muuttuu kultaiseksi.</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">Lukitusnäyttö</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>torstai 22. lokakuuta</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>Kello jokaiselle lukuhetkelle.</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 23/30 kirjaa</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>Katso, miten vuotesi täyttää hyllyn.</h3><p>Jokaisesta luetusta kirjasta tulee selkämys. Aukot odottavat tavoitteesi loppua.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Tee siitä omasi</p>
+        <h2 id="looks-title">Sidottu juuri sinun makuusi.</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">Lämmin paperi ja muste. Arjen ilme. Valitse ilme, niin koko tämä sivu vaihtuu sen mukana.</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">Vaalea</span><span data-for="dark">Tumma</span><span data-for="retro">Retro</span><span data-for="marginalia">Marginaali</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="BookWormin Koti nykyisessä teemassa"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Lämmin paperi ja muste. Arjen ilme. Valitse ilme, niin koko tämä sivu vaihtuu sen mukana." aria-label="Vaalea" title="Vaalea"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Pehmeitä harmaita sängyssä lukemiseen, silmille lempeä, kun lamppu sammuu." aria-label="Tumma" title="Tumma"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Seitsemänkymmentäluvun auringonlasku tavissa, sinapissa ja espressossa, kirjoituskonefontilla." aria-label="Retro" title="Retro"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Kirjasi vieressä pidetty muistikirja, käsin kirjoitettu vihreällä musteella." aria-label="Marginaali" title="Marginaali"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">Kun kirja on luettu</p>
+        <h2 id="lib-title">Jokainen luettu kirja saa kirjastokortin.</h2>
+        <p class="lib-sub">Päivämäärät, päivät ja sivut leimattuina ja valmiina jaettaviksi. Mitoitettu X:ään, Instagramiin ja tarinoihin.</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>Tarinat</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ BOOKWORMIN YLEINEN KIRJASTO ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>Lainattu</dt><dd>14.9.2026</dd><dt>Palautettu</dt><dd>3.10.2026</dd><dt>Kesto</dt><dd>19 päivää</dd><dt>Sivut</dt><dd>386</dd><dt>Sivua päivässä</dt><dd>20</dd></dl>
+          <span class="stamp">Luettu</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Muutto</p>
+        <h2 id="imp-title">Kirjastosi on jo valmiina.</h2>
+        <p>Tuletko Goodreadsista tai StoryGraphista? Tuo niiden vientitiedosto Asetuksissa, niin kirjasi siirtyvät kirjastoosi kansineen kaikkineen.</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Kurkista sisään</p>
         <h2 id="inside-title">Kaikki, mitä lukija säilyttää, yhdessä kodikkaassa paikassa.</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Kirjan sivu BookWormissa: edistyminen, Jatka lukemista ja Päivitä edistyminen."></div><figcaption>Jokainen sivu ja minuutti<span>Paperi- ja e-kirjat sivuina, äänikirjat tunteina.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Lukuajastin näyttää 24:17, kirjana Phil Knightin Shoe Dog."></div><figcaption>Pysy kirjan äärellä<span>Lukuajastin jokaiselle lukuhetkelle, suoraan lukitusnäytölläsi.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Luetun kirjan jakaminen vanhanaikaisena kirjastokorttina."></div><figcaption>Juhli jokaista loppuun luettua<span>Jokaisesta luetusta kirjasta tulee jaettava kirjastokortti.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Kirjahyllyni, välilehtinä Luen, Luettavat ja Luettu."></div><figcaption>Koko kirjastosi<span>Luen, Luettavat ja Luettu, järjestyksessä samassa hyllyssä.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Profiili: nykyinen putki 16 päivää, paras 18 päivää ja lukutilastot."></div><figcaption>Vuotesi lukuina<span>Luetut kirjat, sivut, kuunnellut tunnit ja paras putkesi.</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>Paperi, e-kirja tai ääni</h3><p>Etsi kirja nimellä tai kirjailijalla, ja kansi täyttyy itsestään. Sivut lukemiselle, tunnit ja minuutit kuuntelulle. <a class="more inline" href="/fi/audiobook-tracker/">Lisää äänikirjoista</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>Turvassa iCloudissasi</h3><p>Kirjastosi kulkee mukanasi jokaiseen iPhoneen ja iPadiin, jolla olet kirjautunut Apple-tilillesi. Uutta tiliä ei tarvita.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>iPhonella ja iPadilla</h3><p>Sama kirjasto molemmissa, kummankin näytölle sovitettuna.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>Puhuu kieltäsi</h3><p>25 kieltä, esimerkiksi Español, 日本語, Nederlands, Tiếng Việt ja தமிழ். Se seuraa iPhonesi kieltä.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">Yhdellä silmäyksellä</p>
-        <h2 id="glance-title">Kirjasi, yhden vilkaisun päässä.</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>Koti-valikon widgetit kesken olevalle kirjalle ja tämän päivän sivulle.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>Päivän tavoite renkaana, joka muuttuu kultaiseksi, kun se täyttyy.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>Elävä lukuajastin lukitusnäytöllä ja Dynamic Islandissa, keskeytyksen ja jatkamisen kera.</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">Sivu 191 / 416</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">päivän putki</div>
-              <div class="w-sub">Paras: 18 päivää</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>/ 30</small></b></div>
-              <div>
-                <div class="w-cap">Sivua tänään</div>
-                <div class="w-line">Tavoite täynnä, Alex.</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>16 päivän putki</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">Koti-valikko</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>torstai 22. lokakuuta</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">Luen</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">Lukitusnäyttö</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">Tee siitä omasi</p>
-        <h2 id="looks-title">Neljä tapaa lukea.</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">Lämmin paperi ja muste. Arjen ilme. Valitse ilme, niin koko tämä sivu vaihtuu sen mukana.</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Lämmin paperi ja muste. Arjen ilme. Valitse ilme, niin koko tämä sivu vaihtuu sen mukana."><span class="swatch sw-light"></span><b>Vaalea</b><small>Paperia ja mustetta</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Pehmeitä harmaita sängyssä lukemiseen, silmille lempeä, kun lamppu sammuu."><span class="swatch sw-dark"></span><b>Tumma</b><small>Lampun sammuttua</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Seitsemänkymmentäluvun auringonlasku tavissa, sinapissa ja espressossa, kirjoituskonefontilla."><span class="swatch sw-retro"></span><b>Retro</b><small>70-luvun auringonlasku</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Kirjasi vieressä pidetty muistikirja, käsin kirjoitettu vihreällä musteella."><span class="swatch sw-marginalia"></span><b>Marginaali</b><small>Käsin kirjoitettu</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="BookWormin Koti nykyisessä teemassa"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Lukuhaasteet nykyisessä teemassa"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">Seuraava lukusi alkaa tänä iltana.</h2>
       <p class="reveal">Ota yöpöydän kirja käteen. BookWorm muistaa sivun.</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/fi-black.svg" alt="Lataa BookWorm App Storesta" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/fi-white.svg" alt="Lataa BookWorm App Storesta" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/fi/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>Rauhallinen lukuseuranta paperikirjoille, e-kirjoille ja äänikirjoille.</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/fi-black.svg" alt="Lataa BookWorm App Storesta" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm Product Huntissa" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm Product Huntissa" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/fi-white.svg" alt="Lataa BookWorm App Storesta" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="BookWorm Product Huntissa" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="Sovellus">
       <h2>Sovellus</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>

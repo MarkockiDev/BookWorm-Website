@@ -11,7 +11,12 @@ src/i18n/<lang>/<page>.json    one page's words; a page is built in a language o
 build.py                       builds <lang path><slug>/index.html for every page and language, plus sitemap.xml
 assets/site.css, site.js       shared styles and behaviour (cached across pages)
 assets/shots/<theme>/          App Store 4.0 screenshots cropped for the web, per theme
-assets/badges/                 Apple's official App Store badges, one per language
+assets/screens/<theme>/        the home page's phone screens (home, timer, share) cut from the shots to sit in a CSS device frame
+assets/covers/                 real book covers (Open Library) for the home page's moments, cover river and import fan
+assets/fonts/                  Newsreader (display, Light and Dark) and Courier Prime (the library card), self-hosted so no
+                               visitor's browser contacts Google; both SIL Open Font License
+assets/badges/                 Apple's official App Store badges, one per language: <code>-black.svg, and <code>-white.svg
+                               for the dark close and footer (cs and hi use English, as Apple has no badge in those languages)
 src/pages/privacy.html         privacy policy, built like any page but English only (its words live in the page itself;
                                src/i18n/en/privacy.json holds only its title and description)
 404.html, CNAME, robots.txt
@@ -76,6 +81,8 @@ Every website event carries `platform = web`, `site = ilovebookworm.com`, `env`,
 | `website_producthunt_clicked` | the Product Hunt badge | `placement` (`hero`, `footer`), `theme` |
 | `website_theme_changed` | a different look is picked | `theme`, `from`, `source` (`nav` or `section`) |
 | `website_language_changed` | a language is picked in the menu | `to`, `from` |
+| `website_journey_tab` | a home hero tab is picked (Pick up, While you read, When you finish) | `tab` (0, 1, 2) |
+| `website_card_format` | a library card format is picked on the home page | `format` (`1:1`, `4:5`, `9:16`) |
 | `website_faq_opened` | a question is opened | `question` (its number on that page) |
 | `website_printable_downloaded` | a printable reading log PDF is downloaded | `size` (`a4` or `letter`) |
 | `website_replay_consent` | Allow or No thanks on the recording card | `choice` (`allow` or `decline`) |

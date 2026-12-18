@@ -50,6 +50,16 @@
       var done = function () { img.setAttribute('srcset', next); img.classList.remove('swapping'); };
       (pre.decode ? pre.decode() : Promise.resolve()).then(done, done);
     });
+    // the cropped phone screens of the home page (assets/screens/<theme>/<name>.webp)
+    document.querySelectorAll('img[data-screen]').forEach(function (img) {
+      var next = '/assets/screens/' + theme + '/' + img.getAttribute('data-screen') + '.webp';
+      if (img.getAttribute('src') === next) return;
+      if (!animate || reduce || !img.complete) { img.src = next; return; }
+      img.classList.add('swapping');
+      var pre = new Image(); pre.src = next;
+      var done = function () { img.src = next; img.classList.remove('swapping'); };
+      (pre.decode ? pre.decode() : Promise.resolve()).then(done, done);
+    });
   }
 
   /* ---- one theme for the whole page ---- */
@@ -166,24 +176,85 @@
   }, { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('.reveal').forEach(function (el) { reveal.observe(el); });
 
-  /* ---- the three beats ---- */
-  var beats = document.querySelectorAll('.beat');
-  var stage = document.querySelectorAll('.stage .shot');
-  var beatObs = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      e.target.classList.add('lit');
-      var step = e.target.getAttribute('data-step');
-      beats.forEach(function (b) { b.classList.toggle('active', b === e.target); });
-      stage.forEach(function (s) { s.classList.toggle('active', s.getAttribute('data-for') === step); });
+  /* ---- the hero: three moments of a reading day; the tabs swap the phone's screen and the cards around it ---- */
+  var stage = document.querySelector('.hero-stage');
+  if (stage) {
+    var tabs = Array.prototype.slice.call(stage.querySelectorAll('[role="tab"]'));
+    var shot = document.getElementById('journey-shot');
+    var alts = shot.getAttribute('data-alts').split('|');
+    var sets = stage.querySelectorAll('.moments');
+    var show = function (i) {
+      tabs.forEach(function (t, k) { t.setAttribute('aria-selected', String(k === i)); t.tabIndex = k === i ? 0 : -1; });
+      sets.forEach(function (m, k) { m.hidden = k !== i; });
+      shot.setAttribute('data-screen', tabs[i].getAttribute('data-screen'));
+      shot.alt = alts[i];
+      paintShots(root.getAttribute('data-theme'), false);
+    };
+    var pick = function (i) {
+      if (tabs[i].getAttribute('aria-selected') === 'true') return;
+      track('website_journey_tab', { tab: i });
+      if (reduce) return show(i);
+      stage.classList.add('swap');
+      setTimeout(function () { show(i); stage.classList.remove('swap'); }, 200);
+    };
+    tabs.forEach(function (t, i) {
+      t.tabIndex = i === 0 ? 0 : -1;
+      t.addEventListener('click', function () { pick(i); });
+      t.addEventListener('keydown', function (e) {
+        var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!d) return; e.preventDefault();
+        var n = (i + d + tabs.length) % tabs.length; tabs[n].focus(); pick(n);
+      });
     });
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  beats.forEach(function (b) { beatObs.observe(b); });
-  if (beats[0]) beats[0].classList.add('active');
+  }
+
+  /* ---- the library card: the format buttons reshape it, and the stamp lands again ---- */
+  var libCard = document.querySelector('.checkout');
+  var formats = Array.prototype.slice.call(document.querySelectorAll('[data-format]')).filter(function (b) { return b.tagName === 'BUTTON'; });
+  formats.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-format');
+      if (libCard.getAttribute('data-format') === f) return;
+      formats.forEach(function (o) { o.setAttribute('aria-checked', String(o === b)); o.tabIndex = o === b ? 0 : -1; });
+      libCard.setAttribute('data-format', f);
+      track('website_card_format', { format: f });
+      var stamp = libCard.querySelector('.stamp');
+      if (!reduce && stamp.animate) stamp.animate([{ scale: 1.6, opacity: 0 }, { scale: 1, opacity: .9 }], { duration: 260, delay: 380, easing: 'cubic-bezier(.3, 1.6, .5, 1)', fill: 'backwards' });
+    });
+    b.tabIndex = b.getAttribute('aria-checked') === 'true' ? 0 : -1;
+    b.addEventListener('keydown', function (e) {
+      var d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+      if (!d) return; e.preventDefault();
+      var n = formats[(i + d + formats.length) % formats.length]; n.focus(); n.click();
+    });
+  });
+
+  /* ---- the river of covers: a second copy makes the loop seamless ---- */
+  var river = document.querySelector('.track');
+  if (river) {
+    Array.prototype.slice.call(river.children).forEach(function (img) { river.appendChild(img.cloneNode()); });
+    river.classList.add('loop');
+  }
+
+  /* ---- the calendar tile: October 2026 in the page's language, weeks from Monday ---- */
+  var cal = document.getElementById('cal');
+  if (cal) {
+    var lang = root.lang || 'en';
+    document.getElementById('cal-month').textContent = new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric' }).format(new Date(2026, 9, 1));
+    var day = new Intl.DateTimeFormat(lang, { weekday: 'narrow' });
+    var html = '';
+    for (var w = 0; w < 7; w++) html += '<i>' + day.format(new Date(2026, 9, 5 + w)) + '</i>';   // 5 October 2026 is a Monday
+    html += '<span class="x"></span><span class="x"></span><span class="x"></span>';             // the 1st is a Thursday
+    for (var d = 1; d <= 31; d++) {
+      var cls = (d === 22 ? 't ' : '') + (d === 3 || d === 17 ? 'f' : d >= 5 && d <= 22 ? 'r' : '');
+      html += '<span class="' + cls + '">' + d + '</span>';
+    }
+    cal.innerHTML = html;
+  }
 
   /* ---- the Live Activity clock keeps running while the section is on screen ---- */
   var ticks = document.querySelectorAll('.tick-time');
-  if (!reduce && ticks.length && document.querySelector('.screen.lock')) {
+  if (!reduce && ticks.length && document.querySelector('.lockscreen')) {
     var secs = 24 * 60 + 17, timer = null;
     var fmt = function (s) { return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); };
     new IntersectionObserver(function (entries) {
@@ -191,7 +262,7 @@
         if (e.isIntersecting && !timer) timer = setInterval(function () { secs++; ticks.forEach(function (t) { t.textContent = fmt(secs); }); }, 1000);
         if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
       });
-    }).observe(document.querySelector('.screen.lock'));
+    }).observe(document.querySelector('.lockscreen'));
   }
 
   /* ---- 11 November: Poland's Independence Day rosette above the page's headline, that day only (visitor's own date).

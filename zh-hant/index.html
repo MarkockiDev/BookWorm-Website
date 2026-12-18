@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">閱讀紀錄 · iPhone &amp; iPad</p>
-        <h1 id="hero-title">多讀一點。<br><em>每一天。</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">閱讀紀錄 · iPhone &amp; iPad</p>
+      <h1 id="hero-title">多讀一點。<br><em>每一天。</em></h1>
+      <p class="lede">紙本書、電子書和有聲書的安靜夥伴。一秒記下頁數，讓連續紀錄延續下去，看著你的一年慢慢排滿書架。</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/zh-hant-black.svg" alt="在 App Store 下載 BookWorm" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt 上的 BookWorm" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt 上的 BookWorm" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">紙本書、電子書和有聲書的安靜夥伴。一秒記下頁數，讓連續紀錄延續下去，看著你的一年慢慢排滿書架。</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/zh-hant-black.svg" alt="在 App Store 下載 BookWorm" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt 上的 BookWorm" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt 上的 BookWorm" width="250" height="54"></a>
-          <p class="cta-note">iPhone 與 iPad · 25 種語言</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone 與 iPad · 25 種語言</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="三支 iPhone 上的 BookWorm：你的書架、正在讀的書，以及顯示連續閱讀 16 天的行事曆。" fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>連續 16 天</b><span>穩穩撐過兩週，繼續保持。</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>第 191 頁，共 476 頁</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>目標：30 頁</b><span>睡前還差 14 頁</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>繼續讀 Shoe Dog</b><span>從第 172 頁開始</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>週六小提醒</b><span>十分鐘也算數。</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>接下來</b><span>Dune，在你的待讀書架上</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>已讀 24:19</b><span>即時顯示在鎖定畫面</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>已聽 3 小時 12 分鐘</b><span>有聲書以分鐘計算</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>筆記已儲存</b><span>第 214 頁，跟著這本書</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>達成目標了，Alex。</b><span>今天 36 頁，目標 30 頁</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>已暫停</b><span>從動態島繼續</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>第 212 頁</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>讀完 Shoe Dog</b><span>今年第 23 本書</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>金色的一天</b><span>讀完書的日子在行事曆上發光</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>還差 7 本</b><span>就達成 30 本書的目標</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>借書卡準備好了</b><span>分享到限時動態</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>下一本</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>10月回顧</b><span>18 天讀了 1,204 頁</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="BookWorm 首頁：午安，Alex。正在閱讀的書中，最上面是 The Infinity Machine，讀到第 191 頁，共 416 頁。" data-alts="BookWorm 首頁：午安，Alex。正在閱讀的書中，最上面是 The Infinity Machine，讀到第 191 頁，共 416 頁。|閱讀計時器顯示 24:17，正為你手上的書計時，旁邊是停止按鈕。|把讀完的書分享成一張借書卡，蓋上「已讀完」印章，可選 1:1、4:5 或 9:16。" fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="在 BookWorm 裡的閱讀一天">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">拿起書</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">閱讀時</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">讀完時</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="讀者在 BookWorm 裡收藏的書">
+    <p>紙本、電子書或有聲書，每一本都算數。</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">使用方式</p>
-        <h2 id="how-title">習慣，一頁一頁養成。</h2>
-        <p>BookWorm 把重要的事放在你眼前：手上的這本書、今天的目標，還有你有讀書的每一天。</p>
+        <p class="eyebrow">一眼就看到</p>
+        <h2 id="how-title">你的閱讀生活，一眼就看到。</h2>
+        <p>小工具、即時動態，還有一本記得你每個閱讀日的行事曆。</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · 首頁</p>
-            <h3>從上次停下的地方接著讀。</h3>
-            <p>你正在讀的書排成一列封面等著你。點一下，封面翻過來，記下頁數。就這樣。</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="BookWorm 首頁：一排書封輪播，焦點在 The Infinity Machine，416 頁讀到第 191 頁。"></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · 目標與連續紀錄</p>
-            <h3>達成目標，讓紀錄延續。</h3>
-            <p>用頁數或分鐘設定每日目標。每達成一天，連續紀錄的小蟲就長大一節。錯過一天，明天就是新的開始。</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">連續 7 天</p>
-            <a class="more" href="/zh-hant/reading-habit-tracker/">連續紀錄怎麼運作</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="閱讀任務：今天讀了 36 頁，目標 30 頁，已達成，連續 16 天。"></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · 行事曆與書架</p>
-            <h3>看著你的一年慢慢填滿。</h3>
-            <p>每個閱讀日都會點亮行事曆。每讀完一本書，就得到一圈金環，並在你的年度書架上添一道書背。</p>
-            <a class="more" href="/zh-hant/reading-goal-calculator/">算出你的每日目標</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">連續 16 天</p>
+              <p class="big-num">18<small>本月閱讀天數</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="2026 年 10 月的閱讀行事曆，有 18 個閱讀日，連續 16 天。"></div>
-          </article>
+          </div>
+          <h3>每個閱讀日都會亮起。</h3><p>有讀書的日子是綠色，讀完一本書的日子是金色。</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">今天頁數</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>/ 30 頁</small></b></div>
+          <h3>會變金的圓環。</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">鎖定畫面</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>10月22日 星期四</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>每次閱讀都有計時。</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 23 / 30 本</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>看著一整年排滿書架。</h3><p>每讀完一本，就多一道書背。空位留給目標裡還沒讀的書。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">變成你的樣子</p>
+        <h2 id="looks-title">裝幀，隨你喜歡。</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">溫暖的紙和墨。日常的樣子。選一種外觀，整個頁面都會跟著改變。</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">淺色</span><span data-for="dark">深色</span><span data-for="retro">復古</span><span data-for="marginalia">頁邊筆記</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="目前主題下的 BookWorm 首頁"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="溫暖的紙和墨。日常的樣子。選一種外觀，整個頁面都會跟著改變。" aria-label="淺色" title="淺色"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="柔和的灰，適合在床上讀，關燈後也不刺眼。" aria-label="深色" title="深色"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="七〇年代的夕陽：藍綠、芥末黃和濃縮咖啡色，配上打字機字體。" aria-label="復古" title="復古"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="放在書旁的筆記本，用綠色墨水手寫而成。" aria-label="頁邊筆記" title="頁邊筆記"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">讀完時</p>
+        <h2 id="lib-title">每讀完一本，就有一張借書卡。</h2>
+        <p class="lib-sub">日期、天數和頁數，蓋好章，隨時分享。尺寸符合 X、Instagram 和限時動態。</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>限時動態</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ BOOKWORM 公共圖書館 ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>借閱</dt><dd>2026年9月14日</dd><dt>已歸還</dt><dd>2026年10月3日</dd><dt>長度</dt><dd>19 天</dd><dt>頁數</dt><dd>386</dd><dt>每天頁數</dt><dd>20</dd></dl>
+          <span class="stamp">已讀完</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">搬進來</p>
+        <h2 id="imp-title">你的書庫，已經就位。</h2>
+        <p>從 Goodreads 或 StoryGraph 過來的嗎？在「設定」中匯入它們的匯出檔案，你的書就會連同封面一起加入書庫。</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">看看裡面</p>
         <h2 id="inside-title">讀者想留下的一切，都在這個舒適的角落。</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="BookWorm 中一本書的頁面，有進度、繼續閱讀和更新進度。"></div><figcaption>每一頁，每一分鐘<span>紙本書和電子書按頁記錄，有聲書按時數記錄。</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="閱讀計時器顯示 24:17，正在讀菲爾．奈特的《跑出全世界的人》。"></div><figcaption>專心陪著這本書<span>每次閱讀都有計時器，直接顯示在鎖定畫面上。</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="把讀完的書分享成一張復古的圖書館借書卡。"></div><figcaption>慶祝每一次讀完<span>每本讀完的書，都會變成一張可以分享的圖書館借書卡。</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="我的書架，有閱讀中、待讀和已讀完三個分頁。"></div><figcaption>你的整座書庫<span>閱讀中、待讀和已讀完，整齊排在同一個書架上。</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="個人檔案：目前連續 16 天，最佳紀錄 18 天，以及閱讀統計。"></div><figcaption>用數字看你的一年<span>讀完的書、讀過的頁數、聽過的時數，還有你的最佳連續紀錄。</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>紙本、電子書或有聲書</h3><p>用書名或作者找書，封面會自動補上。閱讀用頁數，聆聽用時和分。 <a class="more inline" href="/zh-hant/audiobook-tracker/">更多有聲書相關內容</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>安心存在你的 iCloud</h3><p>你的書庫會跟著你，出現在每一台登入同一個 Apple 帳號的 iPhone 和 iPad 上。不需要另外註冊帳號。</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>iPhone 和 iPad 都能用</h3><p>兩邊是同一座書庫，各自配合螢幕排版。</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>說你的語言</h3><p>25 種語言，從 Español、日本語，到 Nederlands、Tiếng Việt 和 தமிழ்。跟著你的 iPhone 設定。</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">一眼就看到</p>
-        <h2 id="glance-title">你的書，瞄一眼就在。</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>主畫面小工具，顯示你正在讀的書和今天的頁數。</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>今天的目標是一個圓環，達成後就變成金色。</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>鎖定畫面和動態島上的即時閱讀計時器，可以暫停和繼續。</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">第 191 頁，共 416 頁</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">天連續紀錄</div>
-              <div class="w-sub">最佳：18 天</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>/ 30 頁</small></b></div>
-              <div>
-                <div class="w-cap">今天頁數</div>
-                <div class="w-line">目標達成了，Alex。</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>連續 16 天</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">主畫面</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>10月22日 星期四</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">閱讀中</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">鎖定畫面</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">變成你的樣子</p>
-        <h2 id="looks-title">四種讀法。</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">溫暖的紙和墨。日常的樣子。選一種外觀，整個頁面都會跟著改變。</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="溫暖的紙和墨。日常的樣子。選一種外觀，整個頁面都會跟著改變。"><span class="swatch sw-light"></span><b>淺色</b><small>紙與墨</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="柔和的灰，適合在床上讀，關燈後也不刺眼。"><span class="swatch sw-dark"></span><b>深色</b><small>關燈之後</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="七〇年代的夕陽：藍綠、芥末黃和濃縮咖啡色，配上打字機字體。"><span class="swatch sw-retro"></span><b>復古</b><small>七〇年代夕陽</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="放在書旁的筆記本，用綠色墨水手寫而成。"><span class="swatch sw-marginalia"></span><b>頁邊筆記</b><small>手寫</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="目前主題下的 BookWorm 首頁"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="目前主題下的閱讀任務"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">你的下一章，今晚開始。</h2>
       <p class="reveal">拿起床頭那本書。BookWorm 會幫你記住讀到哪一頁。</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/zh-hant-black.svg" alt="在 App Store 下載 BookWorm" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/zh-hant-white.svg" alt="在 App Store 下載 BookWorm" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/zh-hant/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>一款安靜的閱讀紀錄 App，紙本書、電子書和有聲書都能記。</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/zh-hant-black.svg" alt="在 App Store 下載 BookWorm" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt 上的 BookWorm" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt 上的 BookWorm" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/zh-hant-white.svg" alt="在 App Store 下載 BookWorm" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="Product Hunt 上的 BookWorm" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="App">
       <h2>App</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>

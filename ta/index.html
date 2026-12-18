@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">உள்ளடக்கத்துக்குச் செல்லுங்கள்</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">வாசிப்புப் பதிவேடு · iPhone &amp; iPad</p>
-        <h1 id="hero-title">அதிகம் படியுங்கள்.<br><em>தினமும்.</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">வாசிப்புப் பதிவேடு · iPhone &amp; iPad</p>
+      <h1 id="hero-title">அதிகம் படியுங்கள்.<br><em>தினமும்.</em></h1>
+      <p class="lede">அச்சு நூல்கள், மின்னூல்கள், ஒலிநூல்களுக்கு ஓர் அமைதியான துணை. ஒரு நொடியில் பக்கத்தைப் பதியுங்கள், உங்கள் தொடரைத் தொடருங்கள், உங்கள் ஆண்டு ஓர் அலமாரியாக நிறைவதைப் பாருங்கள்.</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/ta-black.svg" alt="App Store-இல் BookWorm-ஐப் பதிவிறக்குங்கள்" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt-இல் BookWorm" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt-இல் BookWorm" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">அச்சு நூல்கள், மின்னூல்கள், ஒலிநூல்களுக்கு ஓர் அமைதியான துணை. ஒரு நொடியில் பக்கத்தைப் பதியுங்கள், உங்கள் தொடரைத் தொடருங்கள், உங்கள் ஆண்டு ஓர் அலமாரியாக நிறைவதைப் பாருங்கள்.</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/ta-black.svg" alt="App Store-இல் BookWorm-ஐப் பதிவிறக்குங்கள்" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt-இல் BookWorm" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt-இல் BookWorm" width="250" height="54"></a>
-          <p class="cta-note">iPhone, iPad · 25 மொழிகள்</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone, iPad · 25 மொழிகள்</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="மூன்று iPhone-களில் BookWorm: உங்கள் புத்தக அலமாரி, நீங்கள் படிக்கும் புத்தகங்கள், 16 நாள் வாசிப்புத் தொடரைக் காட்டும் நாள்காட்டி." fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>16 நாள் தொடர்</b><span>இரண்டு வாரம் விடாமல். தொடருங்கள்.</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>பக்கம் 191 / 476</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>இலக்கு: 30 பக்கங்கள்</b><span>தூங்கும் முன் இன்னும் 14</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog தொடருங்கள்</b><span>பக்கம் 172 முதல்</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>சனிக்கிழமை குறிப்பு</b><span>பத்து நிமிடமும் கணக்குதான்.</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>அடுத்தது</b><span>Dune, “படிக்க வேண்டியவை” அலமாரியில்</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>24:19 வாசிப்பு</b><span>பூட்டுத் திரையில் நேரலை</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>3 ம 12 நி கேட்டது</b><span>ஒலிநூல்கள் நிமிடக் கணக்கில்</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>குறிப்பு சேமிக்கப்பட்டது</b><span>பக்கம் 214, புத்தகத்துடன்</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>இலக்கு எட்டியது, Alex.</b><span>இன்று 36 / 30 பக்கங்கள்</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>இடைநிறுத்தம்</b><span>Dynamic Island-இலிருந்து தொடருங்கள்</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>பக்கம் 212</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog முடிந்தது</b><span>இந்த ஆண்டின் 23-வது புத்தகம்</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>ஒரு தங்க நாள்</b><span>முடித்த நாட்கள் நாள்காட்டியில் மின்னும்</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>இன்னும் 7</b><span>30 புத்தக இலக்குக்கு</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>நூலக அட்டை தயார்</b><span>ஸ்டோரீஸில் பகிருங்கள்</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>அடுத்துத் தொடங்குவது</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>அக்டோபர் சுருக்கம்</b><span>18 நாட்களில் 1,204 பக்கங்கள்</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="BookWorm முகப்பு: மதிய வணக்கம், Alex. படிக்கும் புத்தகங்களில் மேலே The Infinity Machine, 416-இல் 191 பக்கங்கள்." data-alts="BookWorm முகப்பு: மதிய வணக்கம், Alex. படிக்கும் புத்தகங்களில் மேலே The Infinity Machine, 416-இல் 191 பக்கங்கள்.|கையில் உள்ள புத்தகத்துக்கான வாசிப்பு டைமர் 24:17-இல், நிறுத்தும் பொத்தானுடன்.|முடித்த புத்தகத்தை “முடிந்தது” என முத்திரையிட்ட நூலக அட்டையாக 1:1, 4:5 அல்லது 9:16-இல் பகிர்தல்." fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="BookWorm-இல் ஒரு வாசிப்பு நாள்">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">எடுக்கும்போது</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">படிக்கும்போது</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">முடிக்கும்போது</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="வாசகர்கள் BookWorm-இல் வைத்திருக்கும் புத்தகங்கள்">
+    <p>அச்சு, மின்னூல் அல்லது ஒலிநூல். ஒவ்வொரு புத்தகமும் கணக்கில்.</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">எப்படி வேலை செய்கிறது</p>
-        <h2 id="how-title">பக்கம் பக்கமாக ஒரு பழக்கம்.</h2>
-        <p>முக்கியமானதை BookWorm உங்கள் கண்முன் வைக்கிறது: கையிலுள்ள புத்தகம், இன்றைய இலக்கு, நீங்கள் படித்த நாட்கள்.</p>
+        <p class="eyebrow">ஒரே பார்வையில்</p>
+        <h2 id="how-title">உங்கள் வாசிப்பு வாழ்க்கை, ஒரே பார்வையில்.</h2>
+        <p>விட்ஜெட்கள், ஒரு லைவ் ஆக்டிவிட்டி, நீங்கள் படித்த ஒவ்வொரு நாளையும் நினைவில் வைக்கும் நாள்காட்டி.</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · முகப்பு</p>
-            <h3>விட்ட இடத்திலிருந்தே தொடருங்கள்.</h3>
-            <p>நீங்கள் படிக்கும் புத்தகங்கள் அட்டைகளின் வரிசையாகக் காத்திருக்கின்றன. ஒன்றைத் தட்டுங்கள், அது திரும்பும், உங்கள் பக்கத்தைப் பதியுங்கள். அவ்வளவுதான்.</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="BookWorm முகப்பு: புத்தக அட்டைகளின் வரிசையில் The Infinity Machine முன்னால், 416-இல் 191 பக்கங்கள்."></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · இலக்குகளும் தொடர்களும்</p>
-            <h3>இலக்கை எட்டுங்கள். இழையைக் காத்திடுங்கள்.</h3>
-            <p>பக்கங்களிலோ நிமிடங்களிலோ தினசரி இலக்கை அமையுங்கள். அதை எட்டும் ஒவ்வொரு நாளும் தொடர்ப் புழு வளரும். ஒரு நாள் தவறினால், நாளை புதிய தொடக்கம்.</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">தொடர்ந்து 7 நாட்கள்</p>
-            <a class="more" href="/ta/reading-habit-tracker/">தொடர் எப்படி வேலை செய்கிறது</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="வாசிப்பு சவால்கள்: இன்று 30-இல் 36 பக்கங்கள் படித்தது, இலக்கு எட்டியது, 16 நாள் தொடர்."></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · நாள்காட்டியும் அலமாரியும்</p>
-            <h3>உங்கள் ஆண்டு நிறைவதைப் பாருங்கள்.</h3>
-            <p>ஒவ்வொரு வாசிப்பு நாளும் நாள்காட்டியில் ஒளிரும். நீங்கள் முடிக்கும் ஒவ்வொரு புத்தகமும் ஒரு தங்க வளையத்தையும், உங்கள் ஆண்டு அலமாரியில் ஒரு நூல் முதுகையும் பெறுகிறது.</p>
-            <a class="more" href="/ta/reading-goal-calculator/">உங்கள் தினசரி இலக்கைக் கணக்கிடுங்கள்</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">16 நாள் தொடர்</p>
+              <p class="big-num">18<small>இந்த மாத வாசிப்பு நாட்கள்</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="அக்டோபர் 2026 வாசிப்பு நாள்காட்டி: 18 வாசிப்பு நாட்கள், 16 நாள் தொடர்."></div>
-          </article>
+          </div>
+          <h3>ஒவ்வொரு வாசிப்பு நாளும் ஒளிரும்.</h3><p>படித்த நாள் பச்சை. புத்தகம் முடித்த நாள் தங்கம்.</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">இன்றைய பக்கங்கள்</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>/ 30</small></b></div>
+          <h3>தங்கமாக மாறும் ஒரு வளையம்.</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">பூட்டுத் திரை</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>வியாழன், 22 அக்டோபர்</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>ஒவ்வொரு அமர்வுக்கும் ஒரு கடிகாரம்.</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 30-இல் 23 புத்தகங்கள்</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>உங்கள் ஆண்டு அலமாரியை நிரப்புவதைப் பாருங்கள்.</h3><p>முடித்த ஒவ்வொரு புத்தகமும் அலமாரியில் இடம்பிடிக்கும். இடைவெளிகள் உங்கள் மீதி இலக்குக்காகக் காத்திருக்கும்.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">உங்களுக்கேற்றபடி</p>
+        <h2 id="looks-title">உங்களுக்குப் பிடித்த அட்டையில்.</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">இதமான காகிதமும் மையும். அன்றாடத் தோற்றம். ஒரு தோற்றத்தைத் தேர்ந்தெடுங்கள், இந்தப் பக்கம் முழுவதும் அதனுடன் மாறும்.</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">ஒளி</span><span data-for="dark">இருள்</span><span data-for="retro">ரெட்ரோ</span><span data-for="marginalia">ஓரக்குறிப்புகள்</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="தற்போதைய தீமில் BookWorm முகப்பு"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="இதமான காகிதமும் மையும். அன்றாடத் தோற்றம். ஒரு தோற்றத்தைத் தேர்ந்தெடுங்கள், இந்தப் பக்கம் முழுவதும் அதனுடன் மாறும்." aria-label="ஒளி" title="ஒளி"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="படுக்கையில் படிக்க மென்மையான சாம்பல் நிறங்கள், விளக்கை அணைத்த பின் கண்களுக்கு இதமாக." aria-label="இருள்" title="இருள்"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="எழுபதுகளின் அந்திவானம்: டீல், கடுகு மஞ்சள், எஸ்பிரெசோ நிறங்கள், தட்டச்சு எழுத்துருவில்." aria-label="ரெட்ரோ" title="ரெட்ரோ"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="உங்கள் புத்தகத்தின் அருகில் வைத்திருக்கும் ஒரு நோட்டுப் புத்தகம், பச்சை மையில் கையால் எழுதியது." aria-label="ஓரக்குறிப்புகள்" title="ஓரக்குறிப்புகள்"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">முடிக்கும்போது</p>
+        <h2 id="lib-title">ஒவ்வொரு நிறைவுக்கும் ஒரு நூலக அட்டை.</h2>
+        <p class="lib-sub">தேதிகள், நாட்கள், பக்கங்கள், முத்திரையிட்டுப் பகிரத் தயார். X, Instagram, ஸ்டோரீஸுக்கு ஏற்ற அளவில்.</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>ஸ்டோரீஸ்</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ BOOKWORM பொது நூலகம் ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>இரவல்</dt><dd>14 செப். 2026</dd><dt>திருப்பித் தந்தது</dt><dd>3 அக். 2026</dd><dt>கால அளவு</dt><dd>19 நாட்கள்</dd><dt>பக்கங்கள்</dt><dd>386</dd><dt>நாளுக்குப் பக்கங்கள்</dt><dd>20</dd></dl>
+          <span class="stamp">முடிந்தது</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">புதிய வீடு</p>
+        <h2 id="imp-title">உங்கள் நூலகம், ஏற்கெனவே இங்கே.</h2>
+        <p>Goodreads அல்லது StoryGraph-இலிருந்து வருகிறீர்களா? அமைப்புகளில் அவற்றின் ஏற்றுமதிக் கோப்பை இறக்குமதி செய்யுங்கள், அட்டைகளுடன் உங்கள் புத்தகங்கள் நூலகத்தில் சேரும்.</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">உள்ளே பாருங்கள்</p>
         <h2 id="inside-title">ஒரு வாசகர் வைத்திருக்கும் அனைத்தும், ஓர் இதமான இடத்தில்.</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="BookWorm-இல் ஒரு புத்தகத்தின் பக்கம்: முன்னேற்றம், தொடர்ந்து படி, முன்னேற்றத்தைப் புதுப்பி."></div><figcaption>ஒவ்வொரு பக்கமும் நிமிடமும்<span>அச்சு நூல்களையும் மின்னூல்களையும் பக்கமாக, ஒலிநூல்களை மணிநேரமாகக் கண்காணியுங்கள்.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Phil Knight எழுதிய Shoe Dog-க்கு 24:17 காட்டும் வாசிப்பு டைமர்."></div><figcaption>புத்தகத்துடன் இருங்கள்<span>ஒவ்வொரு அமர்வுக்கும் ஒரு வாசிப்பு டைமர், உங்கள் பூட்டுத் திரையிலேயே.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="முடித்த புத்தகத்தைப் பழங்கால நூலக இரவல் அட்டையாகப் பகிர்தல்."></div><figcaption>ஒவ்வொரு நிறைவையும் கொண்டாடுங்கள்<span>முடித்த ஒவ்வொரு புத்தகமும் பகிரக்கூடிய ஒரு நூலக இரவல் அட்டையாகிறது.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="வாசிப்பில், படிக்க வேண்டியவை, முடிந்தது தாவல்களுடன் என் புத்தக அலமாரி."></div><figcaption>உங்கள் முழு நூலகம்<span>வாசிப்பில், படிக்க வேண்டியவை, முடிந்தவை: ஒரே அலமாரியில் வரிசையாக.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="சுயவிவரம்: 16 நாள் தற்போதைய தொடர், 18 நாள் சிறந்த தொடர், வாசிப்புப் புள்ளிவிவரம்."></div><figcaption>எண்களில் உங்கள் ஆண்டு<span>முடித்த புத்தகங்கள், படித்த பக்கங்கள், கேட்ட மணிநேரம், உங்கள் சிறந்த தொடர்.</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>அச்சு, மின்னூல் அல்லது ஒலி</h3><p>தலைப்பு அல்லது ஆசிரியர் மூலம் புத்தகத்தைத் தேடுங்கள், அட்டை தானாகவே வரும். வாசிப்புக்குப் பக்கங்கள், கேட்பதற்கு மணிநேரமும் நிமிடங்களும். <a class="more inline" href="/ta/audiobook-tracker/">ஒலிநூல்கள் பற்றி மேலும்</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>உங்கள் iCloud-இல் பாதுகாப்பாக</h3><p>உங்கள் Apple கணக்கில் உள்நுழைந்த ஒவ்வொரு iPhone, iPad-க்கும் உங்கள் நூலகம் உடன்வரும். புதிய கணக்கு எதுவும் தேவையில்லை.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>iPhone-இலும் iPad-இலும்</h3><p>இரண்டிலும் ஒரே நூலகம், ஒவ்வொரு திரைக்கும் ஏற்ற அமைப்பில்.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>உங்கள் மொழியில் பேசுகிறது</h3><p>25 மொழிகள்: Español, 日本語 முதல் Nederlands, Tiếng Việt, தமிழ் வரை. உங்கள் iPhone-இன் மொழியைப் பின்பற்றுகிறது.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">ஒரே பார்வையில்</p>
-        <h2 id="glance-title">உங்கள் புத்தகம், ஒரு பார்வை தூரத்தில்.</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>நீங்கள் படிக்கும் புத்தகத்துக்கும் இன்றைய பக்கத்துக்கும் முகப்புத் திரை விட்ஜெட்கள்.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>இன்றைய இலக்கு ஒரு வளையமாக, எட்டியதும் தங்கமாக மாறும்.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>பூட்டுத் திரையிலும் Dynamic Island-இலும் நேரடி வாசிப்பு டைமர், இடைநிறுத்தவும் தொடரவும் வசதியுடன்.</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">பக்கம் 191 / 416</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">நாள் தொடர்</div>
-              <div class="w-sub">சிறந்தது: 18 நாட்கள்</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>/ 30</small></b></div>
-              <div>
-                <div class="w-cap">இன்றைய பக்கங்கள்</div>
-                <div class="w-line">இலக்கு எட்டியது, Alex.</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>16 நாள் தொடர்</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">முகப்புத் திரை</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>வியாழன், 22 அக்டோபர்</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">வாசிப்பில்</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">பூட்டுத் திரை</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">உங்களுக்கேற்றபடி</p>
-        <h2 id="looks-title">படிக்க நான்கு தோற்றங்கள்.</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">இதமான காகிதமும் மையும். அன்றாடத் தோற்றம். ஒரு தோற்றத்தைத் தேர்ந்தெடுங்கள், இந்தப் பக்கம் முழுவதும் அதனுடன் மாறும்.</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="இதமான காகிதமும் மையும். அன்றாடத் தோற்றம். ஒரு தோற்றத்தைத் தேர்ந்தெடுங்கள், இந்தப் பக்கம் முழுவதும் அதனுடன் மாறும்."><span class="swatch sw-light"></span><b>ஒளி</b><small>காகிதமும் மையும்</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="படுக்கையில் படிக்க மென்மையான சாம்பல் நிறங்கள், விளக்கை அணைத்த பின் கண்களுக்கு இதமாக."><span class="swatch sw-dark"></span><b>இருள்</b><small>விளக்கு அணைந்த பின்</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="எழுபதுகளின் அந்திவானம்: டீல், கடுகு மஞ்சள், எஸ்பிரெசோ நிறங்கள், தட்டச்சு எழுத்துருவில்."><span class="swatch sw-retro"></span><b>ரெட்ரோ</b><small>எழுபதுகளின் அந்தி</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="உங்கள் புத்தகத்தின் அருகில் வைத்திருக்கும் ஒரு நோட்டுப் புத்தகம், பச்சை மையில் கையால் எழுதியது."><span class="swatch sw-marginalia"></span><b>ஓரக்குறிப்புகள்</b><small>கையெழுத்தில்</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="தற்போதைய தீமில் BookWorm முகப்பு"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="தற்போதைய தீமில் வாசிப்பு சவால்கள்"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">உங்கள் அடுத்த அத்தியாயம் இன்றிரவு தொடங்குகிறது.</h2>
       <p class="reveal">படுக்கையருகே இருக்கும் புத்தகத்தை எடுங்கள். பக்கத்தை BookWorm நினைவில் வைக்கும்.</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/ta-black.svg" alt="App Store-இல் BookWorm-ஐப் பதிவிறக்குங்கள்" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/ta-white.svg" alt="App Store-இல் BookWorm-ஐப் பதிவிறக்குங்கள்" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/ta/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>அச்சு நூல்கள், மின்னூல்கள், ஒலிநூல்களுக்கான அமைதியான வாசிப்புப் பதிவேடு.</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/ta-black.svg" alt="App Store-இல் BookWorm-ஐப் பதிவிறக்குங்கள்" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt-இல் BookWorm" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt-இல் BookWorm" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/ta-white.svg" alt="App Store-இல் BookWorm-ஐப் பதிவிறக்குங்கள்" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="Product Hunt-இல் BookWorm" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="செயலி">
       <h2>செயலி</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>

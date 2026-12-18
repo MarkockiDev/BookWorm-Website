@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">Dziennik czytania · iPhone &amp; iPad</p>
-        <h1 id="hero-title">Czytaj więcej.<br><em>Każdego dnia.</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Dziennik czytania · iPhone &amp; iPad</p>
+      <h1 id="hero-title">Czytaj więcej.<br><em>Każdego dnia.</em></h1>
+      <p class="lede">Spokojny towarzysz papierowych książek, ebooków i audiobooków. Zapisz stronę w sekundę, utrzymaj swoją serię i patrz, jak Twój rok zapełnia półkę.</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/pl-black.svg" alt="Pobierz BookWorm z App Store" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm na Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm na Product Hunt" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">Spokojny towarzysz papierowych książek, ebooków i audiobooków. Zapisz stronę w sekundę, utrzymaj swoją serię i patrz, jak Twój rok zapełnia półkę.</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/pl-black.svg" alt="Pobierz BookWorm z App Store" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm na Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm na Product Hunt" width="250" height="54"></a>
-          <p class="cta-note">iPhone i iPad · 25 języków</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone i iPad · 25 języków</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="BookWorm na trzech iPhone'ach: biblioteczka, czytane właśnie książki i kalendarz z 16-dniową serią czytania." fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Seria 16 dni</b><span>Dwa tygodnie z rzędu. Nie przerywaj.</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>Strona 191 z 476</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>Cel: 30 stron</b><span>Jeszcze 14 przed snem</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Wróć do Shoe Dog</b><span>Od strony 172</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Sobotnia wskazówka</b><span>Dziesięć minut też się liczy.</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>Następna w kolejce</b><span>Dune, na półce Do przeczytania</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>24:19 czytania</b><span>Na żywo na ekranie blokady</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>3 godz. 12 min słuchania</b><span>Audiobooki liczą się co do minuty</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Notatka zapisana</b><span>Strona 214, zostaje z książką</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Cel osiągnięty, Alex.</b><span>Dziś 36 z 30 stron</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Wstrzymana</b><span>Wznów z Dynamic Island</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>Strona 212</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Przeczytane: Shoe Dog</b><span>Twoja 23. książka w tym roku</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>Złoty dzień</b><span>Dni skończonych książek lśnią w kalendarzu</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Jeszcze 7</b><span>do celu 30 książek</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Karta biblioteczna gotowa</b><span>Udostępnij ją w Relacji</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>Zaczynasz teraz</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Podsumowanie października</b><span>1204 strony w 18 dni</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="Ekran główny BookWorm: Dzień dobry, Alex, a na górze czytanych książek The Infinity Machine, 191 z 416 stron." data-alts="Ekran główny BookWorm: Dzień dobry, Alex, a na górze czytanych książek The Infinity Machine, 191 z 416 stron.|Stoper czytania na 24:17 dla książki, którą trzymasz w rękach, z przyciskiem zatrzymania.|Udostępnianie przeczytanej książki jako karty bibliotecznej z pieczątką Przeczytane, w formacie 1:1, 4:5 lub 9:16." fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="Dzień czytania w BookWorm">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">Na start</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">Gdy czytasz</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">Gdy kończysz</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="Książki, które czytelnicy trzymają w BookWorm">
+    <p>Papier, ebook czy audio. Każda książka się liczy.</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Jak to działa</p>
-        <h2 id="how-title">Nawyk, strona po stronie.</h2>
-        <p>BookWorm trzyma przed Tobą to, co ważne: książkę w Twoich rękach, dzisiejszy cel i dni, w które udało Ci się czytać.</p>
+        <p class="eyebrow">W mgnieniu oka</p>
+        <h2 id="how-title">Twoje czytanie na jedno spojrzenie.</h2>
+        <p>Widżety, aktywność na żywo i kalendarz, który pamięta każdy Twój dzień z książką.</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · Główna</p>
-            <h3>Czytaj dalej od tej samej strony.</h3>
-            <p>Czytane książki czekają w rzędzie okładek. Dotknij jednej, odwróci się, a Ty zapiszesz stronę. To wszystko.</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Ekran główny BookWorm: karuzela okładek z The Infinity Machine na pierwszym planie, 191 z 416 stron."></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · Cele i serie</p>
-            <h3>Osiągnij cel. Nie zrywaj nici.</h3>
-            <p>Ustaw dzienny cel w stronach albo minutach. Każdego dnia, w którym go osiągniesz, robaczek serii rośnie. Opuszczony dzień? Jutro zaczynasz od nowa.</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">7 dni z rzędu</p>
-            <a class="more" href="/pl/reading-habit-tracker/">Jak działa seria</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Wyzwania czytelnicze: dziś 36 z 30 stron, cel osiągnięty, seria 16 dni."></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · Kalendarz i półka</p>
-            <h3>Patrz, jak rośnie Twój rok.</h3>
-            <p>Każdy dzień czytania rozświetla kalendarz. Każda skończona książka dostaje złoty pierścień i grzbiet na półce Twojego roku.</p>
-            <a class="more" href="/pl/reading-goal-calculator/">Oblicz swój dzienny cel</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">Seria 16 dni</p>
+              <p class="big-num">18<small>dni czytania w tym miesiącu</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Kalendarz czytania na październik 2026 z 18 dniami czytania i serią 16 dni."></div>
-          </article>
+          </div>
+          <h3>Każdy dzień czytania się rozświetla.</h3><p>Zielony, gdy czytasz. Złoty, gdy kończysz książkę.</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">Stron dzisiaj</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>z 30</small></b></div>
+          <h3>Pierścień, który staje się złoty.</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">Ekran blokady</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>czwartek, 22 października</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>Zegar na każdą chwilę z książką.</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 23 z 30 książek</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>Patrz, jak Twój rok zapełnia półkę.</h3><p>Każda przeczytana książka staje się grzbietem. Luki czekają na resztę Twojego celu.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Na Twój sposób</p>
+        <h2 id="looks-title">Oprawione tak, jak lubisz.</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">Ciepły papier i atrament. Wygląd na co dzień. Wybierz motyw, a cała ta strona zmieni się razem z nim.</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">Jasny</span><span data-for="dark">Ciemny</span><span data-for="retro">Retro</span><span data-for="marginalia">Marginalia</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="Ekran główny BookWorm w bieżącym motywie"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Ciepły papier i atrament. Wygląd na co dzień. Wybierz motyw, a cała ta strona zmieni się razem z nim." aria-label="Jasny" title="Jasny"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Miękkie szarości do czytania w łóżku, łagodne dla oczu, gdy lampka już zgaszona." aria-label="Ciemny" title="Ciemny"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Zachód słońca z lat siedemdziesiątych: morski błękit, musztarda i espresso, złożone czcionką z maszyny do pisania." aria-label="Retro" title="Retro"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Notes trzymany obok książki, pisany ręcznie zielonym atramentem." aria-label="Marginalia" title="Marginalia"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">Gdy kończysz</p>
+        <h2 id="lib-title">Każda przeczytana książka dostaje kartę biblioteczną.</h2>
+        <p class="lib-sub">Daty, dni i strony, ostemplowane i gotowe do udostępnienia. W formatach na X, Instagram i Relacje.</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>Relacje</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ PUBLICZNA BIBLIOTEKA BOOKWORM ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>Wypożyczono</dt><dd>14 wrz 2026</dd><dt>Zwrócono</dt><dd>3 paź 2026</dd><dt>Czas trwania</dt><dd>19 dni</dd><dt>Strony</dt><dd>386</dd><dt>Strony dziennie</dt><dd>20</dd></dl>
+          <span class="stamp">Przeczytane</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Przeprowadzka</p>
+        <h2 id="imp-title">Twoja biblioteka już na miejscu.</h2>
+        <p>Przenosisz się z Goodreads lub StoryGraph? Zaimportuj ich plik eksportu w Ustawieniach, a Twoje książki trafią do biblioteki, razem z okładkami.</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Zajrzyj do środka</p>
         <h2 id="inside-title">Wszystko, co czytelnik chce zachować, w jednym przytulnym miejscu.</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Strona książki w BookWorm z postępem oraz przyciskami Kontynuuj czytanie i Aktualizuj postęp."></div><figcaption>Każda strona i minuta<span>Papierowe książki i ebooki liczone stronami, audiobooki godzinami.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Stoper czytania pokazujący 24:17 dla Shoe Dog autorstwa Phila Knighta."></div><figcaption>Zostań z książką<span>Stoper na każde posiedzenie z książką, prosto na ekranie blokady.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Udostępnianie skończonej książki jako dawnej karty wypożyczeń z biblioteki."></div><figcaption>Świętuj każdy finał<span>Każda skończona książka staje się bibliotecznym kartonikiem do udostępnienia.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Biblioteczka z kartami Czytam, Do przeczytania i Przeczytane."></div><figcaption>Cała Twoja biblioteka<span>Czytane, do przeczytania i przeczytane, uporządkowane na jednej półce.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Profil z obecną serią 16 dni, najlepszą 18 dni i statystykami czytania."></div><figcaption>Twój rok w liczbach<span>Skończone książki, przeczytane strony, przesłuchane godziny i najdłuższa seria.</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>Papier, ebook czy audio</h3><p>Znajdź książkę po tytule lub autorze, a okładka pojawi się sama. Strony do czytania, godziny i minuty do słuchania. <a class="more inline" href="/pl/audiobook-tracker/">Więcej o audiobookach</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>Bezpiecznie w iCloud</h3><p>Twoja biblioteka idzie za Tobą na każdego iPhone'a i iPada zalogowanego na Twoje Konto Apple. Bez zakładania nowego konta.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Na iPhonie i iPadzie</h3><p>Ta sama biblioteka na obu, ułożona pod każdy ekran.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>Mówi Twoim językiem</h3><p>25 języków, od Español i 日本語 po Nederlands, Tiếng Việt i தமிழ். Dopasowuje się do Twojego iPhone'a.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">W mgnieniu oka</p>
-        <h2 id="glance-title">Twoja książka na wyciągnięcie spojrzenia.</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>Widżety na ekranie początkowym z czytaną książką i dzisiejszą stroną.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>Dzisiejszy cel jako pierścień, który złoci się, gdy go osiągniesz.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>Stoper czytania na żywo na ekranie blokady i w Dynamic Island, z pauzą i wznowieniem.</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">Strona 191 z 416</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">dni z rzędu</div>
-              <div class="w-sub">Najlepsza: 18 dni</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>z 30</small></b></div>
-              <div>
-                <div class="w-cap">Stron dzisiaj</div>
-                <div class="w-line">Cel osiągnięty, Alex.</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>Seria 16 dni</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">Ekran początkowy</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>czwartek, 22 października</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">Czytam</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">Ekran blokady</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">Na Twój sposób</p>
-        <h2 id="looks-title">Cztery sposoby czytania.</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">Ciepły papier i atrament. Wygląd na co dzień. Wybierz motyw, a cała ta strona zmieni się razem z nim.</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Ciepły papier i atrament. Wygląd na co dzień. Wybierz motyw, a cała ta strona zmieni się razem z nim."><span class="swatch sw-light"></span><b>Jasny</b><small>Papier i atrament</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Miękkie szarości do czytania w łóżku, łagodne dla oczu, gdy lampka już zgaszona."><span class="swatch sw-dark"></span><b>Ciemny</b><small>Po zgaszeniu lampki</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Zachód słońca z lat siedemdziesiątych: morski błękit, musztarda i espresso, złożone czcionką z maszyny do pisania."><span class="swatch sw-retro"></span><b>Retro</b><small>Zachód lat 70.</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Notes trzymany obok książki, pisany ręcznie zielonym atramentem."><span class="swatch sw-marginalia"></span><b>Marginalia</b><small>Pisane ręcznie</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Ekran główny BookWorm w bieżącym motywie"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Wyzwania czytelnicze w bieżącym motywie"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">Twój następny rozdział zaczyna się dziś wieczorem.</h2>
       <p class="reveal">Weź książkę z nocnej szafki. BookWorm zapamięta stronę.</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/pl-black.svg" alt="Pobierz BookWorm z App Store" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/pl-white.svg" alt="Pobierz BookWorm z App Store" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/pl/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>Spokojny dziennik czytania papierowych książek, ebooków i audiobooków.</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/pl-black.svg" alt="Pobierz BookWorm z App Store" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm na Product Hunt" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm na Product Hunt" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/pl-white.svg" alt="Pobierz BookWorm z App Store" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="BookWorm na Product Hunt" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="Aplikacja">
       <h2>Aplikacja</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>

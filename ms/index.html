@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">Langkau ke kandungan</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">Penjejak bacaan · iPhone &amp; iPad</p>
-        <h1 id="hero-title">Baca lebih banyak.<br><em>Setiap hari.</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Penjejak bacaan · iPhone &amp; iPad</p>
+      <h1 id="hero-title">Baca lebih banyak.<br><em>Setiap hari.</em></h1>
+      <p class="lede">Teman yang tenang untuk buku kertas, e-buku dan buku audio. Catat halaman dalam sesaat, kekalkan rentetan anda dan lihat tahun anda memenuhi rak.</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/ms-black.svg" alt="Muat turun BookWorm di App Store" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm di Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm di Product Hunt" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">Teman yang tenang untuk buku kertas, e-buku dan buku audio. Catat halaman dalam sesaat, kekalkan rentetan anda dan lihat tahun anda memenuhi rak.</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/ms-black.svg" alt="Muat turun BookWorm di App Store" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm di Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm di Product Hunt" width="250" height="54"></a>
-          <p class="cta-note">iPhone dan iPad · 25 bahasa</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone dan iPad · 25 bahasa</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="BookWorm pada tiga iPhone: rak buku anda, buku yang sedang anda baca, dan kalendar yang menunjukkan rentetan membaca 16 hari." fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>16 hari berturut-turut</b><span>Dua minggu tanpa putus. Teruskan.</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>Halaman 191 daripada 476</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>Matlamat: 30 halaman</b><span>14 lagi sebelum tidur</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Sambung Shoe Dog</b><span>Dari halaman 172</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Tip hari Sabtu</b><span>Sepuluh minit tetap dikira.</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>Seterusnya</b><span>Dune, di rak Untuk Dibaca</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>24:19 membaca</b><span>Langsung di Skrin Kunci</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>3 j 12 min didengar</b><span>Buku audio dikira setiap minit</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Nota disimpan</b><span>Halaman 214, bersama buku itu</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Matlamat dicapai, Alex.</b><span>36 daripada 30 halaman hari ini</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Dijeda</b><span>Sambung dari Dynamic Island</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>Halaman 212</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog selesai</b><span>Buku ke-23 anda tahun ini</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>Hari emas</b><span>Hari selesai bersinar di kalendar anda</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>7 lagi</b><span>untuk matlamat 30 buku anda</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Kad perpustakaan sedia</b><span>Kongsi ke Stories</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>Mula seterusnya</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Rumusan Oktober</b><span>1,204 halaman dalam 18 hari</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="Utama BookWorm: Selamat tengah hari, Alex, dengan The Infinity Machine di atas sekali buku yang sedang dibaca, 191 daripada 416 halaman." data-alts="Utama BookWorm: Selamat tengah hari, Alex, dengan The Infinity Machine di atas sekali buku yang sedang dibaca, 191 daripada 416 halaman.|Pemasa membaca pada 24:17 untuk buku di tangan anda, dengan butang berhenti.|Berkongsi buku yang selesai sebagai kad perpustakaan, dicop Selesai, dalam 1:1, 4:5 atau 9:16." fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="Sehari membaca dalam BookWorm">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">Mula membaca</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">Semasa membaca</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">Apabila selesai</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="Buku yang disimpan pembaca dalam BookWorm">
+    <p>Kertas, e-buku atau audio. Setiap buku dikira.</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Cara ia berfungsi</p>
-        <h2 id="how-title">Satu tabiat, satu halaman pada satu masa.</h2>
-        <p>BookWorm meletakkan perkara yang penting di depan mata anda: buku di tangan anda, matlamat hari ini dan hari-hari anda hadir untuk membaca.</p>
+        <p class="eyebrow">Sekali pandang</p>
+        <h2 id="how-title">Dunia bacaan anda, sekali pandang.</h2>
+        <p>Widget, Aktiviti Langsung dan kalendar yang mengingati setiap hari anda membaca.</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · Utama</p>
-            <h3>Sambung tepat di tempat anda berhenti.</h3>
-            <p>Buku yang sedang anda baca menunggu dalam sebaris kulit buku. Ketik satu, ia berpusing, dan anda catat halaman anda. Itu sahaja.</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Skrin Utama BookWorm: karusel kulit buku dengan The Infinity Machine di tengah, 191 daripada 416 halaman."></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · Matlamat dan rentetan</p>
-            <h3>Capai matlamat. Jaga benangnya.</h3>
-            <p>Tetapkan matlamat harian dalam halaman atau minit. Setiap hari anda mencapainya, ulat rentetan bertambah panjang. Terlepas sehari, esok ialah permulaan baharu.</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">7 hari berturut-turut</p>
-            <a class="more" href="/ms/reading-habit-tracker/">Cara rentetan berfungsi</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Misi Membaca: 36 daripada 30 halaman dibaca hari ini, matlamat dicapai, dan rentetan 16 hari."></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · Kalendar dan rak</p>
-            <h3>Lihat tahun anda terisi.</h3>
-            <p>Setiap hari membaca menyala di kalendar. Setiap buku yang anda tamatkan mendapat cincin emas dan satu tulang belakang buku di rak tahun anda.</p>
-            <a class="more" href="/ms/reading-goal-calculator/">Kira matlamat harian anda</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">16 hari berturut-turut</p>
+              <p class="big-num">18<small>hari membaca bulan ini</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Kalendar membaca untuk Oktober 2026 dengan 18 hari membaca dan rentetan 16 hari."></div>
-          </article>
+          </div>
+          <h3>Setiap hari membaca menyala.</h3><p>Hijau untuk hari anda membaca. Emas untuk hari anda menamatkan buku.</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">Halaman hari ini</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>daripada 30</small></b></div>
+          <h3>Cincin yang bertukar emas.</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">Skrin Kunci</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>Khamis, 22 Oktober</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>Jam untuk setiap sesi.</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 23 daripada 30 buku</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>Lihat tahun anda memenuhi rak.</h3><p>Setiap buku yang selesai menjadi tulang buku di rak. Ruang kosong menanti baki matlamat anda.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Jadikan milik anda</p>
+        <h2 id="looks-title">Dijilid mengikut cita rasa anda.</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">Kertas hangat dan dakwat. Rupa harian. Pilih satu rupa dan seluruh halaman ini turut berubah.</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">Cerah</span><span data-for="dark">Gelap</span><span data-for="retro">Retro</span><span data-for="marginalia">Marginalia</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="Skrin Utama BookWorm dalam tema semasa"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Kertas hangat dan dakwat. Rupa harian. Pilih satu rupa dan seluruh halaman ini turut berubah." aria-label="Cerah" title="Cerah"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Kelabu lembut untuk membaca di katil, selesa di mata selepas lampu dipadamkan." aria-label="Gelap" title="Gelap"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Senja tahun tujuh puluhan dalam warna hijau kebiruan, kuning sawi dan espreso, bertaip mesin taip." aria-label="Retro" title="Retro"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Buku nota di sisi buku anda, ditulis tangan dengan dakwat hijau." aria-label="Marginalia" title="Marginalia"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">Apabila selesai</p>
+        <h2 id="lib-title">Setiap buku yang tamat dapat kad perpustakaan.</h2>
+        <p class="lib-sub">Tarikh, hari dan halaman, dicop dan sedia dikongsi. Bersaiz untuk X, Instagram dan Stories.</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>Stories</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ PERPUSTAKAAN AWAM BOOKWORM ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>Dipinjam</dt><dd>14 Sep 2026</dd><dt>Dipulangkan</dt><dd>3 Okt 2026</dd><dt>Tempoh</dt><dd>19 hari</dd><dt>Halaman</dt><dd>386</dd><dt>Halaman sehari</dt><dd>20</dd></dl>
+          <span class="stamp">Selesai</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Berpindah masuk</p>
+        <h2 id="imp-title">Perpustakaan anda, sudah sedia.</h2>
+        <p>Datang dari Goodreads atau StoryGraph? Import fail eksportnya dalam Seting dan buku anda menyertai perpustakaan anda, lengkap dengan kulitnya.</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Lihat di dalam</p>
         <h2 id="inside-title">Semua yang disimpan oleh seorang pembaca, di satu tempat yang selesa.</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Halaman sebuah buku dalam BookWorm dengan kemajuan, Teruskan Membaca dan Kemas Kini Kemajuan."></div><figcaption>Setiap halaman dan minit<span>Jejak buku kertas dan e-buku mengikut halaman, buku audio mengikut jam.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Pemasa membaca menunjukkan 24:17 untuk Shoe Dog oleh Phil Knight."></div><figcaption>Kekal bersama buku<span>Pemasa membaca untuk setiap sesi, terus di Skrin Kunci anda.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Berkongsi buku yang tamat sebagai kad pinjaman perpustakaan gaya lama."></div><figcaption>Raikan setiap buku yang tamat<span>Setiap buku yang tamat menjadi kad pinjaman perpustakaan untuk dikongsi.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Rak Buku Saya dengan tab Sedang Dibaca, Untuk Dibaca dan Selesai."></div><figcaption>Seluruh perpustakaan anda<span>Sedang dibaca, untuk dibaca dan selesai, tersusun di satu rak.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Profil dengan rentetan semasa 16 hari, rentetan terbaik 18 hari dan statistik membaca."></div><figcaption>Tahun anda dalam angka<span>Buku yang tamat, halaman dibaca, jam didengar, rentetan terbaik anda.</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>Kertas, e-buku atau audio</h3><p>Cari buku mengikut judul atau pengarang dan kulitnya muncul dengan sendiri. Halaman untuk membaca, jam dan minit untuk mendengar. <a class="more inline" href="/ms/audiobook-tracker/">Lebih lanjut tentang buku audio</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>Selamat dalam iCloud anda</h3><p>Perpustakaan anda mengikut anda ke setiap iPhone dan iPad yang didaftar masuk ke Akaun Apple anda. Tiada akaun baharu perlu dibuat.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Di iPhone dan iPad</h3><p>Perpustakaan yang sama pada kedua-duanya, disusun untuk setiap skrin.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>Bertutur dalam bahasa anda</h3><p>25 bahasa, daripada Español dan 日本語 hingga Nederlands, Tiếng Việt dan தமிழ். Ia mengikut bahasa iPhone anda.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">Sekali pandang</p>
-        <h2 id="glance-title">Buku anda, sekali pandang sahaja.</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>Widget Skrin Utama untuk buku yang sedang anda baca dan halaman hari ini.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>Matlamat hari ini sebagai cincin yang bertukar emas sebaik sahaja dicapai.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>Pemasa membaca langsung di Skrin Kunci dan dalam Dynamic Island, dengan jeda dan sambung.</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">Halaman 191 daripada 416</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">hari berturut-turut</div>
-              <div class="w-sub">Terbaik: 18 hari</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>daripada 30</small></b></div>
-              <div>
-                <div class="w-cap">Halaman hari ini</div>
-                <div class="w-line">Matlamat dicapai, Alex.</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>16 hari berturut-turut</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">Skrin Utama</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>Khamis, 22 Oktober</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">Sedang dibaca</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">Skrin Kunci</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">Jadikan milik anda</p>
-        <h2 id="looks-title">Empat cara untuk membacanya.</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">Kertas hangat dan dakwat. Rupa harian. Pilih satu rupa dan seluruh halaman ini turut berubah.</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Kertas hangat dan dakwat. Rupa harian. Pilih satu rupa dan seluruh halaman ini turut berubah."><span class="swatch sw-light"></span><b>Cerah</b><small>Kertas dan dakwat</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Kelabu lembut untuk membaca di katil, selesa di mata selepas lampu dipadamkan."><span class="swatch sw-dark"></span><b>Gelap</b><small>Selepas lampu padam</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Senja tahun tujuh puluhan dalam warna hijau kebiruan, kuning sawi dan espreso, bertaip mesin taip."><span class="swatch sw-retro"></span><b>Retro</b><small>Senja tujuh puluhan</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Buku nota di sisi buku anda, ditulis tangan dengan dakwat hijau."><span class="swatch sw-marginalia"></span><b>Marginalia</b><small>Tulisan tangan</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Skrin Utama BookWorm dalam tema semasa"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Misi Membaca dalam tema semasa"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">Bab seterusnya bermula malam ini.</h2>
       <p class="reveal">Ambil buku di meja sisi katil anda. BookWorm akan menyimpan halamannya.</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/ms-black.svg" alt="Muat turun BookWorm di App Store" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/ms-white.svg" alt="Muat turun BookWorm di App Store" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/ms/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>Penjejak bacaan yang tenang untuk buku kertas, e-buku dan buku audio.</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/ms-black.svg" alt="Muat turun BookWorm di App Store" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm di Product Hunt" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm di Product Hunt" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/ms-white.svg" alt="Muat turun BookWorm di App Store" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="BookWorm di Product Hunt" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="Aplikasi">
       <h2>Aplikasi</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>

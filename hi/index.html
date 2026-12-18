@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">रीडिंग ट्रैकर · iPhone &amp; iPad</p>
-        <h1 id="hero-title">ज़्यादा पढ़ें।<br><em>हर दिन।</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">रीडिंग ट्रैकर · iPhone &amp; iPad</p>
+      <h1 id="hero-title">ज़्यादा पढ़ें।<br><em>हर दिन।</em></h1>
+      <p class="lede">कागज़ की किताबों, ईबुक और ऑडियोबुक का एक शांत साथी। एक सेकंड में पेज दर्ज करें, अपनी स्ट्रीक जारी रखें, और देखें कैसे आपका साल एक शेल्फ़ भर देता है।</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/hi-black.svg" alt="App Store से BookWorm डाउनलोड करें" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt पर BookWorm" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt पर BookWorm" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">कागज़ की किताबों, ईबुक और ऑडियोबुक का एक शांत साथी। एक सेकंड में पेज दर्ज करें, अपनी स्ट्रीक जारी रखें, और देखें कैसे आपका साल एक शेल्फ़ भर देता है।</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/hi-black.svg" alt="App Store से BookWorm डाउनलोड करें" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt पर BookWorm" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt पर BookWorm" width="250" height="54"></a>
-          <p class="cta-note">iPhone और iPad · 25 भाषाएँ</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone और iPad · 25 भाषाएँ</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="तीन iPhone पर BookWorm: आपकी बुकशेल्फ़, जो किताबें आप पढ़ रहे हैं, और 16 दिन की रीडिंग स्ट्रीक दिखाता कैलेंडर।" fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>16 दिन की स्ट्रीक</b><span>दो हफ़्ते से लगातार। सिलसिला जारी रखें।</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>476 में से पेज 191</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>लक्ष्य: 30 पेज</b><span>सोने से पहले 14 बाकी</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog फिर उठाएँ</b><span>पेज 172 से</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>शनिवार की टिप</b><span>दस मिनट भी गिने जाते हैं।</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>अगली किताब</b><span>Dune, आपकी “पढ़ना है” शेल्फ़ पर</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>24:19 पढ़ाई जारी</b><span>लॉक स्क्रीन पर लाइव</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>3 घं 12 मि सुना</b><span>ऑडियोबुक मिनट-मिनट गिनी जाती हैं</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>नोट सेव हुआ</b><span>पेज 214, किताब के साथ सहेजा</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>लक्ष्य पूरा, Alex।</b><span>आज 30 में से 36 पेज</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>रुका हुआ</b><span>Dynamic Island से फिर शुरू करें</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>पेज 212</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog पूरी</b><span>इस साल की आपकी 23वीं किताब</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>एक सुनहरा दिन</b><span>किताब पूरी होने के दिन कैलेंडर पर चमकते हैं</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>7 बाकी</b><span>आपके 30 किताबों के लक्ष्य में</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>लाइब्रेरी कार्ड तैयार</b><span>स्टोरीज़ में साझा करें</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>अगली शुरुआत</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>अक्टूबर का सारांश</b><span>18 दिनों में 1,204 पेज</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="BookWorm होम: शुभ दोपहर, Alex, और पढ़ी जा रही किताबों में सबसे ऊपर The Infinity Machine, 416 में से 191 पेज।" data-alts="BookWorm होम: शुभ दोपहर, Alex, और पढ़ी जा रही किताबों में सबसे ऊपर The Infinity Machine, 416 में से 191 पेज।|हाथ में ली गई किताब के लिए 24:17 पर रीडिंग टाइमर, साथ में रोकने का बटन।|पूरी हुई किताब को लाइब्रेरी चेकआउट कार्ड के रूप में साझा करना, “पूर्ण” की मुहर के साथ, 1:1, 4:5 या 9:16 में।" fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="BookWorm के साथ पढ़ाई का एक दिन">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">किताब उठाएँ</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">पढ़ते समय</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">पूरी होने पर</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="पाठक BookWorm में जो किताबें रखते हैं">
+    <p>कागज़, ईबुक या ऑडियो। हर किताब गिनी जाती है।</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">यह कैसे काम करता है</p>
-        <h2 id="how-title">एक आदत, एक पन्ना रोज़।</h2>
-        <p>BookWorm वही सामने रखता है जो मायने रखता है: आपके हाथ की किताब, आज का लक्ष्य, और वे दिन जब आपने पढ़ा।</p>
+        <p class="eyebrow">एक नज़र में</p>
+        <h2 id="how-title">आपकी पढ़ाई, बस एक नज़र दूर।</h2>
+        <p>विजेट, एक लाइव ऐक्टिविटी और एक कैलेंडर जो हर उस दिन को याद रखता है जब आपने पढ़ा।</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · होम</p>
-            <h3>जहाँ छोड़ा था, वहीं से शुरू।</h3>
-            <p>जो किताबें आप पढ़ रहे हैं, वे कवर की एक कतार में इंतज़ार करती हैं। किसी पर टैप करें, वह पलट जाती है, और आप अपना पेज दर्ज कर देते हैं। बस इतना ही।</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="BookWorm होम: किताबों के कवर का कैरसेल, बीच में The Infinity Machine, 416 में से 191 पेज।"></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · लक्ष्य और स्ट्रीक</p>
-            <h3>लक्ष्य पूरा करें। धागा जोड़े रखें।</h3>
-            <p>पेज या मिनट में अपना दैनिक लक्ष्य तय करें। जिस भी दिन आप उसे पूरा करते हैं, स्ट्रीक वाला कीड़ा थोड़ा बढ़ जाता है। कोई दिन छूट जाए, तो कल नई शुरुआत है।</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">लगातार 7 दिन</p>
-            <a class="more" href="/hi/reading-habit-tracker/">स्ट्रीक कैसे काम करती है</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="पठन खोज: आज 30 में से 36 पेज पढ़े, लक्ष्य पूरा, और 16 दिन की स्ट्रीक।"></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · कैलेंडर और शेल्फ़</p>
-            <h3>देखें, आपका साल भरता जाए।</h3>
-            <p>पढ़ाई का हर दिन कैलेंडर को रोशन कर देता है। पूरी की गई हर किताब को एक सुनहरी रिंग और आपके साल की शेल्फ़ पर अपनी जगह मिलती है।</p>
-            <a class="more" href="/hi/reading-goal-calculator/">अपना दैनिक लक्ष्य निकालें</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">16 दिन की स्ट्रीक</p>
+              <p class="big-num">18<small>इस महीने पढ़ाई के दिन</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="अक्टूबर 2026 का रीडिंग कैलेंडर, 18 रीडिंग दिन और 16 दिन की स्ट्रीक के साथ।"></div>
-          </article>
+          </div>
+          <h3>पढ़ाई का हर दिन रोशन होता है।</h3><p>जिस दिन पढ़ा, वह हरा। जिस दिन किताब पूरी की, वह सुनहरा।</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">आज के पेज</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>30 में से</small></b></div>
+          <h3>एक रिंग जो सुनहरी हो जाती है।</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">लॉक स्क्रीन</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>गुरुवार, 22 अक्टूबर</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>हर बैठक के लिए एक घड़ी।</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 30 में से 23 किताबें</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>अपने साल को शेल्फ़ भरते देखें।</h3><p>हर पूरी हुई किताब शेल्फ़ पर अपनी जगह ले लेती है। खाली जगहें आपके बाकी लक्ष्य का इंतज़ार करती हैं।</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">इसे अपना बनाएँ</p>
+        <h2 id="looks-title">आपकी पसंद की जिल्द में।</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">गर्म कागज़ और स्याही। रोज़ का रूप। कोई रूप चुनें और यह पूरा पेज उसके साथ बदल जाएगा।</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">लाइट</span><span data-for="dark">डार्क</span><span data-for="retro">रेट्रो</span><span data-for="marginalia">पृष्ठ-टिप्पणियाँ</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="मौजूदा थीम में BookWorm होम"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="गर्म कागज़ और स्याही। रोज़ का रूप। कोई रूप चुनें और यह पूरा पेज उसके साथ बदल जाएगा।" aria-label="लाइट" title="लाइट"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="बिस्तर में पढ़ने के लिए हल्के स्लेटी रंग, लैंप बुझने के बाद भी आँखों को आराम।" aria-label="डार्क" title="डार्क"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="टील, मस्टर्ड और एस्प्रेसो का सत्तर के दशक वाला सूर्यास्त, टाइपराइटर अक्षरों में।" aria-label="रेट्रो" title="रेट्रो"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="किताब के पास रखी एक नोटबुक, हरी स्याही से हाथ से लिखी हुई।" aria-label="पृष्ठ-टिप्पणियाँ" title="पृष्ठ-टिप्पणियाँ"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">पूरी होने पर</p>
+        <h2 id="lib-title">हर पूरी किताब को एक लाइब्रेरी कार्ड।</h2>
+        <p class="lib-sub">तारीखें, दिन और पेज, मुहर लगे और साझा करने को तैयार। X, Instagram और स्टोरीज़ के नाप में।</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>स्टोरीज़</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ BOOKWORM सार्वजनिक पुस्तकालय ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>लिया गया</dt><dd>14 सितं. 2026</dd><dt>वापस किया</dt><dd>3 अक्टू. 2026</dd><dt>अवधि</dt><dd>19 दिन</dd><dt>पेज</dt><dd>386</dd><dt>पृष्ठ प्रति दिन</dt><dd>20</dd></dl>
+          <span class="stamp">पूर्ण</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">नए घर में</p>
+        <h2 id="imp-title">आपकी लाइब्रेरी, पहले से तैयार।</h2>
+        <p>Goodreads या StoryGraph से आ रहे हैं? सेटिंग्स में उनकी एक्सपोर्ट फ़ाइल आयात करें, और आपकी किताबें कवर समेत आपकी लाइब्रेरी में आ जाएँगी।</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">अंदर झाँकें</p>
         <h2 id="inside-title">एक पाठक की हर ज़रूरत, एक सुकून भरी जगह में।</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="BookWorm में एक किताब का पेज, प्रगति, पढ़ना जारी रखें और प्रगति अपडेट करें के साथ।"></div><figcaption>हर पेज, हर मिनट<span>कागज़ की किताबें और ईबुक पेज से, ऑडियोबुक घंटों से ट्रैक करें।</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Phil Knight की Shoe Dog के लिए 24:17 दिखाता रीडिंग टाइमर।"></div><figcaption>किताब के साथ बने रहें<span>हर बार पढ़ने बैठें तो एक रीडिंग टाइमर, सीधे आपकी लॉक स्क्रीन पर।</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="पूरी हुई किताब को पुराने ज़माने के लाइब्रेरी चेकआउट कार्ड के रूप में शेयर करना।"></div><figcaption>हर किताब पूरी होने का जश्न<span>पूरी की गई हर किताब एक लाइब्रेरी चेकआउट कार्ड बन जाती है, शेयर करने के लिए।</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="पढ़ रहे हैं, पढ़ना है और पूर्ण टैब के साथ मेरी बुकशेल्फ़।"></div><figcaption>आपकी पूरी लाइब्रेरी<span>पढ़ रहे हैं, पढ़ना है और पूर्ण, सब एक शेल्फ़ पर।</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="प्रोफ़ाइल, जिसमें 16 दिन की मौजूदा स्ट्रीक, 18 दिन की सर्वश्रेष्ठ स्ट्रीक और रीडिंग आँकड़े हैं।"></div><figcaption>आंकड़ों में आपका साल<span>पूरी की गई किताबें, पढ़े गए पेज, सुने गए घंटे, आपकी सबसे लंबी स्ट्रीक।</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>कागज़, ईबुक या ऑडियो</h3><p>शीर्षक या लेखक से किताब खोजें, और उसका कवर अपने आप आ जाता है। पढ़ने के लिए पेज, सुनने के लिए घंटे और मिनट। <a class="more inline" href="/hi/audiobook-tracker/">ऑडियोबुक के बारे में और जानें</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>आपके iCloud में सुरक्षित</h3><p>जिस भी iPhone और iPad में आपने अपने Apple खाते से साइन इन किया है, आपकी लाइब्रेरी वहाँ आपके साथ चलती है। कोई नया खाता बनाने की ज़रूरत नहीं।</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>iPhone और iPad पर</h3><p>दोनों पर एक ही लाइब्रेरी, हर स्क्रीन के हिसाब से सजी हुई।</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>आपकी भाषा में</h3><p>25 भाषाएँ, Español और 日本語 से लेकर Nederlands, Tiếng Việt और தமிழ் तक। यह आपके iPhone की भाषा अपनाता है।</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">एक नज़र में</p>
-        <h2 id="glance-title">आपकी किताब, बस एक नज़र दूर।</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>होम स्क्रीन विजेट, आपकी मौजूदा किताब और आज के पेज के लिए।</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>आज का लक्ष्य एक रिंग के रूप में, जो पूरा होते ही सुनहरी हो जाती है।</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>लॉक स्क्रीन और Dynamic Island पर लाइव रीडिंग टाइमर, रोकने और फिर से शुरू करने के साथ।</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">416 में से पेज 191</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">दिन की स्ट्रीक</div>
-              <div class="w-sub">सर्वश्रेष्ठ: 18 दिन</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>30 में से</small></b></div>
-              <div>
-                <div class="w-cap">आज के पेज</div>
-                <div class="w-line">लक्ष्य पूरा, Alex।</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>16 दिन की स्ट्रीक</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">होम स्क्रीन</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>गुरुवार, 22 अक्टूबर</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">पढ़ रहे हैं</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">लॉक स्क्रीन</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">इसे अपना बनाएँ</p>
-        <h2 id="looks-title">पढ़ने के चार अंदाज़।</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">गर्म कागज़ और स्याही। रोज़ का रूप। कोई रूप चुनें और यह पूरा पेज उसके साथ बदल जाएगा।</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="गर्म कागज़ और स्याही। रोज़ का रूप। कोई रूप चुनें और यह पूरा पेज उसके साथ बदल जाएगा।"><span class="swatch sw-light"></span><b>लाइट</b><small>कागज़ और स्याही</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="बिस्तर में पढ़ने के लिए हल्के स्लेटी रंग, लैंप बुझने के बाद भी आँखों को आराम।"><span class="swatch sw-dark"></span><b>डार्क</b><small>लैंप बुझने के बाद</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="टील, मस्टर्ड और एस्प्रेसो का सत्तर के दशक वाला सूर्यास्त, टाइपराइटर अक्षरों में।"><span class="swatch sw-retro"></span><b>रेट्रो</b><small>सत्तर का सूर्यास्त</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="किताब के पास रखी एक नोटबुक, हरी स्याही से हाथ से लिखी हुई।"><span class="swatch sw-marginalia"></span><b>पृष्ठ-टिप्पणियाँ</b><small>हाथ से लिखा</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="मौजूदा थीम में BookWorm होम"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="मौजूदा थीम में पठन खोज"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">आपका अगला अध्याय आज रात शुरू होता है।</h2>
       <p class="reveal">सिरहाने रखी किताब उठाइए। पेज BookWorm याद रखेगा।</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/hi-black.svg" alt="App Store से BookWorm डाउनलोड करें" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/hi-white.svg" alt="App Store से BookWorm डाउनलोड करें" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/hi/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>कागज़ की किताबों, ईबुक और ऑडियोबुक के लिए एक शांत रीडिंग ट्रैकर।</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/hi-black.svg" alt="App Store से BookWorm डाउनलोड करें" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="Product Hunt पर BookWorm" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="Product Hunt पर BookWorm" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/hi-white.svg" alt="App Store से BookWorm डाउनलोड करें" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="Product Hunt पर BookWorm" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="ऐप">
       <h2>ऐप</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>

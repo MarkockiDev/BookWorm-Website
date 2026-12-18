@@ -257,6 +257,7 @@ def build(lang, pid):
         "lang_native": w["_native"],
         "lang_short": w["_short"],
         "badge": f'/assets/badges/{w["_badge"]}-black.svg',
+        "badge_white": f'/assets/badges/{w["_badge"]}-white.svg',  # for dark sections: the home's last call and the footer
         "ph_url": PH_URL.replace("&", "&amp;"),
         "faq_items": faq,
         "breadcrumb": crumbs_html,

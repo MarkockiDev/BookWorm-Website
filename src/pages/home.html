@@ -1,87 +1,160 @@
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">{{hero_eyebrow}}</p>
-        <h1 id="hero-title">{{hero_title}}</h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">{{hero_eyebrow}}</p>
+      <h1 id="hero-title">{{hero_title}}</h1>
+      <p class="lede">{{hero_lede}}</p>
+      <div class="cta-row">
+        <a class="badge" href="{{app_url}}" data-placement="hero"><img src="{{badge}}" alt="{{badge_label}}" width="160" height="54"></a>
+        <a class="ph-badge" href="{{ph_url}}" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="{{ph_label}}" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="{{ph_label}}" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">{{hero_lede}}</p>
-        <div class="cta-row">
-          <a class="badge" href="{{app_url}}" data-placement="hero"><img src="{{badge}}" alt="{{badge_label}}" width="160" height="54"></a>
-          <a class="ph-badge" href="{{ph_url}}" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="{{ph_label}}" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="{{ph_label}}" width="250" height="54"></a>
-          <p class="cta-note">{{hero_note}}</p>
-        </div>
-      </div>
+      <p class="cta-note">{{hero_note}}</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="{{hero_alt}}" fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>{{m01_t}}</b><span>{{m01_d}}</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>{{m02_t}}</b><span>{{m02_d}}</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>{{m03_t}}</b><span>{{m03_d}}</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>{{m04_t}}</b><span>{{m04_d}}</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>{{m05_t}}</b><span>{{m05_d}}</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>{{m06_t}}</b><span>{{m06_d}}</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>{{m11_t}}</b><span>{{m11_d}}</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>{{m12_t}}</b><span>{{m12_d}}</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>{{m13_t}}</b><span>{{m13_d}}</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>{{m14_t}}</b><span>{{m14_d}}</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>{{m15_t}}</b><span>{{m15_d}}</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>{{m16_t}}</b><span>{{m16_d}}</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>{{m21_t}}</b><span>{{m21_d}}</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>{{m22_t}}</b><span>{{m22_d}}</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>{{m23_t}}</b><span>{{m23_d}}</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>{{m24_t}}</b><span>{{m24_d}}</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>{{m25_t}}</b><span>{{m25_d}}</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>{{m26_t}}</b><span>{{m26_d}}</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="{{j0_alt}}" data-alts="{{j0_alt}}|{{j1_alt}}|{{j2_alt}}" fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="{{j_label}}">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">{{j0_tab}}</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">{{j1_tab}}</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">{{j2_tab}}</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="{{river_label}}">
+    <p>{{river_text}}</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">{{how_eyebrow}}</p>
-        <h2 id="how-title">{{how_title}}</h2>
-        <p>{{how_lede}}</p>
+        <p class="eyebrow">{{w_eyebrow}}</p>
+        <h2 id="how-title">{{glance_title}}</h2>
+        <p>{{glance_sub}}</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">{{b1_num}}</p>
-            <h3>{{b1_title}}</h3>
-            <p>{{b1_text}}</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="{{b1_alt}}"></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">{{b2_num}}</p>
-            <h3>{{b2_title}}</h3>
-            <p>{{b2_text}}</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">{{b2_worm}}</p>
-            <a class="more" href="{{home}}reading-habit-tracker/">{{more_habit}}</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="{{b2_alt}}"></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">{{b3_num}}</p>
-            <h3>{{b3_title}}</h3>
-            <p>{{b3_text}}</p>
-            <a class="more" href="{{home}}reading-goal-calculator/">{{more_calc}}</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">{{w_streak}}</p>
+              <p class="big-num">18<small>{{cal_count}}</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="{{b3_alt}}"></div>
-          </article>
+          </div>
+          <h3>{{cal_t}}</h3><p>{{cal_d}}</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">{{w_pages_today}}</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>{{w_of}}</small></b></div>
+          <h3>{{ring_t}}</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">{{w_lock}}</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>{{w_date}}</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>{{lock_t}}</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">{{shelf_k}}</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>{{shelf_t}}</h3><p>{{shelf_d}}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">{{looks_eyebrow}}</p>
+        <h2 id="looks-title">{{bound_title}}</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">{{look_light}}</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">{{theme_light}}</span><span data-for="dark">{{theme_dark}}</span><span data-for="retro">{{theme_retro}}</span><span data-for="marginalia">{{theme_marginalia}}</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="{{looks_alt_home}}"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="{{look_light}}" aria-label="{{theme_light}}" title="{{theme_light}}"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="{{look_dark}}" aria-label="{{theme_dark}}" title="{{theme_dark}}"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="{{look_retro}}" aria-label="{{theme_retro}}" title="{{theme_retro}}"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="{{look_marginalia}}" aria-label="{{theme_marginalia}}" title="{{theme_marginalia}}"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">{{lib_eyebrow}}</p>
+        <h2 id="lib-title">{{lib_title}}</h2>
+        <p class="lib-sub">{{lib_sub}}</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>{{lib_stories}}</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ {{lib_head}} ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>{{lib_borrowed}}</dt><dd>{{lib_d1}}</dd><dt>{{lib_returned}}</dt><dd>{{lib_d2}}</dd><dt>{{lib_duration}}</dt><dd>{{lib_days}}</dd><dt>{{lib_pages}}</dt><dd>386</dd><dt>{{lib_ppd}}</dt><dd>20</dd></dl>
+          <span class="stamp">{{lib_stamp}}</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">{{imp_eyebrow}}</p>
+        <h2 id="imp-title">{{imp_title}}</h2>
+        <p>{{imp_sub}}</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">{{inside_eyebrow}}</p>
         <h2 id="inside-title">{{inside_title}}</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="{{s_book_alt}}"></div><figcaption>{{s_book_t}}<span>{{s_book_d}}</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="{{s_timer_alt}}"></div><figcaption>{{s_timer_t}}<span>{{s_timer_d}}</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="{{s_share_alt}}"></div><figcaption>{{s_share_t}}<span>{{s_share_d}}</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="{{s_shelf_alt}}"></div><figcaption>{{s_shelf_t}}<span>{{s_shelf_d}}</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="{{s_profile_alt}}"></div><figcaption>{{s_profile_t}}<span>{{s_profile_d}}</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>{{f1_t}}</h3><p>{{f1_d}} <a class="more inline" href="{{home}}audiobook-tracker/">{{more_audio}}</a></p></article>
@@ -90,81 +163,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>{{f5_t}}</h3><p>{{f5_d}}</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>{{f4_t}}</h3><p>{{f4_d}}</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>{{f6_t}}</h3><p>{{f6_d}}</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">{{w_eyebrow}}</p>
-        <h2 id="glance-title">{{w_title}}</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>{{w_b1}}</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>{{w_b2}}</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>{{w_b3}}</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">{{w_page}}</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">{{w_streak_short}}</div>
-              <div class="w-sub">{{w_best}}</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>{{w_of}}</small></b></div>
-              <div>
-                <div class="w-cap">{{w_pages_today}}</div>
-                <div class="w-line">{{w_goal_met}}</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>{{w_streak}}</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">{{w_home}}</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>{{w_date}}</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">{{w_reading}}</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">{{w_lock}}</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">{{looks_eyebrow}}</p>
-        <h2 id="looks-title">{{looks_title}}</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">{{look_light}}</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="{{look_light}}"><span class="swatch sw-light"></span><b>{{theme_light}}</b><small>{{look_light_s}}</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="{{look_dark}}"><span class="swatch sw-dark"></span><b>{{theme_dark}}</b><small>{{look_dark_s}}</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="{{look_retro}}"><span class="swatch sw-retro"></span><b>{{theme_retro}}</b><small>{{look_retro_s}}</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="{{look_marginalia}}"><span class="swatch sw-marginalia"></span><b>{{theme_marginalia}}</b><small>{{look_marginalia_s}}</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="{{looks_alt_home}}"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="{{looks_alt_quests}}"></div>
       </div>
     </div>
   </section>
@@ -216,11 +214,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">{{close_title}}</h2>
       <p class="reveal">{{close_text}}</p>
       <div class="cta-row reveal">
-        <a class="badge" href="{{app_url}}" data-placement="closing"><img src="{{badge}}" alt="{{badge_label}}" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="{{app_url}}" data-placement="closing"><img src="{{badge_white}}" alt="{{badge_label}}" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>

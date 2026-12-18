@@ -163,8 +163,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "ratingCount": 6,
+        "ratingValue": 4.9,
+        "ratingCount": 8,
         "bestRating": 5
       }
     },
@@ -257,7 +257,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=37c03752">
+<link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=77c3f12d">
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -325,89 +326,162 @@
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap split">
-      <div>
-        <p class="eyebrow">Leestracker · iPhone &amp; iPad</p>
-        <h1 id="hero-title">Lees meer.<br><em>Elke dag.</em></h1>
+    <div class="wrap hero-copy">
+      <p class="eyebrow">Leestracker · iPhone &amp; iPad</p>
+      <h1 id="hero-title">Lees meer.<br><em>Elke dag.</em></h1>
+      <p class="lede">Een rustige metgezel voor papieren boeken, e-books en luisterboeken. Noteer je bladzijde in een tel, houd je reeks vast en zie je jaar een boekenplank vullen.</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/nl-black.svg" alt="Download BookWorm in de App Store" width="160" height="54"></a>
+        <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm op Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm op Product Hunt" width="250" height="54"></a>
       </div>
-      <div class="hero-side">
-        <p class="lede">Een rustige metgezel voor papieren boeken, e-books en luisterboeken. Noteer je bladzijde in een tel, houd je reeks vast en zie je jaar een boekenplank vullen.</p>
-        <div class="cta-row">
-          <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="hero"><img src="/assets/badges/nl-black.svg" alt="Download BookWorm in de App Store" width="160" height="54"></a>
-          <a class="ph-badge" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="hero"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm op Product Hunt" width="250" height="54"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm op Product Hunt" width="250" height="54"></a>
-          <p class="cta-note">iPhone en iPad · 25 talen</p>
-        </div>
-      </div>
+      <p class="cta-note">iPhone en iPad · 25 talen</p>
     </div>
-    <div class="wrap">
-      <div class="hero-art">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/dark/hero-900.webp 900w, /assets/shots/dark/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw">
-          <img class="art shot-img" data-shot="hero" data-w="900 1600" src="/assets/shots/light/hero-900.webp" srcset="/assets/shots/light/hero-900.webp 900w, /assets/shots/light/hero-1600.webp 1600w" sizes="(min-width: 1012px) 980px, 156vw" width="1600" height="1308" alt="BookWorm op drie iPhones: je boekenplank, de boeken die je aan het lezen bent en een kalender met een leesreeks van 16 dagen." fetchpriority="high">
-        </picture>
-        <img class="hero-worm" src="/assets/worm-reading.png" alt="" width="480" height="480">
+    <div class="wrap hero-stage">
+      <div class="moments" data-j="0" aria-hidden="true">
+        <div class="moment p1"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>16 dagen op rij</b><span>Al twee weken sterk. Houd de draad vast.</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/hailmary.webp" alt=""></span><p><b>Bladzijde 191 van 476</b><span>Project Hail Mary</span></p></div>
+        <div class="moment p3"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="29"/></svg></span><p><b>Doel: 30 bladzijden</b><span>Nog 14 voor het slapengaan</span></p></div>
+        <div class="moment p4"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Pak Shoe Dog weer op</b><span>Vanaf bladzijde 172</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Zaterdagtip</b><span>Tien minuten telt ook.</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/dune.webp" alt=""></span><p><b>Hierna</b><span>Dune, op je plank Te lezen</span></p></div>
+      </div>
+      <div class="moments" data-j="1" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>24:19 gelezen</b><span>Live op je toegangsscherm</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/circe.webp" alt=""></span><p><b>3 u 12 min geluisterd</b><span>Luisterboeken tellen per minuut</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Notitie bewaard</b><span>Bladzijde 214, bij het boek</span></p></div>
+        <div class="moment p4"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Doel gehaald, Alex.</b><span>Vandaag 36 van 30 bladzijden</span></p></div>
+        <div class="moment p5"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Gepauzeerd</b><span>Ga verder vanuit het Dynamic Island</span></p></div>
+        <div class="moment p6 dim"><span class="ic cv"><img src="/assets/covers/educated.webp" alt=""></span><p><b>Bladzijde 212</b><span>Educated</span></p></div>
+      </div>
+      <div class="moments" data-j="2" aria-hidden="true" hidden>
+        <div class="moment p1"><span class="ic cv"><img src="/assets/covers/shoedog.webp" alt=""></span><p><b>Shoe Dog uitgelezen</b><span>Je 23e boek dit jaar</span></p></div>
+        <div class="moment p2 dim"><span class="ic cv"><img src="/assets/covers/chipwar.webp" alt=""></span><p><b>Een gouden dag</b><span>Uitleesdagen gloeien op je kalender</span></p></div>
+        <div class="moment p3"><span class="ic"><img src="/assets/worm-reading-96.png" alt=""></span><p><b>Nog 7</b><span>voor je doel van 30 boeken</span></p></div>
+        <div class="moment p4"><span class="ic"><img src="/assets/icon-180.png" alt=""></span><p><b>Bibliotheekkaart klaar</b><span>Deel hem in je Stories</span></p></div>
+        <div class="moment p5"><span class="ic cv"><img src="/assets/covers/atomic.webp" alt=""></span><p><b>Volgende boek</b><span>Atomic Habits</span></p></div>
+        <div class="moment p6 dim"><span class="ic"><svg class="mini-ring" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8" stroke-dashoffset="0"/></svg></span><p><b>Oktoberoverzicht</b><span>1.204 bladzijden in 18 dagen</span></p></div>
+      </div>
+      <div class="device phone"><img id="journey-shot" data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" alt="BookWorm Home: Goedemiddag, Alex, met The Infinity Machine bovenaan de boeken die je leest, bladzijde 191 van 416." data-alts="BookWorm Home: Goedemiddag, Alex, met The Infinity Machine bovenaan de boeken die je leest, bladzijde 191 van 416.|De leestimer op 24:17 voor het boek dat je in handen hebt, met een stopknop.|Een uitgelezen boek delen als bibliotheekkaart, gestempeld Uitgelezen, in 1:1, 4:5 of 9:16." fetchpriority="high"></div>
+      <div class="journey" role="tablist" aria-label="Een leesdag in BookWorm">
+        <button role="tab" aria-selected="true" data-j="0" data-screen="home">Oppakken</button>
+        <button role="tab" aria-selected="false" data-j="1" data-screen="timer">Tijdens het lezen</button>
+        <button role="tab" aria-selected="false" data-j="2" data-screen="share">Als je klaar bent</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="river" aria-label="Boeken die lezers bijhouden in BookWorm">
+    <p>Papier, e-book of audio. Elk boek telt.</p>
+    <div class="track" aria-hidden="true">
+      <img src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/dune.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/tomorrow.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/charlie.webp" alt="" width="400" height="600" loading="lazy"><img src="/assets/covers/jobs.webp" alt="" width="400" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="section night" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Hoe het werkt</p>
-        <h2 id="how-title">Een gewoonte, bladzijde voor bladzijde.</h2>
-        <p>BookWorm houdt bij wat ertoe doet: het boek in je handen, het doel van vandaag en de dagen dat je las.</p>
+        <p class="eyebrow">In één oogopslag</p>
+        <h2 id="how-title">Je leesleven in één oogopslag.</h2>
+        <p>Widgets, een Live Activity en een kalender die elke dag onthoudt waarop je las.</p>
       </div>
-      <div class="habit">
-        <div class="beats">
-          <article class="beat" data-step="0">
-            <p class="beat-num">01 · Home</p>
-            <h3>Ga verder waar je gebleven was.</h3>
-            <p>De boeken die je leest staan klaar als een rij covers. Tik er een aan, hij draait om en je noteert je bladzijde. Meer is het niet.</p>
-            <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="BookWorm Home: een carrousel van boekcovers met The Infinity Machine vooraan, bladzijde 191 van 416."></div>
-          </article>
-          <article class="beat" data-step="1">
-            <p class="beat-num">02 · Doelen en reeksen</p>
-            <h3>Haal je doel. Houd de draad vast.</h3>
-            <p>Stel een dagdoel in bladzijden of minuten in. Elke dag dat je het haalt, groeit de reeksworm. Mis je een dag, dan is morgen een nieuw begin.</p>
-            <div class="worm" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
-            <p class="worm-label">7 dagen op rij</p>
-            <a class="more" href="/nl/reading-habit-tracker/">Zo werkt de reeks</a>
-            <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Leesmissies: vandaag 36 van 30 bladzijden gelezen, doel gehaald, en een reeks van 16 dagen."></div>
-          </article>
-          <article class="beat" data-step="2">
-            <p class="beat-num">03 · Kalender en boekenplank</p>
-            <h3>Zie je jaar vollopen.</h3>
-            <p>Elke leesdag licht op in de kalender. Elk boek dat je uitleest krijgt een gouden ring en een rug op de boekenplank van je jaar.</p>
-            <a class="more" href="/nl/reading-goal-calculator/">Bereken je dagdoel</a>
-            <div class="shelf" aria-hidden="true">
-              <b style="--i:0;--h:58px;--c:#7A9E7E"></b><b style="--i:1;--h:66px;--c:#B5654A"></b><b style="--i:2;--h:52px;--c:#4F6D8A"></b><b style="--i:3;--h:70px;--c:#D8B26E"></b><b style="--i:4;--h:60px;--c:#8C6A8F"></b><b style="--i:5;--h:64px;--c:#5E8C6A"></b><b style="--i:6;--h:54px;--c:#C27C55"></b><b style="--i:7;--h:72px" class="gold"></b>
+      <div class="bento">
+        <article class="tile t-cal reveal">
+          <p class="tile-k" id="cal-month">&nbsp;</p>
+          <div class="cal-row">
+            <div class="cal" id="cal" aria-hidden="true"></div>
+            <div>
+              <p class="streak-pill"><img src="/assets/worm-reading-96.png" alt="" width="26" height="26">16 dagen op rij</p>
+              <p class="big-num">18<small>leesdagen deze maand</small></p>
             </div>
-            <div class="shot"><img class="shot-img" data-shot="calendar" data-w="420 720" sizes="380px" width="720" height="1207" loading="lazy" alt="Leeskalender van oktober 2026 met 18 leesdagen en een reeks van 16 dagen."></div>
-          </article>
+          </div>
+          <h3>Elke leesdag licht op.</h3><p>Groen voor een dag dat je las. Goud voor een dag dat je een boek uitlas.</p>
+        </article>
+        <article class="tile t-ring reveal" style="--d:.06s">
+          <p class="tile-k">Bladzijden vandaag</p>
+          <div class="goal-ring" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44"/></svg><b>36<small>van 30</small></b></div>
+          <h3>Een ring die goud kleurt.</h3>
+        </article>
+        <article class="tile t-lock reveal" style="--d:.12s">
+          <p class="tile-k">Toegangsscherm</p>
+          <div class="lockscreen" aria-hidden="true">
+            <small>donderdag 22 oktober</small><b>9:41</b>
+            <div class="live-act"><img src="/assets/covers/shoedog.webp" alt="" width="34" height="51" loading="lazy"><div><b class="tick-time">24:17</b><span>Shoe Dog · Phil Knight</span></div><i></i></div>
+          </div>
+          <h3>Een timer voor elke leesbeurt.</h3>
+        </article>
+        <article class="tile t-shelf reveal" style="--d:.06s">
+          <p class="tile-k">2026 · 23 van 30 boeken</p>
+          <div class="spines" aria-hidden="true">
+            <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+          </div>
+          <h3>Zie je jaar een boekenplank vullen.</h3><p>Elk uitgelezen boek wordt een rug. De gaten wachten op de rest van je doel.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bound" id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Maak het van jou</p>
+        <h2 id="looks-title">Ingebonden zoals jij het wilt.</h2>
+        <p class="look-desc" id="look-desc" aria-live="polite">Warm papier en inkt. De look voor elke dag. Kies een look en deze hele pagina verandert mee.</p>
+      </div>
+      <div class="bound-object">
+        <div class="cloth" aria-hidden="true">
+          <div class="foil"><img src="/assets/worm-reading.png" alt="" width="480" height="480" loading="lazy"><span class="foil-rule"></span><span class="foil-t">BookWorm</span><span class="foil-s"><span data-for="light">Licht</span><span data-for="dark">Donker</span><span data-for="retro">Retro</span><span data-for="marginalia">Marginalia</span></span></div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="shot active" data-for="0"><img class="shot-img" data-shot="home" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="1"><img class="shot-img" data-shot="quests" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
-          <div class="shot" data-for="2"><img class="shot-img" data-shot="calendar" data-w="720" sizes="420px" width="720" height="1207" loading="lazy" alt=""></div>
+        <div class="device shot-w"><img data-screen="home" src="/assets/screens/light/home.webp" width="604" height="1191" loading="lazy" alt="BookWorm Home in het huidige thema"></div>
+      </div>
+      <div class="swatches" role="radiogroup" aria-labelledby="looks-title">
+        <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Warm papier en inkt. De look voor elke dag. Kies een look en deze hele pagina verandert mee." aria-label="Licht" title="Licht"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Zachte grijstinten om in bed te lezen, rustig voor je ogen als het lampje uit is." aria-label="Donker" title="Donker"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Een zonsondergang uit de jaren zeventig in petrol, mosterd en espresso, gezet in een typemachineletter." aria-label="Retro" title="Retro"></button>
+        <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Een notitieboekje naast je boek, met de hand geschreven in groene inkt." aria-label="Marginalia" title="Marginalia"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section library" aria-labelledby="lib-title">
+    <div class="wrap lib-grid">
+      <div class="reveal">
+        <p class="eyebrow">Als je klaar bent</p>
+        <h2 id="lib-title">Elk uitgelezen boek krijgt een bibliotheekkaart.</h2>
+        <p class="lib-sub">Data, dagen en bladzijden, gestempeld en klaar om te delen. Op maat voor X, Instagram en Stories.</p>
+        <div class="formats" role="radiogroup" aria-labelledby="lib-title"><button type="button" role="radio" aria-checked="false" data-format="1:1">1:1<small>X</small></button><button type="button" role="radio" aria-checked="true" data-format="4:5">4:5<small>Instagram</small></button><button type="button" role="radio" aria-checked="false" data-format="9:16">9:16<small>Stories</small></button></div>
+      </div>
+      <div class="card-stage reveal" aria-hidden="true">
+        <div class="checkout" data-format="4:5">
+          <p class="co-hd">★ OPENBARE BIBLIOTHEEK BOOKWORM ★</p>
+          <p class="co-no"><span>No. 23</span><span>2026</span></p>
+          <div class="co-cv"><img src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"></div>
+          <p class="co-ti">Shoe Dog</p><p class="co-au">Phil Knight</p>
+          <dl><dt>Geleend</dt><dd>14 sep 2026</dd><dt>Teruggebracht</dt><dd>3 okt 2026</dd><dt>Duur</dt><dd>19 dagen</dd><dt>Bladzijden</dt><dd>386</dd><dt>Bladzijden per dag</dt><dd>20</dd></dl>
+          <span class="stamp">Uitgelezen</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="rule-mark" aria-hidden="true">❦</div>
+  <section class="section import" aria-labelledby="imp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Verhuizen</p>
+        <h2 id="imp-title">Je bibliotheek staat al klaar.</h2>
+        <p>Kom je van Goodreads of StoryGraph? Importeer hun exportbestand in Instellingen en je boeken komen in je bibliotheek, met covers en al.</p>
+      </div>
+      <div class="fan reveal" aria-hidden="true">
+        <img style="--o:-3" src="/assets/covers/sapiens.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-2" src="/assets/covers/educated.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:-1" src="/assets/covers/chipwar.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:0" src="/assets/covers/shoedog.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:1" src="/assets/covers/atomic.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:2" src="/assets/covers/hailmary.webp" alt="" width="400" height="600" loading="lazy"><img style="--o:3" src="/assets/covers/circe.webp" alt="" width="400" height="600" loading="lazy">
+      </div>
+      <p class="sources"><span>Goodreads</span><span>StoryGraph</span></p>
+    </div>
+  </section>
 
   <section class="section" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Een kijkje binnen</p>
         <h2 id="inside-title">Alles wat een lezer bewaart, op één fijne plek.</h2>
-      </div>
-      <div class="strip" role="list">
-        <figure role="listitem" class="reveal" style="--d:0s"><div class="shot"><img class="shot-img" data-shot="book" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="De pagina van een boek in BookWorm met voortgang, Verder lezen en Werk voortgang bij."></div><figcaption>Elke bladzijde en minuut<span>Papieren boeken en e-books per bladzijde, luisterboeken per uur.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.06s"><div class="shot"><img class="shot-img" data-shot="timer" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="De leestimer op 24:17 voor Shoe Dog van Phil Knight."></div><figcaption>Blijf bij je boek<span>Een leestimer voor elke leessessie, gewoon op je toegangsscherm.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.12s"><div class="shot"><img class="shot-img" data-shot="share" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Een uitgelezen boek delen als ouderwetse uitleenkaart van de bibliotheek."></div><figcaption>Vier elk uitgelezen boek<span>Elk uitgelezen boek wordt een uitleenkaart om te delen.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.18s"><div class="shot"><img class="shot-img" data-shot="bookshelf" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Mijn boekenplank met de tabbladen Bezig, Te lezen en Uitgelezen."></div><figcaption>Je hele bibliotheek<span>Bezig, te lezen en uitgelezen, netjes op één plank.</span></figcaption></figure>
-        <figure role="listitem" class="reveal" style="--d:.24s"><div class="shot"><img class="shot-img" data-shot="profile" data-w="420 720" sizes="300px" width="720" height="1207" loading="lazy" alt="Profiel met een huidige reeks van 16 dagen, een record van 18 dagen en leesstatistieken."></div><figcaption>Je jaar in cijfers<span>Uitgelezen boeken, gelezen bladzijden, geluisterde uren, je langste reeks.</span></figcaption></figure>
       </div>
       <div class="spread">
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><h3>Papier, e-book of luisterboek</h3><p>Zoek een boek op titel of auteur en de cover verschijnt vanzelf. Bladzijden voor lezen, uren en minuten voor luisteren. <a class="more inline" href="/nl/audiobook-tracker/">Meer over luisterboeken</a></p></article>
@@ -416,81 +490,6 @@
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg><h3>Veilig in je iCloud</h3><p>Je bibliotheek gaat mee naar elke iPhone en iPad waarop je met je Apple Account bent ingelogd. Geen nieuw account nodig.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Op iPhone en iPad</h3><p>Dezelfde bibliotheek op allebei, ingedeeld voor elk scherm.</p></article>
         <article class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><h3>Spreekt jouw taal</h3><p>25 talen, van Español en 日本語 tot Nederlands, Tiếng Việt en தமிழ். De app volgt je iPhone.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="glance" aria-labelledby="glance-title">
-    <div class="wrap glance">
-      <div class="reveal">
-        <p class="eyebrow">In één oogopslag</p>
-        <h2 id="glance-title">Je boek, altijd binnen handbereik.</h2>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span>Widgets op je beginscherm voor het boek dat je leest en je bladzijde van vandaag.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></svg><span>Het doel van vandaag als ring die goud kleurt zodra je het haalt.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 6h4"/></svg><span>Een live leestimer op het toegangsscherm en in het Dynamic Island, met pauzeren en hervatten.</span></li>
-        </ul>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <div class="screen home reveal">
-          <div class="widgets">
-            <div class="w small">
-              <div class="w-top"><div class="book"></div><div class="mini-worm"><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="w-title">The Infinity Machine</div>
-              <div class="w-sub">Bladzijde 191 van 416</div>
-              <div class="w-rule"></div>
-            </div>
-            <div class="w small streak-w">
-              <div class="mini-worm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <b>16</b>
-              <div class="w-sub">dagen op rij</div>
-              <div class="w-sub">Record: 18 dagen</div>
-            </div>
-            <div class="w medium">
-              <div class="ring" style="--p:100"><b>36<small>van 30</small></b></div>
-              <div>
-                <div class="w-cap">Bladzijden vandaag</div>
-                <div class="w-line">Doel gehaald, Alex.</div>
-                <div class="w-streak"><span class="mini-worm"><i></i><i></i><i></i><i></i><i></i></span>16 dagen op rij</div>
-              </div>
-            </div>
-          </div>
-          <div class="screen-label">Beginscherm</div>
-        </div>
-        <div class="screen lock reveal" style="--d:.1s">
-          <div class="island"><div class="book"></div><span class="tick-time">24:17</span></div>
-          <div class="clock"><small>donderdag 22 oktober</small><b>9:41</b></div>
-          <div class="live">
-            <div class="book"></div>
-            <div>
-              <div class="live-state">Bezig</div>
-              <div class="live-time tick-time">24:17</div>
-              <div class="live-title">The Infinity Machine</div>
-            </div>
-            <div class="live-btn"><i></i></div>
-          </div>
-          <div class="screen-label">Toegangsscherm</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="looks" aria-labelledby="looks-title">
-    <div class="wrap looks">
-      <div>
-        <p class="eyebrow">Maak het van jou</p>
-        <h2 id="looks-title">Vier manieren om te lezen.</h2>
-        <p class="look-desc" id="look-desc" aria-live="polite">Warm papier en inkt. De look voor elke dag. Kies een look en deze hele pagina verandert mee.</p>
-        <div class="looks-tabs" role="radiogroup" aria-labelledby="looks-title">
-          <button class="look" role="radio" aria-checked="false" data-set-theme="light" data-desc="Warm papier en inkt. De look voor elke dag. Kies een look en deze hele pagina verandert mee."><span class="swatch sw-light"></span><b>Licht</b><small>Papier en inkt</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="dark" data-desc="Zachte grijstinten om in bed te lezen, rustig voor je ogen als het lampje uit is."><span class="swatch sw-dark"></span><b>Donker</b><small>Als het lampje uit is</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="retro" data-desc="Een zonsondergang uit de jaren zeventig in petrol, mosterd en espresso, gezet in een typemachineletter."><span class="swatch sw-retro"></span><b>Retro</b><small>Jaren zeventig</small></button>
-          <button class="look" role="radio" aria-checked="false" data-set-theme="marginalia" data-desc="Een notitieboekje naast je boek, met de hand geschreven in groene inkt."><span class="swatch sw-marginalia"></span><b>Marginalia</b><small>Handgeschreven</small></button>
-        </div>
-      </div>
-      <div class="look-phones">
-        <div class="shot"><img class="shot-img" data-shot="home" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="BookWorm Home in het huidige thema"></div>
-        <div class="shot"><img class="shot-img" data-shot="quests" data-w="420 720" sizes="(min-width: 960px) 300px, 45vw" width="720" height="1207" loading="lazy" alt="Leesmissies in het huidige thema"></div>
       </div>
     </div>
   </section>
@@ -549,11 +548,10 @@
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap">
-      <img class="sleep reveal" src="/assets/worm-sleeping.png" width="480" height="480" loading="lazy" alt="">
       <h2 id="closing-title" class="reveal">Je volgende hoofdstuk begint vanavond.</h2>
       <p class="reveal">Pak het boek op je nachtkastje. BookWorm onthoudt de bladzijde.</p>
       <div class="cta-row reveal">
-        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/nl-black.svg" alt="Download BookWorm in de App Store" width="160" height="54" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="closing"><img src="/assets/badges/nl-white.svg" alt="Download BookWorm in de App Store" width="160" height="54" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -565,8 +563,8 @@
     <div class="foot-brand">
       <a class="brand" href="/nl/"><img src="/assets/icon-180.png" alt="" width="34" height="34" loading="lazy"><span>BookWorm</span></a>
       <p>Een rustige leestracker voor papieren boeken, e-books en luisterboeken.</p>
-      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/nl-black.svg" alt="Download BookWorm in de App Store" width="120" height="40" loading="lazy"></a>
-      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img class="ph-light" src="/assets/badges/producthunt-light.svg" alt="BookWorm op Product Hunt" width="185" height="40" loading="lazy"><img class="ph-dark" src="/assets/badges/producthunt-dark.svg" alt="BookWorm op Product Hunt" width="185" height="40" loading="lazy"></a>
+      <a class="badge small" href="https://apps.apple.com/app/apple-store/id6761390761?pt=128353732&ct=web-home&mt=8" data-placement="footer"><img src="/assets/badges/nl-white.svg" alt="Download BookWorm in de App Store" width="120" height="40" loading="lazy"></a>
+      <a class="ph-badge small" href="https://www.producthunt.com/products/bookworm-5?utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-bookworm-reading-tracker" target="_blank" rel="noopener" data-ph="footer"><img src="/assets/badges/producthunt-dark.svg" alt="BookWorm op Product Hunt" width="185" height="40" loading="lazy"></a>
     </div>
     <nav aria-label="De app">
       <h2>De app</h2>
@@ -609,6 +607,7 @@
       <a class="me" href="https://markockiadam.com/"><img src="/assets/also/adam.webp" width="56" height="56" alt="" loading="lazy">Adam</a>
     </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><img src="/assets/worm-sleeping.png" alt="" width="480" height="480" loading="lazy">BookWorm</div>
   <div class="wrap foot-base"><span>© 2026 BookWorm · Adam Markocki</span></div>
 </footer>
 
@@ -635,6 +634,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=37c03752"></script>
+<script src="/assets/site.js?v=77c3f12d"></script>
 </body>
 </html>
