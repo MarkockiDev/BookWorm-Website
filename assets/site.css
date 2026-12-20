@@ -423,7 +423,7 @@ footer :focus-visible { outline-color: #E8A06A; }
 .also a.me img { border-radius: 50%; }
 @media (hover: hover) { .also a:hover img { transform: translateY(-4px) scale(1.06); box-shadow: 0 0 0 .5px rgba(0,0,0,.14), 0 14px 22px -8px rgba(0,0,0,.45); } }
 .also a:active img { transform: scale(.94); transition-duration: .08s; }
-@media (max-width: 480px) { .also { column-gap: 0; justify-content: space-between; } .also a { width: 20%; font-size: 12px; } .also img { width: 52px; height: 52px; } }
+@media (max-width: 480px) { .also { column-gap: 0; justify-content: space-between; } .also a { width: 33.333%; font-size: 12px; } .also img { width: 52px; height: 52px; } }
 @media (max-width: 350px) { .also a { font-size: 10px; } .also img { width: 42px; height: 42px; } }
 @media (prefers-reduced-motion: reduce) { .also img, .also a:is(:hover, :active) img { transition: none; transform: none; } }
 /* the giant wordmark, with the worm asleep on top of it */
