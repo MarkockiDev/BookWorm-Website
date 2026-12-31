@@ -136,5 +136,9 @@
   "lib_stamp": "Dočteno",
   "imp_eyebrow": "Stěhování",
   "imp_title": "Tvoje knihovna už je tady.",
-  "imp_sub": "Přecházíš z Goodreads nebo StoryGraph? V Nastavení importuj jejich exportní soubor a knihy se přidají do tvé knihovny i s obálkami."
+  "imp_sub": "Přecházíš z Goodreads nebo StoryGraph? V Nastavení importuj jejich exportní soubor a knihy se přidají do tvé knihovny i s obálkami.",
+  "rev_eyebrow": "Recenze z App Storu",
+  "rev_title": "Slovy samotných čtenářů.",
+  "rev_praise": "Čtenáři o BookWormu",
+  "rev_all": "Všechny recenze v App Storu"
 }

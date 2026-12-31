@@ -136,5 +136,9 @@
   "lib_stamp": "Đã đọc",
   "imp_eyebrow": "Chuyển nhà",
   "imp_title": "Thư viện của bạn, đã có sẵn.",
-  "imp_sub": "Bạn chuyển từ Goodreads hoặc StoryGraph? Nhập tệp xuất dữ liệu của họ trong Cài đặt, và sách sẽ vào thư viện của bạn, kèm cả bìa."
+  "imp_sub": "Bạn chuyển từ Goodreads hoặc StoryGraph? Nhập tệp xuất dữ liệu của họ trong Cài đặt, và sách sẽ vào thư viện của bạn, kèm cả bìa.",
+  "rev_eyebrow": "Đánh giá trên App Store",
+  "rev_title": "Qua lời của chính người đọc.",
+  "rev_praise": "Lời khen dành cho BookWorm",
+  "rev_all": "Tất cả đánh giá trên App Store"
 }

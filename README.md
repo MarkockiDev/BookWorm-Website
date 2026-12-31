@@ -49,6 +49,9 @@ The app's own string catalog (`../NewApp/Localizable.xcstrings`) is the source f
 **Adding a guide:** same, with kind `article` and parent `guides`; give it `_published`, `date_label`,
 `minutes` and `body` (HTML), and link it from `src/pages/guides.html` and the footer.
 
+**App Store reviews on the home page:** they sit in `src/pages/home.html` (`#reviews`), word for word and in English in every
+language; only the heading is translated. Shorten with `[…]`, never reword, and show each review's real star count.
+
 ## What build.py does for search engines
 
 - A title, description, canonical URL and links to every language version on each page.
@@ -77,7 +80,7 @@ Every website event carries `platform = web`, `site = ilovebookworm.com`, `env`,
 |---|---|---|
 | `$pageview` | every page load | PostHog's own: URL, referrer, UTM tags, country, device |
 | `$pageleave` | leaving a page | includes `$prev_pageview_max_scroll_percentage` (scroll depth) |
-| `website_app_store_clicked` | any App Store button or link | `placement` (`nav`, `hero`, `page-top`, `calculator`, `closing`, `footer`), `theme` |
+| `website_app_store_clicked` | any App Store button or link | `placement` (`nav`, `hero`, `reviews`, `page-top`, `calculator`, `closing`, `footer`), `theme` |
 | `website_producthunt_clicked` | the Product Hunt badge | `placement` (`hero`, `footer`), `theme` |
 | `website_theme_changed` | a different look is picked | `theme`, `from`, `source` (`nav` or `section`) |
 | `website_language_changed` | a language is picked in the menu | `to`, `from` |

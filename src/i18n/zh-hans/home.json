@@ -136,5 +136,9 @@
   "lib_stamp": "已读完",
   "imp_eyebrow": "搬家",
   "imp_title": "你的书库，已经就位。",
-  "imp_sub": "从 Goodreads 或 StoryGraph 过来？在“设置”中导入它们的导出文件，你的书连同封面都会加入书库。"
+  "imp_sub": "从 Goodreads 或 StoryGraph 过来？在“设置”中导入它们的导出文件，你的书连同封面都会加入书库。",
+  "rev_eyebrow": "App Store 评论",
+  "rev_title": "听读者自己说。",
+  "rev_praise": "读者眼中的 BookWorm",
+  "rev_all": "在 App Store 查看全部评论"
 }

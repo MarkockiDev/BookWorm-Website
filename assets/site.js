@@ -176,6 +176,13 @@
   }, { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('.reveal').forEach(function (el) { reveal.observe(el); });
 
+  /* the reviews book on phones: a tap on the folded corner turns the page, as a swipe does */
+  var corner = document.querySelector('.corner');
+  if (corner) corner.addEventListener('click', function () {
+    var book = corner.closest('.leaves');
+    book.scrollTo({ left: book.scrollWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+
   /* ---- the hero: three moments of a reading day; the tabs swap the phone's screen and the cards around it ---- */
   var stage = document.querySelector('.hero-stage');
   if (stage) {

@@ -136,5 +136,9 @@
   "lib_stamp": "Terminado",
   "imp_eyebrow": "La mudanza",
   "imp_title": "Tu biblioteca, ya en su sitio.",
-  "imp_sub": "¿Vienes de Goodreads o StoryGraph? Importa su archivo de exportación en Ajustes y tus libros llegarán a tu biblioteca, con portadas y todo."
+  "imp_sub": "¿Vienes de Goodreads o StoryGraph? Importa su archivo de exportación en Ajustes y tus libros llegarán a tu biblioteca, con portadas y todo.",
+  "rev_eyebrow": "Reseñas del App Store",
+  "rev_title": "En palabras de sus lectores.",
+  "rev_praise": "Elogios para BookWorm",
+  "rev_all": "Todas las reseñas en el App Store"
 }

@@ -136,5 +136,9 @@
   "lib_stamp": "Færdig",
   "imp_eyebrow": "Flyt ind",
   "imp_title": "Dit bibliotek er her allerede.",
-  "imp_sub": "Kommer du fra Goodreads eller StoryGraph? Importér deres eksportfil under Indstillinger, så flytter dine bøger ind i dit bibliotek, omslag og det hele."
+  "imp_sub": "Kommer du fra Goodreads eller StoryGraph? Importér deres eksportfil under Indstillinger, så flytter dine bøger ind i dit bibliotek, omslag og det hele.",
+  "rev_eyebrow": "Anmeldelser fra App Store",
+  "rev_title": "Med læsernes egne ord.",
+  "rev_praise": "Ros til BookWorm",
+  "rev_all": "Alle anmeldelser i App Store"
 }

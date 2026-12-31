@@ -136,5 +136,9 @@
   "lib_stamp": "Uitgelezen",
   "imp_eyebrow": "Verhuizen",
   "imp_title": "Je bibliotheek staat al klaar.",
-  "imp_sub": "Kom je van Goodreads of StoryGraph? Importeer hun exportbestand in Instellingen en je boeken komen in je bibliotheek, met covers en al."
+  "imp_sub": "Kom je van Goodreads of StoryGraph? Importeer hun exportbestand in Instellingen en je boeken komen in je bibliotheek, met covers en al.",
+  "rev_eyebrow": "Recensies uit de App Store",
+  "rev_title": "In de woorden van lezers.",
+  "rev_praise": "Lof voor BookWorm",
+  "rev_all": "Alle recensies in de App Store"
 }

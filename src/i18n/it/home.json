@@ -136,5 +136,9 @@
   "lib_stamp": "Finito",
   "imp_eyebrow": "Trasloco",
   "imp_title": "La tua libreria, già al suo posto.",
-  "imp_sub": "Arrivi da Goodreads o StoryGraph? Importa il loro file di esportazione nelle Impostazioni e i tuoi libri entrano nella tua libreria, copertine comprese."
+  "imp_sub": "Arrivi da Goodreads o StoryGraph? Importa il loro file di esportazione nelle Impostazioni e i tuoi libri entrano nella tua libreria, copertine comprese.",
+  "rev_eyebrow": "Recensioni dall'App Store",
+  "rev_title": "Con le parole dei lettori.",
+  "rev_praise": "Dicono di BookWorm",
+  "rev_all": "Tutte le recensioni sull'App Store"
 }

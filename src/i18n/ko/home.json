@@ -136,5 +136,9 @@
   "lib_stamp": "완독",
   "imp_eyebrow": "옮겨 오기",
   "imp_title": "내 서재, 이미 그곳에.",
-  "imp_sub": "Goodreads나 StoryGraph에서 오셨나요? 설정에서 내보낸 파일을 가져오면 표지까지 모두 서재에 담겨요."
+  "imp_sub": "Goodreads나 StoryGraph에서 오셨나요? 설정에서 내보낸 파일을 가져오면 표지까지 모두 서재에 담겨요.",
+  "rev_eyebrow": "App Store 리뷰",
+  "rev_title": "독자들이 직접 남긴 말.",
+  "rev_praise": "BookWorm에 보내온 찬사",
+  "rev_all": "App Store에서 모든 리뷰 보기"
 }

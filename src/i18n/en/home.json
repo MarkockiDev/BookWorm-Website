@@ -136,5 +136,9 @@
   "lib_stamp": "Finished",
   "imp_eyebrow": "Moving in",
   "imp_title": "Your library, already there.",
-  "imp_sub": "Coming from Goodreads or StoryGraph? Import their export file in Settings and your books join your library, covers and all."
+  "imp_sub": "Coming from Goodreads or StoryGraph? Import their export file in Settings and your books join your library, covers and all.",
+  "rev_eyebrow": "App Store reviews",
+  "rev_title": "In readers’ own words.",
+  "rev_praise": "Praise for BookWorm",
+  "rev_all": "All reviews on the App Store"
 }

@@ -136,5 +136,9 @@
   "lib_stamp": "Luettu",
   "imp_eyebrow": "Muutto",
   "imp_title": "Kirjastosi on jo valmiina.",
-  "imp_sub": "Tuletko Goodreadsista tai StoryGraphista? Tuo niiden vientitiedosto Asetuksissa, niin kirjasi siirtyvät kirjastoosi kansineen kaikkineen."
+  "imp_sub": "Tuletko Goodreadsista tai StoryGraphista? Tuo niiden vientitiedosto Asetuksissa, niin kirjasi siirtyvät kirjastoosi kansineen kaikkineen.",
+  "rev_eyebrow": "Arvosteluja App Storesta",
+  "rev_title": "Lukijoiden omin sanoin.",
+  "rev_praise": "Kehuja BookWormille",
+  "rev_all": "Kaikki arvostelut App Storessa"
 }

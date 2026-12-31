@@ -136,5 +136,9 @@
   "lib_stamp": "Przeczytane",
   "imp_eyebrow": "Przeprowadzka",
   "imp_title": "Twoja biblioteka już na miejscu.",
-  "imp_sub": "Przenosisz się z Goodreads lub StoryGraph? Zaimportuj ich plik eksportu w Ustawieniach, a Twoje książki trafią do biblioteki, razem z okładkami."
+  "imp_sub": "Przenosisz się z Goodreads lub StoryGraph? Zaimportuj ich plik eksportu w Ustawieniach, a Twoje książki trafią do biblioteki, razem z okładkami.",
+  "rev_eyebrow": "Opinie z App Store",
+  "rev_title": "Słowami czytelników.",
+  "rev_praise": "Czytelnicy o BookWorm",
+  "rev_all": "Wszystkie opinie w App Store"
 }

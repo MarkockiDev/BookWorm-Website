@@ -136,5 +136,9 @@
   "lib_stamp": "Terminé",
   "imp_eyebrow": "Emménager",
   "imp_title": "Votre bibliothèque, déjà là.",
-  "imp_sub": "Vous venez de Goodreads ou de StoryGraph ? Importez leur fichier d’export dans les Réglages, et vos livres rejoignent votre bibliothèque, couvertures comprises."
+  "imp_sub": "Vous venez de Goodreads ou de StoryGraph ? Importez leur fichier d’export dans les Réglages, et vos livres rejoignent votre bibliothèque, couvertures comprises.",
+  "rev_eyebrow": "Avis de l'App Store",
+  "rev_title": "Avec les mots des lecteurs.",
+  "rev_praise": "Ils aiment BookWorm",
+  "rev_all": "Tous les avis sur l'App Store"
 }

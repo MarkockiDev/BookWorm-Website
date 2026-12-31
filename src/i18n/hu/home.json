@@ -136,5 +136,9 @@
   "lib_stamp": "Befejezett",
   "imp_eyebrow": "Beköltözés",
   "imp_title": "A könyvtárad már itt vár.",
-  "imp_sub": "Goodreadsről vagy StoryGraphről jössz? A Beállításokban importáld az exportfájljukat, és a könyveid borítóval együtt bekerülnek a könyvtáradba."
+  "imp_sub": "Goodreadsről vagy StoryGraphről jössz? A Beállításokban importáld az exportfájljukat, és a könyveid borítóval együtt bekerülnek a könyvtáradba.",
+  "rev_eyebrow": "Vélemények az App Store-ból",
+  "rev_title": "Az olvasók saját szavaival.",
+  "rev_praise": "Olvasók a BookWormról",
+  "rev_all": "Minden vélemény az App Store-ban"
 }

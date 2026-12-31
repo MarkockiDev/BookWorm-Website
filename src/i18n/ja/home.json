@@ -136,5 +136,9 @@
   "lib_stamp": "読了",
   "imp_eyebrow": "お引っ越し",
   "imp_title": "あなたの蔵書は、もうここに。",
-  "imp_sub": "Goodreads や StoryGraph から乗り換えですか？「設定」でエクスポートファイルを読み込めば、本が表紙ごと蔵書に加わります。"
+  "imp_sub": "Goodreads や StoryGraph から乗り換えですか？「設定」でエクスポートファイルを読み込めば、本が表紙ごと蔵書に加わります。",
+  "rev_eyebrow": "App Store のレビュー",
+  "rev_title": "読者の言葉で。",
+  "rev_praise": "BookWorm に寄せられた声",
+  "rev_all": "App Store ですべてのレビューを見る"
 }
