@@ -506,7 +506,7 @@ footer :focus-visible { outline-color: #E8A06A; }
 @media (min-width: 520px) {      /* a real device around the screen once there is room for one */
   .iphone { padding: 12px; border-radius: 58px; background: linear-gradient(145deg, #3A3533, #1A1716 40%, #2B2725); box-shadow: 0 0 0 1.5px #5A5350 inset, var(--shadow), 0 40px 80px -40px rgba(40, 24, 12, .6); }
   .iphone-screen { border-radius: 46px; min-height: 790px; box-shadow: none; }
-  .answer { margin-bottom: 28px; }
+  .iphone-screen .answer { margin-bottom: 28px; }
 }
 [data-theme="retro"] .iphone-screen { box-shadow: 0 0 0 2px var(--ink); }
 .status { display: flex; align-items: center; justify-content: space-between; height: 34px; padding: 0 10px; font: 600 .9rem/1 var(--sans); }
@@ -538,7 +538,7 @@ footer :focus-visible { outline-color: #E8A06A; }
 .date-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; font: 600 1rem/1.2 var(--sans); }
 .date-row input { width: auto; padding: 0 12px; font-size: 1rem; }
 .iphone-screen [hidden] { display: none; }
-.answer { margin-top: 30px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.iphone-screen .answer { margin-top: 30px; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .thats { font-size: 1.2rem; color: var(--ink-2); }
 .tune { display: flex; align-items: center; gap: 18px; margin-top: 6px; }
 .tune button { appearance: none; border: 0; cursor: pointer; width: 52px; height: 52px; border-radius: 50%; background: var(--paper-2); color: var(--ink); display: grid; place-items: center; transition: transform .16s var(--ease-out), opacity .2s; }
@@ -1185,6 +1185,8 @@ footer :focus-visible { outline-color: #E8A06A; }
 .import { overflow: clip; }
 .sources { display: flex; justify-content: center; gap: 10px; margin: 24px 0 0; }
 .sources span { padding: 9px 18px; border-radius: 999px; background: var(--paper-2); font: 600 .88rem var(--sans); color: var(--ink-2); }
+.sources a { display: block; margin: -9px -18px; padding: 13px 18px; line-height: 18px; border-radius: inherit; text-decoration: none; color: var(--accent); } .sources a::after { content: " →"; }
+@media (hover: hover) { .sources a:hover { text-decoration: underline; text-underline-offset: 3px; } }
 @media (max-width: 819px) { .fan { height: 250px; --step: 46px; } .fan img { width: 115px; margin-left: -57px; } }
 
 /* ---------- the last call, flowing into the footer ---------- */
