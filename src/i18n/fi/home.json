@@ -116,7 +116,7 @@
   "cal_d": "Vihreä päivälle, jona luit. Kulta päivälle, jona luit kirjan loppuun.",
   "ring_t": "Rengas, joka muuttuu kultaiseksi.",
   "lock_t": "Kello jokaiselle lukuhetkelle.",
-  "shelf_k": "2026 · 23/30 kirjaa",
+  "shelf_k": "23/30 kirjaa",
   "shelf_t": "Katso, miten vuotesi täyttää hyllyn.",
   "shelf_d": "Jokaisesta luetusta kirjasta tulee selkämys. Aukot odottavat tavoitteesi loppua.",
   "bound_title": "Sidottu juuri sinun makuusi.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Arvosteluja App Storesta",
   "rev_title": "Lukijoiden omin sanoin.",
   "rev_praise": "Kehuja BookWormille",
-  "rev_all": "Kaikki arvostelut App Storessa"
+  "rev_all": "Kaikki arvostelut App Storessa",
+  "ny_goal": "Aseta lukutavoitteesi vuodelle {year}"
 }

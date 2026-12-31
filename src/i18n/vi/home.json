@@ -116,7 +116,7 @@
   "cal_d": "Xanh lá cho ngày bạn đọc. Vàng cho ngày bạn đọc xong một cuốn sách.",
   "ring_t": "Vòng tròn hóa vàng.",
   "lock_t": "Một chiếc đồng hồ cho mỗi lần đọc.",
-  "shelf_k": "2026 · 23/30 cuốn",
+  "shelf_k": "23/30 cuốn",
   "shelf_t": "Ngắm cả năm lấp đầy một kệ sách.",
   "shelf_d": "Mỗi cuốn đọc xong thành một gáy sách. Những khoảng trống chờ phần còn lại của mục tiêu.",
   "bound_title": "Đóng bìa theo cách bạn thích.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Đánh giá trên App Store",
   "rev_title": "Qua lời của chính người đọc.",
   "rev_praise": "Lời khen dành cho BookWorm",
-  "rev_all": "Tất cả đánh giá trên App Store"
+  "rev_all": "Tất cả đánh giá trên App Store",
+  "ny_goal": "Đặt mục tiêu đọc năm {year}"
 }

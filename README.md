@@ -52,6 +52,9 @@ The app's own string catalog (`../NewApp/Localizable.xcstrings`) is the source f
 **App Store reviews on the home page:** they sit in `src/pages/home.html` (`#reviews`), word for word and in English in every
 language; only the heading is translated. Shorten with `[…]`, never reword, and show each review's real star count.
 
+**New year link on the home page:** from 26 December to 31 January the hero links to the goal calculator ("Set your 2027 reading
+goal"). The year is worked out in the visitor's browser, so it comes back by itself every winter; `?newyear=1` shows it any day.
+
 ## What build.py does for search engines
 
 - A title, description, canonical URL and links to every language version on each page.

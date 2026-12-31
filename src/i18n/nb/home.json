@@ -116,7 +116,7 @@
   "cal_d": "Grønt for en dag du leste. Gull for en dag du leste ut en bok.",
   "ring_t": "En ring som blir gull.",
   "lock_t": "En klokke for hver lesestund.",
-  "shelf_k": "2026 · 23 av 30 bøker",
+  "shelf_k": "23 av 30 bøker",
   "shelf_t": "Se året ditt fylle en hylle.",
   "shelf_d": "Hver ferdiglest bok blir en bokrygg. Hullene venter på resten av målet ditt.",
   "bound_title": "Innbundet akkurat slik du vil.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Anmeldelser fra App Store",
   "rev_title": "Med lesernes egne ord.",
   "rev_praise": "Ros til BookWorm",
-  "rev_all": "Alle anmeldelser i App Store"
+  "rev_all": "Alle anmeldelser i App Store",
+  "ny_goal": "Sett lesemålet ditt for {year}"
 }

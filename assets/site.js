@@ -243,11 +243,11 @@
     river.classList.add('loop');
   }
 
-  /* ---- the calendar tile: October 2026 in the page's language, weeks from Monday ---- */
+  /* ---- the calendar tile: October in the page's language, laid out as in 2026 (no year shown, so it never ages), weeks from Monday ---- */
   var cal = document.getElementById('cal');
   if (cal) {
     var lang = root.lang || 'en';
-    document.getElementById('cal-month').textContent = new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric' }).format(new Date(2026, 9, 1));
+    document.getElementById('cal-month').textContent = new Intl.DateTimeFormat(lang, { month: 'long' }).format(new Date(2026, 9, 1));
     var day = new Intl.DateTimeFormat(lang, { weekday: 'narrow' });
     var html = '';
     for (var w = 0; w < 7; w++) html += '<i>' + day.format(new Date(2026, 9, 5 + w)) + '</i>';   // 5 October 2026 is a Monday

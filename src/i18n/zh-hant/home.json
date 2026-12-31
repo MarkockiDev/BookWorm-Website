@@ -116,7 +116,7 @@
   "cal_d": "有讀書的日子是綠色，讀完一本書的日子是金色。",
   "ring_t": "會變金的圓環。",
   "lock_t": "每次閱讀都有計時。",
-  "shelf_k": "2026 · 23 / 30 本",
+  "shelf_k": "23 / 30 本",
   "shelf_t": "看著一整年排滿書架。",
   "shelf_d": "每讀完一本，就多一道書背。空位留給目標裡還沒讀的書。",
   "bound_title": "裝幀，隨你喜歡。",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "App Store 評論",
   "rev_title": "聽讀者自己說。",
   "rev_praise": "讀者眼中的 BookWorm",
-  "rev_all": "在 App Store 查看所有評論"
+  "rev_all": "在 App Store 查看所有評論",
+  "ny_goal": "定下 {year} 年的閱讀目標"
 }

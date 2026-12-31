@@ -116,7 +116,7 @@
   "cal_d": "Vert pour un jour de lecture. Doré pour un jour où vous avez fini un livre.",
   "ring_t": "Un anneau qui devient doré.",
   "lock_t": "Une horloge pour chaque séance.",
-  "shelf_k": "2026 · 23 livres sur 30",
+  "shelf_k": "23 livres sur 30",
   "shelf_t": "Regardez votre année remplir une étagère.",
   "shelf_d": "Chaque livre terminé devient un dos. Les vides attendent la suite de votre objectif.",
   "bound_title": "Relié comme vous l’aimez.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Avis de l'App Store",
   "rev_title": "Avec les mots des lecteurs.",
   "rev_praise": "Ils aiment BookWorm",
-  "rev_all": "Tous les avis sur l'App Store"
+  "rev_all": "Tous les avis sur l'App Store",
+  "ny_goal": "Fixez votre objectif de lecture {year}"
 }

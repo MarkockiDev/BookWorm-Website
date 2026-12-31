@@ -258,7 +258,7 @@
 }
 </script>
 <link rel="preload" href="/assets/fonts/Newsreader-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=02c639f6">
+<link rel="stylesheet" href="/assets/site.css?v=db30a433">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -327,6 +327,18 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-copy">
+      <a class="new-year" href="/ko/reading-goal-calculator/" hidden><svg class="mini-ring" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="10" stroke-dasharray="62.8"/></svg><span>{year}년 독서 목표 세우기</span></a>
+      <script>
+      /* 26 December to 31 January, every year: a link to the calculator for the new year's goal. Here, not in site.js, so the
+         headline never jumps. ?newyear=1 shows it on any day, for review. */
+      (function () {
+        var now = new Date(), dec = now.getMonth() === 11, a = document.querySelector('.new-year');
+        if (!(dec && now.getDate() >= 26) && now.getMonth() !== 0 && !/[?&]newyear=1\b/.test(location.search)) return;
+        var t = a.querySelector('span');
+        t.textContent = t.textContent.replace('{year}', now.getFullYear() + (dec ? 1 : 0));
+        a.hidden = false;
+      })();
+      </script>
       <p class="eyebrow">독서 기록 · iPhone &amp; iPad</p>
       <h1 id="hero-title">조금 더 읽기.<br><em>매일매일.</em></h1>
       <p class="lede">종이책, 전자책, 오디오북을 위한 차분한 친구. 1초 만에 페이지를 기록하고, 연속 기록을 이어가고, 한 해가 책장을 채우는 모습을 지켜보세요.</p>
@@ -437,7 +449,7 @@
           <h3>앉아 읽을 때마다 시계 하나.</h3>
         </article>
         <article class="tile t-shelf reveal" style="--d:.06s">
-          <p class="tile-k">2026 · 30권 중 23권</p>
+          <p class="tile-k">30권 중 23권</p>
           <div class="spines" aria-hidden="true">
             <i style="--i:0;--h:62%;--c:#7A2E1F"></i><i style="--i:1;--h:89%;--c:#2F5D50"></i><i style="--i:2;--h:80%;--c:#C9A84C"></i><i style="--i:3;--h:71%;--c:#3B4A6B"></i><i style="--i:4;--h:62%;--c:#8C5A3C"></i><i style="--i:5;--h:89%;--c:#E8D9B5"></i><i style="--i:6;--h:80%;--c:#4CAF72"></i><i style="--i:7;--h:71%;--c:#5B2C45"></i><i style="--i:8;--h:94%;--c:#BF360C"></i><i style="--i:9;--h:66%;--c:#26343D"></i><i style="--i:10;--h:84%;--c:#D9C7A1"></i><i style="--i:11;--h:75%;--c:#1F3A5F"></i><i style="--i:12;--h:62%;--c:#7A2E1F"></i><i style="--i:13;--h:89%;--c:#2F5D50"></i><i style="--i:14;--h:80%;--c:#C9A84C"></i><i style="--i:15;--h:71%;--c:#3B4A6B"></i><i style="--i:16;--h:62%;--c:#8C5A3C"></i><i style="--i:17;--h:89%;--c:#E8D9B5"></i><i style="--i:18;--h:80%;--c:#4CAF72"></i><i style="--i:19;--h:71%;--c:#5B2C45"></i><i style="--i:20;--h:94%;--c:#BF360C"></i><i style="--i:21;--h:66%;--c:#26343D"></i><i style="--i:22;--h:84%;--c:#D9C7A1"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
           </div>
@@ -662,6 +674,6 @@
   </div>
 </aside>
 
-<script src="/assets/site.js?v=02c639f6"></script>
+<script src="/assets/site.js?v=db30a433"></script>
 </body>
 </html>

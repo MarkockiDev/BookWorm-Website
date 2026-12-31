@@ -116,7 +116,7 @@
   "cal_d": "Groen voor een dag dat je las. Goud voor een dag dat je een boek uitlas.",
   "ring_t": "Een ring die goud kleurt.",
   "lock_t": "Een timer voor elke leesbeurt.",
-  "shelf_k": "2026 · 23 van 30 boeken",
+  "shelf_k": "23 van 30 boeken",
   "shelf_t": "Zie je jaar een boekenplank vullen.",
   "shelf_d": "Elk uitgelezen boek wordt een rug. De gaten wachten op de rest van je doel.",
   "bound_title": "Ingebonden zoals jij het wilt.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Recensies uit de App Store",
   "rev_title": "In de woorden van lezers.",
   "rev_praise": "Lof voor BookWorm",
-  "rev_all": "Alle recensies in de App Store"
+  "rev_all": "Alle recensies in de App Store",
+  "ny_goal": "Stel je leesdoel voor {year} in"
 }

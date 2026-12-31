@@ -116,7 +116,7 @@
   "cal_d": "Zielony, gdy czytasz. Złoty, gdy kończysz książkę.",
   "ring_t": "Pierścień, który staje się złoty.",
   "lock_t": "Zegar na każdą chwilę z książką.",
-  "shelf_k": "2026 · 23 z 30 książek",
+  "shelf_k": "23 z 30 książek",
   "shelf_t": "Patrz, jak Twój rok zapełnia półkę.",
   "shelf_d": "Każda przeczytana książka staje się grzbietem. Luki czekają na resztę Twojego celu.",
   "bound_title": "Oprawione tak, jak lubisz.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Opinie z App Store",
   "rev_title": "Słowami czytelników.",
   "rev_praise": "Czytelnicy o BookWorm",
-  "rev_all": "Wszystkie opinie w App Store"
+  "rev_all": "Wszystkie opinie w App Store",
+  "ny_goal": "Ustaw cel czytelniczy na {year} rok"
 }

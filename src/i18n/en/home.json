@@ -116,7 +116,7 @@
   "cal_d": "Green for a day you read. Gold for a day you finished a book.",
   "ring_t": "A ring that turns gold.",
   "lock_t": "A clock for every sitting.",
-  "shelf_k": "2026 · 23 of 30 books",
+  "shelf_k": "23 of 30 books",
   "shelf_t": "Watch your year fill a shelf.",
   "shelf_d": "Every finished book becomes a spine. The gaps wait for the rest of your goal.",
   "bound_title": "Bound the way you like it.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "App Store reviews",
   "rev_title": "In readers’ own words.",
   "rev_praise": "Praise for BookWorm",
-  "rev_all": "All reviews on the App Store"
+  "rev_all": "All reviews on the App Store",
+  "ny_goal": "Set your {year} reading goal"
 }

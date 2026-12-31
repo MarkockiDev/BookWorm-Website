@@ -116,7 +116,7 @@
   "cal_d": "Hijau untuk hari kamu membaca. Emas untuk hari kamu menamatkan buku.",
   "ring_t": "Lingkaran yang berubah emas.",
   "lock_t": "Jam untuk setiap sesi.",
-  "shelf_k": "2026 · 23 dari 30 buku",
+  "shelf_k": "23 dari 30 buku",
   "shelf_t": "Lihat tahunmu mengisi rak.",
   "shelf_d": "Setiap buku yang selesai menjadi punggung buku. Celahnya menunggu sisa targetmu.",
   "bound_title": "Dijilid sesuai seleramu.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Ulasan App Store",
   "rev_title": "Dengan kata-kata pembaca sendiri.",
   "rev_praise": "Pujian untuk BookWorm",
-  "rev_all": "Semua ulasan di App Store"
+  "rev_all": "Semua ulasan di App Store",
+  "ny_goal": "Tentukan target membaca {year}"
 }

@@ -116,7 +116,7 @@
   "cal_d": "읽은 날은 초록, 책을 다 읽은 날은 금색.",
   "ring_t": "금빛으로 물드는 링.",
   "lock_t": "앉아 읽을 때마다 시계 하나.",
-  "shelf_k": "2026 · 30권 중 23권",
+  "shelf_k": "30권 중 23권",
   "shelf_t": "한 해가 책장을 채우는 모습을 지켜보세요.",
   "shelf_d": "다 읽은 책은 책등이 되어 꽂혀요. 빈자리는 남은 목표를 기다려요.",
   "bound_title": "원하는 대로 제본하세요.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "App Store 리뷰",
   "rev_title": "독자들이 직접 남긴 말.",
   "rev_praise": "BookWorm에 보내온 찬사",
-  "rev_all": "App Store에서 모든 리뷰 보기"
+  "rev_all": "App Store에서 모든 리뷰 보기",
+  "ny_goal": "{year}년 독서 목표 세우기"
 }

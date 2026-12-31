@@ -116,7 +116,7 @@
   "cal_d": "Verde per un giorno in cui hai letto. Oro per un giorno in cui hai finito un libro.",
   "ring_t": "Un anello che diventa d'oro.",
   "lock_t": "Un cronometro per ogni sessione.",
-  "shelf_k": "2026 · 23 libri su 30",
+  "shelf_k": "23 libri su 30",
   "shelf_t": "Guarda il tuo anno riempire uno scaffale.",
   "shelf_d": "Ogni libro finito diventa un dorso. I vuoti aspettano il resto del tuo obiettivo.",
   "bound_title": "Rilegato come piace a te.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Recensioni dall'App Store",
   "rev_title": "Con le parole dei lettori.",
   "rev_praise": "Dicono di BookWorm",
-  "rev_all": "Tutte le recensioni sull'App Store"
+  "rev_all": "Tutte le recensioni sull'App Store",
+  "ny_goal": "Scegli il tuo obiettivo di lettura {year}"
 }

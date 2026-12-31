@@ -116,7 +116,7 @@
   "cal_d": "Zöld, ha aznap olvastál. Arany, ha aznap befejeztél egy könyvet.",
   "ring_t": "Egy gyűrű, amely arannyá válik.",
   "lock_t": "Időzítő minden alkalomhoz.",
-  "shelf_k": "2026 · 23 / 30 könyv",
+  "shelf_k": "23 / 30 könyv",
   "shelf_t": "Nézd, ahogy megtelik az éved polca.",
   "shelf_d": "Minden befejezett könyvből gerinc lesz. A hézagok a célod többi részére várnak.",
   "bound_title": "Úgy kötve, ahogy szereted.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Vélemények az App Store-ból",
   "rev_title": "Az olvasók saját szavaival.",
   "rev_praise": "Olvasók a BookWormról",
-  "rev_all": "Minden vélemény az App Store-ban"
+  "rev_all": "Minden vélemény az App Store-ban",
+  "ny_goal": "Tűzd ki a {year}. évi olvasási célod"
 }

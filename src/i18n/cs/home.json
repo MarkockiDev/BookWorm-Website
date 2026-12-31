@@ -116,7 +116,7 @@
   "cal_d": "Zelená pro den, kdy čteš. Zlatá pro den, kdy dočteš knihu.",
   "ring_t": "Kruh, který zezlátne.",
   "lock_t": "Hodiny pro každé čtení.",
-  "shelf_k": "2026 · 23 z 30 knih",
+  "shelf_k": "23 z 30 knih",
   "shelf_t": "Sleduj, jak se ti rok plní na poličce.",
   "shelf_d": "Z každé dočtené knihy je hřbet. Mezery čekají na zbytek tvého cíle.",
   "bound_title": "Svázaná přesně podle tebe.",
@@ -140,5 +140,6 @@
   "rev_eyebrow": "Recenze z App Storu",
   "rev_title": "Slovy samotných čtenářů.",
   "rev_praise": "Čtenáři o BookWormu",
-  "rev_all": "Všechny recenze v App Storu"
+  "rev_all": "Všechny recenze v App Storu",
+  "ny_goal": "Nastav si čtenářský cíl na rok {year}"
 }
